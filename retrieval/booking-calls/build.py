@@ -6,7 +6,7 @@ from pathlib import Path
 from textwrap import dedent
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parent / "common"))
+sys.path.insert(0, str(HERE.parent.parent / "common"))
 from build_notebook import SETUP, cell
 
 FILES = ("models.py", "tasks.py", "audit.py", "worker.py", "PREREGISTRATION.md")

@@ -1,15 +1,22 @@
 # Code Pointer: loop Transformers
 
-Code and results behind the Code Pointer post on loop Transformers. Each folder is one experiment with its own README, scripts and results.
+Code and results behind the Code Pointer post on loop Transformers. Each top-level folder is one group of experiments from the post. Each experiment folder has its own README, scripts and results. `common/` holds code shared by several experiments.
+
+### [weight-values](weight-values/)
+
+Does sharing a layer across loops change the numbers inside its weights?
+
+### [retrieval](retrieval/)
+
+Which step do extra loops improve, recalling a fact or combining two recalled facts?
 
 | Folder | Question |
 |---|---|
-| [weight-values](weight-values/) | Does sharing a layer across loops change the numbers inside its weights? |
-| [short-answers](short-answers/) | Do extra loops change a model's answer to a short question, and does the answer get better or worse? |
-| [booking-calls](booking-calls/) | Do extra loops help a model write one exact tool call? |
-| [two-hop-facts](two-hop-facts/) | Do extra loops help a looped model combine two facts it stores, or only recall them? |
-| [agent-episodes](agent-episodes/) | Do extra loops help a looped model act as an agent, and which step of a tool call do they improve? |
-| [agent-derived-calls](agent-derived-calls/) | Do extra loops help a looped model compute a call argument from records it already has? |
+| [short-answers](retrieval/short-answers/) | Do extra loops change a model's answer to a short question, and does the answer get better or worse? |
+| [booking-calls](retrieval/booking-calls/) | Do extra loops help a model write one exact tool call? |
+| [two-hop-facts](retrieval/two-hop-facts/) | Do extra loops help a looped model combine two facts it stores, or only recall them? |
+| [agent-episodes](retrieval/agent-episodes/) | Do extra loops help a looped model act as an agent, and which step of a tool call do they improve? |
+| [agent-derived-calls](retrieval/agent-derived-calls/) | Do extra loops help a looped model compute a call argument from records it already has? |
 
 ## Setup
 

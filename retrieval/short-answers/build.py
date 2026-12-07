@@ -6,7 +6,7 @@ import sys
 import zlib
 
 ROOT = Path(__file__).resolve().parent
-sys.path.insert(0, str(ROOT.parent / "common"))
+sys.path.insert(0, str(ROOT.parent.parent / "common"))
 from build_notebook import SETUP, cell
 
 SOURCES = ("corpus.jsonl", "build_corpus.py", "measure.py", "PREREGISTRATION.md")
