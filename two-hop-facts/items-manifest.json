@@ -1,0 +1,32 @@
+{
+ "counts": {
+  "compceleb/hop1": 850,
+  "compceleb/hop2": 850,
+  "compceleb/two": 850,
+  "popqa/popqa": 1500,
+  "twohopfact/hop1": 1500,
+  "twohopfact/hop2": 1500,
+  "twohopfact/two": 1500
+ },
+ "items_sha256": "e0ca98fa48363fa8c7c3c60a775649ad3422341e9685c1dab89a4cd8208e34b0",
+ "sources": {
+  "compceleb": {
+   "file": "cc.json",
+   "license": "MIT",
+   "sha256": "b5fa71b82bbd05ac7b7462682a686d696a5485c69a2dc8c3a3ece8f49c4520d0",
+   "url": "https://raw.githubusercontent.com/ofirpress/self-ask/559e56ec1ba8dc93cf63c4148ec1f4717caf4b60/datasets/compositional_celebrities.json"
+  },
+  "popqa": {
+   "file": "popqa.tsv",
+   "license": "not stated on the dataset card",
+   "sha256": "9a5227f41bff0e4c331d4a774d946b12f95307892b58f860a9606ef356e6089b",
+   "url": "https://huggingface.co/datasets/akariasai/PopQA/resolve/098765c79ea10a2cb19c828324e33281b8336ec0/test.tsv"
+  },
+  "twohopfact": {
+   "file": "thf.csv",
+   "license": "Apache-2.0",
+   "sha256": "522d3764eba5c297f9fc630073ce5e897eac134e1d04824fed4d5349e605e338",
+   "url": "https://raw.githubusercontent.com/google-deepmind/latent-multi-hop-reasoning/b241cf3263756eca87cfc39d679673996e802642/datasets/TwoHopFact.csv"
+  }
+ }
+}

@@ -1,0 +1,92 @@
+{
+  "versions": [
+    {
+      "version": 2,
+      "url": "https://www.kaggle.com/code/yongkyunlee/agent-tool-depth?scriptVersionId=372733145",
+      "archive": "v2-results.zip",
+      "archive_sha256": "0bba28310a0fdb1aad1fc18a6ceeb69e23b7b9739fbbf6e9fdb34448515c5eb6",
+      "rows_by_model": {
+        "full": {
+          "r4": 768,
+          "r32": 576,
+          "r16": 576,
+          "r8": 576,
+          "regular": 192
+        },
+        "pilot": {
+          "r4": 12,
+          "r32": 12,
+          "r16": 12,
+          "r8": 12,
+          "regular": 12
+        }
+      },
+      "git_commit": "7cb82d88cf4f63c2363052391268596e94a42a95",
+      "git_notebook_sha256": "c93461ce163975395133d063083fab41696264da2f792a3dfcd20fb9ba4455e6",
+      "run": {
+        "cards": [
+          "Tesla T4",
+          "Tesla T4"
+        ],
+        "exit_codes": {
+          "r4": 0,
+          "ouro14": 1,
+          "r32": 0,
+          "ouro26": 1,
+          "r16": 0,
+          "r8": 0,
+          "regular": 0
+        },
+        "seconds": 1337.254600808,
+        "sources": {
+          "models.py": "8268c99c809e4b3d91a67c2fbcead874b4d82a120ec88064fbf8b13248fc16af",
+          "audit.py": "c32e4302691b49bbafdd4123d47afac7427f0ec28632716332d63024cebde37d",
+          "tasks.py": "0ab38a4a1b67d54552cc67802e43df62b82debda4c95057d5b7bc596c302229c",
+          "PREREGISTRATION.md": "8ca6f033dd0a70639005024f2f1624010a80ffdde816eafdde79509813a14167",
+          "worker.py": "28899f7f52786972b79fe11c19ab76af65b9e4956aedc0a3a8aa262e380d3b14"
+        }
+      }
+    },
+    {
+      "version": 3,
+      "url": "https://www.kaggle.com/code/yongkyunlee/agent-tool-depth?scriptVersionId=372748524",
+      "archive": "v3-results.zip",
+      "archive_sha256": "efaf8fde4af0e827c933f9a9fe67f3ed69ff2b6952cd8ec8f580976343a79df0",
+      "rows_by_model": {
+        "full": {
+          "ouro14": 960,
+          "ouro26": 960
+        },
+        "pilot": {
+          "ouro14": 12,
+          "ouro26": 12
+        }
+      },
+      "git_commit": "701405106955a520bd8ccb4a5fd85044d1f956cb",
+      "git_notebook_sha256": "d4cd277ac8e2fa4a1b6f318bb055e279e1fce6915c69d92251d4580df8e38677",
+      "run": {
+        "cards": [
+          "Tesla T4",
+          "Tesla T4"
+        ],
+        "exit_codes": {
+          "ouro14": 0,
+          "ouro26": 0
+        },
+        "seconds": 1261.201230989,
+        "sources": {
+          "models.py": "4d1bd2892e8d103330645471259fb65686d765c048dcb34ebffe34ec96b9928f",
+          "audit.py": "c32e4302691b49bbafdd4123d47afac7427f0ec28632716332d63024cebde37d",
+          "tasks.py": "0ab38a4a1b67d54552cc67802e43df62b82debda4c95057d5b7bc596c302229c",
+          "PREREGISTRATION.md": "8ca6f033dd0a70639005024f2f1624010a80ffdde816eafdde79509813a14167",
+          "worker.py": "28899f7f52786972b79fe11c19ab76af65b9e4956aedc0a3a8aa262e380d3b14"
+        }
+      }
+    }
+  ],
+  "cases": 192,
+  "predictions": 4608,
+  "pilot": 84,
+  "combined_rows_sha256": "250046069af0fca1c36e8d1e49bea7a1419cdb99dfe3c8da07a7e4df04a5cbe2",
+  "combined_pilot_sha256": "4573c9065195dc1d346e1b4c7102ba08bf8e9ca072191e8f2ad8ed2d3cb30d3d"
+}

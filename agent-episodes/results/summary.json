@@ -1,0 +1,3981 @@
+{
+ "meta": {
+  "huginn": [
+   {
+    "kind": "meta",
+    "model": "huginn",
+    "spec": {
+     "repo": "tomg-group-umd/huginn-0125",
+     "revision": "bb6621b65e90b6a4b9b29ef88dc83866d450470c",
+     "kind": "raven",
+     "native": 32
+    },
+    "per": 4,
+    "base": 4,
+    "validation": {
+     "chunked_rel": 0.0010811375686898828,
+     "native_rel": 0.0,
+     "fork_rel": 0.001104585942812264,
+     "parent_rel": 0.001104585942812264,
+     "top_same": true,
+     "tokens": 533,
+     "tolerance": 0.1,
+     "passed": true
+    },
+    "load_seconds": 229.4,
+    "dtype": "float16",
+    "device": "Tesla T4"
+   },
+   {
+    "kind": "exp_done",
+    "exp": "a2",
+    "seconds": 9475.0
+   }
+  ],
+  "ouro14": [
+   {
+    "kind": "meta",
+    "model": "ouro14",
+    "spec": {
+     "repo": "ByteDance/Ouro-1.4B",
+     "revision": "574fa66cb8bf5abdc979642d01cf2b79b16bfab1",
+     "kind": "ouro",
+     "native": 4
+    },
+    "per": 24,
+    "base": 0,
+    "validation": {
+     "chunked_rel": 0.004227084573358297,
+     "native_rel": 0.0,
+     "fork_rel": 0.0035398779436945915,
+     "parent_rel": 0.0035398779436945915,
+     "top_same": true,
+     "tokens": 493,
+     "tolerance": 0.02,
+     "passed": true
+    },
+    "load_seconds": 81.6,
+    "dtype": "float16",
+    "device": "Tesla T4"
+   },
+   {
+    "kind": "exp_done",
+    "exp": "a1",
+    "seconds": 2479.0
+   },
+   {
+    "kind": "exp_done",
+    "exp": "a2",
+    "seconds": 4624.9
+   },
+   {
+    "kind": "exp_done",
+    "exp": "a3",
+    "seconds": 3817.7
+   }
+  ],
+  "ouro26": [
+   {
+    "kind": "meta",
+    "model": "ouro26",
+    "spec": {
+     "repo": "ByteDance/Ouro-2.6B",
+     "revision": "1ed04250da1a9936042725d302e81c8fa2ab5abd",
+     "kind": "ouro",
+     "native": 4
+    },
+    "per": 48,
+    "base": 0,
+    "validation": {
+     "chunked_rel": 0.003662566654384136,
+     "native_rel": 0.0,
+     "fork_rel": 0.004728685598820448,
+     "parent_rel": 0.004728685598820448,
+     "top_same": true,
+     "tokens": 493,
+     "tolerance": 0.02,
+     "passed": true
+    },
+    "load_seconds": 83.7,
+    "dtype": "float16",
+    "device": "Tesla T4"
+   },
+   {
+    "kind": "exp_done",
+    "exp": "a1",
+    "seconds": 4755.2
+   },
+   {
+    "kind": "exp_done",
+    "exp": "a2",
+    "seconds": 7420.7
+   },
+   {
+    "kind": "exp_done",
+    "exp": "a3",
+    "seconds": 7732.6
+   }
+  ],
+  "qwen": [
+   {
+    "kind": "meta",
+    "model": "qwen",
+    "spec": {
+     "repo": "Qwen/Qwen2.5-1.5B",
+     "revision": "8faed761d45a263340a0528343f099c05c9a4323",
+     "kind": "dense",
+     "native": 1
+    },
+    "per": 28,
+    "base": 0,
+    "validation": {
+     "chunked_rel": 0.0021465341560542583,
+     "native_rel": 0.0021212163846939802,
+     "fork_rel": 0.0018332584295421839,
+     "parent_rel": 0.0018332584295421839,
+     "top_same": true,
+     "tokens": 420,
+     "tolerance": 0.02,
+     "passed": true
+    },
+    "load_seconds": 31.8,
+    "dtype": "float16",
+    "device": "Tesla T4"
+   },
+   {
+    "kind": "exp_done",
+    "exp": "a1",
+    "seconds": 255.2
+   },
+   {
+    "kind": "exp_done",
+    "exp": "a2",
+    "seconds": 516.8
+   },
+   {
+    "kind": "exp_done",
+    "exp": "a3",
+    "seconds": 160.0
+   }
+  ],
+  "r4": [
+   {
+    "kind": "meta",
+    "model": "r4",
+    "spec": {
+     "repo": "smcleish/Recurrent-Llama-3.2-train-recurrence-4",
+     "revision": "c466903f9ab35d827438d6a3fffcca95c47a5c1e",
+     "kind": "raven",
+     "native": 4
+    },
+    "per": 6,
+    "base": 8,
+    "validation": {
+     "chunked_rel": 0.0013029129477217793,
+     "native_rel": 0.0,
+     "fork_rel": 0.0009895161492750049,
+     "parent_rel": 0.0009895161492750049,
+     "top_same": true,
+     "tokens": 365,
+     "tolerance": 0.05,
+     "passed": true
+    },
+    "load_seconds": 54.6,
+    "dtype": "float16",
+    "device": "Tesla T4"
+   },
+   {
+    "kind": "exp_done",
+    "exp": "a1",
+    "seconds": 1199.2
+   },
+   {
+    "kind": "exp_done",
+    "exp": "a2",
+    "seconds": 2689.4
+   },
+   {
+    "kind": "exp_done",
+    "exp": "a3",
+    "seconds": 614.6
+   }
+  ],
+  "regular": [
+   {
+    "kind": "meta",
+    "model": "regular",
+    "spec": {
+     "repo": "smcleish/Llama-3.2-non-recurrent-posttrained",
+     "revision": "004e96ace360c1a37c08f4555227136e845087b3",
+     "kind": "dense",
+     "native": 1
+    },
+    "per": 16,
+    "base": 0,
+    "validation": {
+     "chunked_rel": 0.0014703480992466211,
+     "native_rel": 0.0012009083293378353,
+     "fork_rel": 0.0011898090597242117,
+     "parent_rel": 0.0011898090597242117,
+     "top_same": true,
+     "tokens": 365,
+     "tolerance": 0.02,
+     "passed": true
+    },
+    "load_seconds": 70.2,
+    "dtype": "float16",
+    "device": "Tesla T4"
+   },
+   {
+    "kind": "exp_done",
+    "exp": "a1",
+    "seconds": 149.7
+   },
+   {
+    "kind": "exp_done",
+    "exp": "a2",
+    "seconds": 336.4
+   },
+   {
+    "kind": "exp_done",
+    "exp": "a3",
+    "seconds": 37.0
+   }
+  ]
+ },
+ "a1": {
+  "points": {
+   "ouro14 d=0 CF @1": 66.4,
+   "ouro14 d=0 CF @2": 99.2,
+   "ouro14 d=0 CF @3": 100.0,
+   "ouro14 d=0 CF @4": 100.0,
+   "ouro14 d=0 D0 @1": 83.6,
+   "ouro14 d=0 D0 @2": 100.0,
+   "ouro14 d=0 D0 @3": 100.0,
+   "ouro14 d=0 D0 @4": 100.0,
+   "ouro14 d=0 D1 @1": 67.2,
+   "ouro14 d=0 D1 @2": 100.0,
+   "ouro14 d=0 D1 @3": 100.0,
+   "ouro14 d=0 D1 @4": 100.0,
+   "ouro14 d=0 D2 @1": 0.0,
+   "ouro14 d=0 D2 @2": 1.6,
+   "ouro14 d=0 D2 @3": 24.2,
+   "ouro14 d=0 D2 @4": 21.9,
+   "ouro14 d=0 D3 @1": 34.4,
+   "ouro14 d=0 D3 @2": 82.0,
+   "ouro14 d=0 D3 @3": 91.4,
+   "ouro14 d=0 D3 @4": 91.4,
+   "ouro14 d=0 E @1": 0.0,
+   "ouro14 d=0 E @2": 8.6,
+   "ouro14 d=0 E @3": 78.1,
+   "ouro14 d=0 E @4": 83.6,
+   "ouro14 d=4 CF @1": 13.3,
+   "ouro14 d=4 CF @2": 29.7,
+   "ouro14 d=4 CF @3": 63.3,
+   "ouro14 d=4 CF @4": 84.4,
+   "ouro14 d=4 D0 @1": 87.5,
+   "ouro14 d=4 D0 @2": 100.0,
+   "ouro14 d=4 D0 @3": 100.0,
+   "ouro14 d=4 D0 @4": 100.0,
+   "ouro14 d=4 D1 @1": 15.6,
+   "ouro14 d=4 D1 @2": 37.5,
+   "ouro14 d=4 D1 @3": 83.6,
+   "ouro14 d=4 D1 @4": 95.3,
+   "ouro14 d=4 D2 @1": 0.0,
+   "ouro14 d=4 D2 @2": 0.0,
+   "ouro14 d=4 D2 @3": 2.3,
+   "ouro14 d=4 D2 @4": 2.3,
+   "ouro14 d=4 D3 @1": 7.0,
+   "ouro14 d=4 D3 @2": 28.1,
+   "ouro14 d=4 D3 @3": 66.4,
+   "ouro14 d=4 D3 @4": 87.5,
+   "ouro14 d=4 E @1": 0.0,
+   "ouro14 d=4 E @2": 8.6,
+   "ouro14 d=4 E @3": 78.1,
+   "ouro14 d=4 E @4": 83.6,
+   "ouro26 d=0 CF @1": 100.0,
+   "ouro26 d=0 CF @2": 100.0,
+   "ouro26 d=0 CF @3": 99.2,
+   "ouro26 d=0 CF @4": 98.4,
+   "ouro26 d=0 D0 @1": 100.0,
+   "ouro26 d=0 D0 @2": 100.0,
+   "ouro26 d=0 D0 @3": 100.0,
+   "ouro26 d=0 D0 @4": 100.0,
+   "ouro26 d=0 D1 @1": 100.0,
+   "ouro26 d=0 D1 @2": 100.0,
+   "ouro26 d=0 D1 @3": 100.0,
+   "ouro26 d=0 D1 @4": 100.0,
+   "ouro26 d=0 D2 @1": 0.0,
+   "ouro26 d=0 D2 @2": 53.9,
+   "ouro26 d=0 D2 @3": 70.3,
+   "ouro26 d=0 D2 @4": 64.8,
+   "ouro26 d=0 D3 @1": 63.3,
+   "ouro26 d=0 D3 @2": 89.8,
+   "ouro26 d=0 D3 @3": 92.2,
+   "ouro26 d=0 D3 @4": 93.8,
+   "ouro26 d=0 E @1": 0.0,
+   "ouro26 d=0 E @2": 18.0,
+   "ouro26 d=0 E @3": 98.4,
+   "ouro26 d=0 E @4": 100.0,
+   "ouro26 d=4 CF @1": 33.6,
+   "ouro26 d=4 CF @2": 48.4,
+   "ouro26 d=4 CF @3": 84.4,
+   "ouro26 d=4 CF @4": 96.1,
+   "ouro26 d=4 D0 @1": 100.0,
+   "ouro26 d=4 D0 @2": 100.0,
+   "ouro26 d=4 D0 @3": 100.0,
+   "ouro26 d=4 D0 @4": 100.0,
+   "ouro26 d=4 D1 @1": 37.5,
+   "ouro26 d=4 D1 @2": 68.8,
+   "ouro26 d=4 D1 @3": 96.9,
+   "ouro26 d=4 D1 @4": 99.2,
+   "ouro26 d=4 D2 @1": 0.0,
+   "ouro26 d=4 D2 @2": 0.8,
+   "ouro26 d=4 D2 @3": 7.8,
+   "ouro26 d=4 D2 @4": 7.0,
+   "ouro26 d=4 D3 @1": 18.8,
+   "ouro26 d=4 D3 @2": 64.8,
+   "ouro26 d=4 D3 @3": 87.5,
+   "ouro26 d=4 D3 @4": 93.0,
+   "ouro26 d=4 E @1": 0.0,
+   "ouro26 d=4 E @2": 18.0,
+   "ouro26 d=4 E @3": 98.4,
+   "ouro26 d=4 E @4": 100.0,
+   "qwen d=0 CF @1": 99.2,
+   "qwen d=0 D0 @1": 93.0,
+   "qwen d=0 D1 @1": 99.2,
+   "qwen d=0 D2 @1": 44.5,
+   "qwen d=0 D3 @1": 75.0,
+   "qwen d=0 E @1": 1.6,
+   "qwen d=4 CF @1": 40.6,
+   "qwen d=4 D0 @1": 93.0,
+   "qwen d=4 D1 @1": 68.8,
+   "qwen d=4 D2 @1": 2.3,
+   "qwen d=4 D3 @1": 31.2,
+   "qwen d=4 E @1": 1.6,
+   "r4 d=0 CF @1": 12.5,
+   "r4 d=0 CF @2": 12.5,
+   "r4 d=0 CF @4": 12.5,
+   "r4 d=0 CF @8": 12.5,
+   "r4 d=0 D0 @1": 93.8,
+   "r4 d=0 D0 @2": 93.0,
+   "r4 d=0 D0 @4": 98.4,
+   "r4 d=0 D0 @8": 98.4,
+   "r4 d=0 D1 @1": 12.5,
+   "r4 d=0 D1 @2": 12.5,
+   "r4 d=0 D1 @4": 12.5,
+   "r4 d=0 D1 @8": 12.5,
+   "r4 d=0 D2 @1": 9.4,
+   "r4 d=0 D2 @2": 2.3,
+   "r4 d=0 D2 @4": 8.6,
+   "r4 d=0 D2 @8": 3.9,
+   "r4 d=0 D3 @1": 24.2,
+   "r4 d=0 D3 @2": 27.3,
+   "r4 d=0 D3 @4": 27.3,
+   "r4 d=0 D3 @8": 27.3,
+   "r4 d=0 E @1": 0.0,
+   "r4 d=0 E @2": 0.0,
+   "r4 d=0 E @4": 0.0,
+   "r4 d=0 E @8": 0.0,
+   "r4 d=4 CF @1": 0.0,
+   "r4 d=4 CF @2": 4.7,
+   "r4 d=4 CF @4": 6.2,
+   "r4 d=4 CF @8": 6.2,
+   "r4 d=4 D0 @1": 93.8,
+   "r4 d=4 D0 @2": 93.0,
+   "r4 d=4 D0 @4": 98.4,
+   "r4 d=4 D0 @8": 98.4,
+   "r4 d=4 D1 @1": 0.0,
+   "r4 d=4 D1 @2": 7.0,
+   "r4 d=4 D1 @4": 7.0,
+   "r4 d=4 D1 @8": 7.0,
+   "r4 d=4 D2 @1": 18.8,
+   "r4 d=4 D2 @2": 1.6,
+   "r4 d=4 D2 @4": 2.3,
+   "r4 d=4 D2 @8": 0.0,
+   "r4 d=4 D3 @1": 3.9,
+   "r4 d=4 D3 @2": 7.8,
+   "r4 d=4 D3 @4": 6.2,
+   "r4 d=4 D3 @8": 8.6,
+   "r4 d=4 E @1": 0.0,
+   "r4 d=4 E @2": 0.0,
+   "r4 d=4 E @4": 0.0,
+   "r4 d=4 E @8": 0.0,
+   "regular d=0 CF @1": 13.3,
+   "regular d=0 D0 @1": 100.0,
+   "regular d=0 D1 @1": 13.3,
+   "regular d=0 D2 @1": 0.0,
+   "regular d=0 D3 @1": 25.8,
+   "regular d=0 E @1": 0.0,
+   "regular d=4 CF @1": 7.8,
+   "regular d=4 D0 @1": 100.0,
+   "regular d=4 D1 @1": 8.6,
+   "regular d=4 D2 @1": 0.0,
+   "regular d=4 D3 @1": 4.7,
+   "regular d=4 E @1": 0.0
+  },
+  "episodes": {
+   "ouro14 d=0 @1": 30.5,
+   "ouro14 d=0 @2": 81.2,
+   "ouro14 d=0 @3": 91.4,
+   "ouro14 d=0 @4": 91.4,
+   "ouro14 d=4 @1": 1.6,
+   "ouro14 d=4 @2": 8.6,
+   "ouro14 d=4 @3": 55.5,
+   "ouro14 d=4 @4": 85.2,
+   "ouro26 d=0 @1": 63.3,
+   "ouro26 d=0 @2": 89.8,
+   "ouro26 d=0 @3": 92.2,
+   "ouro26 d=0 @4": 93.8,
+   "ouro26 d=4 @1": 5.5,
+   "ouro26 d=4 @2": 43.8,
+   "ouro26 d=4 @3": 85.9,
+   "ouro26 d=4 @4": 91.4,
+   "qwen d=0 @1": 71.1,
+   "qwen d=4 @1": 17.2,
+   "r4 d=0 @1": 15.6,
+   "r4 d=0 @2": 14.1,
+   "r4 d=0 @4": 14.8,
+   "r4 d=0 @8": 13.3,
+   "r4 d=4 @1": 0.0,
+   "r4 d=4 @2": 0.8,
+   "r4 d=4 @4": 2.3,
+   "r4 d=4 @8": 2.3,
+   "regular d=0 @1": 14.8,
+   "regular d=4 @1": 1.6
+  },
+  "tests": {
+   "A1a ouro14": {
+    "gain_D1": {
+     "mean": 0.5781,
+     "lo": 0.4922,
+     "hi": 0.6641,
+     "n": 128
+    },
+    "gain_D0": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 128
+    },
+    "difference": {
+     "mean": 0.5781,
+     "lo": 0.4922,
+     "hi": 0.6641,
+     "n": 128
+    }
+   },
+   "A1c ouro14 D2 d=0 answer share": {
+    "1": 0.0,
+    "2": 1.6,
+    "3": 27.3,
+    "4": 24.2
+   },
+   "A1c ouro14 D2 d=4 answer share": {
+    "1": 0.0,
+    "2": 0.0,
+    "3": 2.3,
+    "4": 3.1
+   },
+   "A1c ouro14 D1 d=0 answer share": {
+    "1": 0.0,
+    "2": 0.0,
+    "3": 0.0,
+    "4": 0.0
+   },
+   "A1c ouro14 D1 d=4 answer share": {
+    "1": 0.0,
+    "2": 0.0,
+    "3": 0.0,
+    "4": 0.0
+   },
+   "A1d ouro14 CF d=0": {
+    "1": {
+     "record": 66.4,
+     "memory": 9.4
+    },
+    "2": {
+     "record": 99.2,
+     "memory": 0.0
+    },
+    "3": {
+     "record": 100.0,
+     "memory": 0.0
+    },
+    "4": {
+     "record": 100.0,
+     "memory": 0.0
+    }
+   },
+   "A1d ouro14 CF d=4": {
+    "1": {
+     "record": 13.3,
+     "memory": 5.5
+    },
+    "2": {
+     "record": 29.7,
+     "memory": 1.6
+    },
+    "3": {
+     "record": 63.3,
+     "memory": 0.8
+    },
+    "4": {
+     "record": 84.4,
+     "memory": 0.8
+    }
+   },
+   "A1e ouro14 d=0": {
+    "episode_ratio": {
+     "ratio": 1.125,
+     "lo": 1.0625,
+     "hi": 1.2062,
+     "n": 128
+    },
+    "point_ratios": {
+     "D0": 1.0,
+     "D1": 1.0,
+     "D3": 1.114
+    },
+    "product": 1.114
+   },
+   "A1e ouro14 d=4": {
+    "episode_ratio": {
+     "ratio": 9.9091,
+     "lo": 6.2941,
+     "hi": 21.4,
+     "n": 128
+    },
+    "point_ratios": {
+     "D0": 1.0,
+     "D1": 2.542,
+     "D3": 3.111
+    },
+    "product": 7.907
+   },
+   "A1a ouro26": {
+    "gain_D1": {
+     "mean": 0.3047,
+     "lo": 0.2266,
+     "hi": 0.3828,
+     "n": 128
+    },
+    "gain_D0": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 128
+    },
+    "difference": {
+     "mean": 0.3047,
+     "lo": 0.2266,
+     "hi": 0.3828,
+     "n": 128
+    }
+   },
+   "A1c ouro26 D2 d=0 answer share": {
+    "1": 0.0,
+    "2": 60.2,
+    "3": 71.9,
+    "4": 67.2
+   },
+   "A1c ouro26 D2 d=4 answer share": {
+    "1": 0.8,
+    "2": 0.8,
+    "3": 8.6,
+    "4": 7.0
+   },
+   "A1c ouro26 D1 d=0 answer share": {
+    "1": 0.0,
+    "2": 0.0,
+    "3": 0.0,
+    "4": 0.0
+   },
+   "A1c ouro26 D1 d=4 answer share": {
+    "1": 2.3,
+    "2": 0.0,
+    "3": 0.0,
+    "4": 0.0
+   },
+   "A1d ouro26 CF d=0": {
+    "1": {
+     "record": 100.0,
+     "memory": 0.0
+    },
+    "2": {
+     "record": 100.0,
+     "memory": 0.0
+    },
+    "3": {
+     "record": 99.2,
+     "memory": 0.8
+    },
+    "4": {
+     "record": 98.4,
+     "memory": 1.6
+    }
+   },
+   "A1d ouro26 CF d=4": {
+    "1": {
+     "record": 33.6,
+     "memory": 0.8
+    },
+    "2": {
+     "record": 48.4,
+     "memory": 1.6
+    },
+    "3": {
+     "record": 84.4,
+     "memory": 3.1
+    },
+    "4": {
+     "record": 96.1,
+     "memory": 1.6
+    }
+   },
+   "A1e ouro26 d=0": {
+    "episode_ratio": {
+     "ratio": 1.0435,
+     "lo": 1.0,
+     "hi": 1.1,
+     "n": 128
+    },
+    "point_ratios": {
+     "D0": 1.0,
+     "D1": 1.0,
+     "D3": 1.043
+    },
+    "product": 1.043
+   },
+   "A1e ouro26 d=4": {
+    "episode_ratio": {
+     "ratio": 2.0893,
+     "lo": 1.75,
+     "hi": 2.5556,
+     "n": 128
+    },
+    "point_ratios": {
+     "D0": 1.0,
+     "D1": 1.443,
+     "D3": 1.434
+    },
+    "product": 2.069
+   }
+  }
+ },
+ "a2": {
+  "cells": {
+   "huginn h=1 m=0 @4": {
+    "success": 29.2,
+    "first_booking": 29.2,
+    "redundant": 1.71,
+    "premature": 0.0,
+    "calls": 3.42,
+    "n": 24
+   },
+   "huginn h=1 m=0 @8": {
+    "success": 95.8,
+    "first_booking": 95.8,
+    "redundant": 1.12,
+    "premature": 0.0,
+    "calls": 2.08,
+    "n": 24
+   },
+   "huginn h=1 m=0 @16": {
+    "success": 100.0,
+    "first_booking": 100.0,
+    "redundant": 1.0,
+    "premature": 0.0,
+    "calls": 2.0,
+    "n": 24
+   },
+   "huginn h=1 m=0 @32": {
+    "success": 100.0,
+    "first_booking": 100.0,
+    "redundant": 1.0,
+    "premature": 0.0,
+    "calls": 2.0,
+    "n": 24
+   },
+   "huginn h=1 m=1 @4": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 3.0,
+    "premature": 0.0,
+    "calls": 4.0,
+    "n": 24
+   },
+   "huginn h=1 m=1 @8": {
+    "success": 70.8,
+    "first_booking": 70.8,
+    "redundant": 0.88,
+    "premature": 0.0,
+    "calls": 2.58,
+    "n": 24
+   },
+   "huginn h=1 m=1 @16": {
+    "success": 100.0,
+    "first_booking": 100.0,
+    "redundant": 0.0,
+    "premature": 0.0,
+    "calls": 2.0,
+    "n": 24
+   },
+   "huginn h=1 m=1 @32": {
+    "success": 100.0,
+    "first_booking": 100.0,
+    "redundant": 0.0,
+    "premature": 0.0,
+    "calls": 2.0,
+    "n": 24
+   },
+   "huginn h=2 m=0 @4": {
+    "success": 16.7,
+    "first_booking": 8.3,
+    "redundant": 2.92,
+    "premature": 0.0,
+    "calls": 4.75,
+    "n": 24
+   },
+   "huginn h=2 m=0 @8": {
+    "success": 58.3,
+    "first_booking": 54.2,
+    "redundant": 1.88,
+    "premature": 0.0,
+    "calls": 3.33,
+    "n": 24
+   },
+   "huginn h=2 m=0 @16": {
+    "success": 70.8,
+    "first_booking": 66.7,
+    "redundant": 2.17,
+    "premature": 0.0,
+    "calls": 3.04,
+    "n": 24
+   },
+   "huginn h=2 m=0 @32": {
+    "success": 75.0,
+    "first_booking": 62.5,
+    "redundant": 2.71,
+    "premature": 0.0,
+    "calls": 3.75,
+    "n": 24
+   },
+   "huginn h=2 m=1 @4": {
+    "success": 20.8,
+    "first_booking": 20.8,
+    "redundant": 1.25,
+    "premature": 1.71,
+    "calls": 4.38,
+    "n": 24
+   },
+   "huginn h=2 m=1 @8": {
+    "success": 58.3,
+    "first_booking": 58.3,
+    "redundant": 0.0,
+    "premature": 0.62,
+    "calls": 3.25,
+    "n": 24
+   },
+   "huginn h=2 m=1 @16": {
+    "success": 95.8,
+    "first_booking": 95.8,
+    "redundant": 0.0,
+    "premature": 0.04,
+    "calls": 2.25,
+    "n": 24
+   },
+   "huginn h=2 m=1 @32": {
+    "success": 87.5,
+    "first_booking": 87.5,
+    "redundant": 0.12,
+    "premature": 0.0,
+    "calls": 2.79,
+    "n": 24
+   },
+   "huginn h=2 m=2 @4": {
+    "success": 4.2,
+    "first_booking": 4.2,
+    "redundant": 2.88,
+    "premature": 0.0,
+    "calls": 4.92,
+    "n": 24
+   },
+   "huginn h=2 m=2 @8": {
+    "success": 100.0,
+    "first_booking": 100.0,
+    "redundant": 0.0,
+    "premature": 0.0,
+    "calls": 3.0,
+    "n": 24
+   },
+   "huginn h=2 m=2 @16": {
+    "success": 100.0,
+    "first_booking": 100.0,
+    "redundant": 0.0,
+    "premature": 0.0,
+    "calls": 3.0,
+    "n": 24
+   },
+   "huginn h=2 m=2 @32": {
+    "success": 100.0,
+    "first_booking": 100.0,
+    "redundant": 0.0,
+    "premature": 0.0,
+    "calls": 3.0,
+    "n": 24
+   },
+   "huginn h=3 m=0 @4": {
+    "success": 16.7,
+    "first_booking": 16.7,
+    "redundant": 1.21,
+    "premature": 0.0,
+    "calls": 5.33,
+    "n": 24
+   },
+   "huginn h=3 m=0 @8": {
+    "success": 50.0,
+    "first_booking": 29.2,
+    "redundant": 2.88,
+    "premature": 0.0,
+    "calls": 4.58,
+    "n": 24
+   },
+   "huginn h=3 m=0 @16": {
+    "success": 58.3,
+    "first_booking": 54.2,
+    "redundant": 3.67,
+    "premature": 0.0,
+    "calls": 4.42,
+    "n": 24
+   },
+   "huginn h=3 m=0 @32": {
+    "success": 37.5,
+    "first_booking": 33.3,
+    "redundant": 4.46,
+    "premature": 0.0,
+    "calls": 5.0,
+    "n": 24
+   },
+   "huginn h=3 m=1 @4": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 6.0,
+    "premature": 0.0,
+    "calls": 6.0,
+    "n": 24
+   },
+   "huginn h=3 m=1 @8": {
+    "success": 4.2,
+    "first_booking": 4.2,
+    "redundant": 4.67,
+    "premature": 0.08,
+    "calls": 5.92,
+    "n": 24
+   },
+   "huginn h=3 m=1 @16": {
+    "success": 4.2,
+    "first_booking": 4.2,
+    "redundant": 4.12,
+    "premature": 0.08,
+    "calls": 5.88,
+    "n": 24
+   },
+   "huginn h=3 m=1 @32": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 5.25,
+    "premature": 0.0,
+    "calls": 6.0,
+    "n": 24
+   },
+   "huginn h=3 m=2 @4": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 5.0,
+    "premature": 0.0,
+    "calls": 6.0,
+    "n": 24
+   },
+   "huginn h=3 m=2 @8": {
+    "success": 41.7,
+    "first_booking": 41.7,
+    "redundant": 1.25,
+    "premature": 0.5,
+    "calls": 5.25,
+    "n": 24
+   },
+   "huginn h=3 m=2 @16": {
+    "success": 25.0,
+    "first_booking": 20.8,
+    "redundant": 0.08,
+    "premature": 0.04,
+    "calls": 5.46,
+    "n": 24
+   },
+   "huginn h=3 m=2 @32": {
+    "success": 87.5,
+    "first_booking": 79.2,
+    "redundant": 0.0,
+    "premature": 0.08,
+    "calls": 3.62,
+    "n": 24
+   },
+   "huginn h=4 m=0 @4": {
+    "success": 20.8,
+    "first_booking": 20.8,
+    "redundant": 1.5,
+    "premature": 0.0,
+    "calls": 5.96,
+    "n": 24
+   },
+   "huginn h=4 m=0 @8": {
+    "success": 25.0,
+    "first_booking": 16.7,
+    "redundant": 4.75,
+    "premature": 0.0,
+    "calls": 6.21,
+    "n": 24
+   },
+   "huginn h=4 m=0 @16": {
+    "success": 20.8,
+    "first_booking": 20.8,
+    "redundant": 5.96,
+    "premature": 0.0,
+    "calls": 6.29,
+    "n": 24
+   },
+   "huginn h=4 m=0 @32": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 6.92,
+    "premature": 0.0,
+    "calls": 7.0,
+    "n": 24
+   },
+   "huginn h=4 m=1 @4": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 6.92,
+    "premature": 0.0,
+    "calls": 7.0,
+    "n": 24
+   },
+   "huginn h=4 m=1 @8": {
+    "success": 4.2,
+    "first_booking": 4.2,
+    "redundant": 5.67,
+    "premature": 0.0,
+    "calls": 6.92,
+    "n": 24
+   },
+   "huginn h=4 m=1 @16": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 5.46,
+    "premature": 0.0,
+    "calls": 7.0,
+    "n": 24
+   },
+   "huginn h=4 m=1 @32": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 5.83,
+    "premature": 0.0,
+    "calls": 7.0,
+    "n": 24
+   },
+   "huginn h=4 m=2 @4": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 7.0,
+    "premature": 0.0,
+    "calls": 7.0,
+    "n": 24
+   },
+   "huginn h=4 m=2 @8": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 5.58,
+    "premature": 0.0,
+    "calls": 7.0,
+    "n": 24
+   },
+   "huginn h=4 m=2 @16": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 5.33,
+    "premature": 0.0,
+    "calls": 7.0,
+    "n": 24
+   },
+   "huginn h=4 m=2 @32": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 5.5,
+    "premature": 0.0,
+    "calls": 7.0,
+    "n": 24
+   },
+   "huginn h=6 m=0 @4": {
+    "success": 12.5,
+    "first_booking": 12.5,
+    "redundant": 4.67,
+    "premature": 0.0,
+    "calls": 8.12,
+    "n": 24
+   },
+   "huginn h=6 m=0 @8": {
+    "success": 20.8,
+    "first_booking": 16.7,
+    "redundant": 5.38,
+    "premature": 0.0,
+    "calls": 7.62,
+    "n": 24
+   },
+   "huginn h=6 m=0 @16": {
+    "success": 33.3,
+    "first_booking": 25.0,
+    "redundant": 6.04,
+    "premature": 0.0,
+    "calls": 7.67,
+    "n": 24
+   },
+   "huginn h=6 m=0 @32": {
+    "success": 33.3,
+    "first_booking": 29.2,
+    "redundant": 7.25,
+    "premature": 0.0,
+    "calls": 7.92,
+    "n": 24
+   },
+   "huginn h=6 m=1 @4": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 8.79,
+    "premature": 0.0,
+    "calls": 9.0,
+    "n": 24
+   },
+   "huginn h=6 m=1 @8": {
+    "success": 4.2,
+    "first_booking": 4.2,
+    "redundant": 7.21,
+    "premature": 0.0,
+    "calls": 8.92,
+    "n": 24
+   },
+   "huginn h=6 m=1 @16": {
+    "success": 50.0,
+    "first_booking": 50.0,
+    "redundant": 5.42,
+    "premature": 0.17,
+    "calls": 7.5,
+    "n": 24
+   },
+   "huginn h=6 m=1 @32": {
+    "success": 25.0,
+    "first_booking": 20.8,
+    "redundant": 6.71,
+    "premature": 0.04,
+    "calls": 8.25,
+    "n": 24
+   },
+   "huginn h=6 m=2 @4": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 8.42,
+    "premature": 0.0,
+    "calls": 9.0,
+    "n": 24
+   },
+   "huginn h=6 m=2 @8": {
+    "success": 12.5,
+    "first_booking": 12.5,
+    "redundant": 6.0,
+    "premature": 0.12,
+    "calls": 8.75,
+    "n": 24
+   },
+   "huginn h=6 m=2 @16": {
+    "success": 62.5,
+    "first_booking": 62.5,
+    "redundant": 3.29,
+    "premature": 0.5,
+    "calls": 7.0,
+    "n": 24
+   },
+   "huginn h=6 m=2 @32": {
+    "success": 50.0,
+    "first_booking": 45.8,
+    "redundant": 3.67,
+    "premature": 0.75,
+    "calls": 7.54,
+    "n": 24
+   },
+   "ouro14 h=1 m=0 @1": {
+    "success": 85.9,
+    "first_booking": 79.7,
+    "redundant": 1.02,
+    "premature": 0.0,
+    "calls": 2.36,
+    "n": 64
+   },
+   "ouro14 h=1 m=0 @2": {
+    "success": 98.4,
+    "first_booking": 98.4,
+    "redundant": 1.06,
+    "premature": 0.0,
+    "calls": 2.05,
+    "n": 64
+   },
+   "ouro14 h=1 m=0 @3": {
+    "success": 100.0,
+    "first_booking": 100.0,
+    "redundant": 1.0,
+    "premature": 0.0,
+    "calls": 2.0,
+    "n": 64
+   },
+   "ouro14 h=1 m=0 @4": {
+    "success": 100.0,
+    "first_booking": 100.0,
+    "redundant": 1.0,
+    "premature": 0.0,
+    "calls": 2.0,
+    "n": 64
+   },
+   "ouro14 h=1 m=1 @1": {
+    "success": 54.7,
+    "first_booking": 54.7,
+    "redundant": 1.36,
+    "premature": 0.0,
+    "calls": 2.91,
+    "n": 64
+   },
+   "ouro14 h=1 m=1 @2": {
+    "success": 100.0,
+    "first_booking": 100.0,
+    "redundant": 0.0,
+    "premature": 0.0,
+    "calls": 2.0,
+    "n": 64
+   },
+   "ouro14 h=1 m=1 @3": {
+    "success": 100.0,
+    "first_booking": 100.0,
+    "redundant": 0.0,
+    "premature": 0.0,
+    "calls": 2.0,
+    "n": 64
+   },
+   "ouro14 h=1 m=1 @4": {
+    "success": 100.0,
+    "first_booking": 100.0,
+    "redundant": 0.0,
+    "premature": 0.0,
+    "calls": 2.0,
+    "n": 64
+   },
+   "ouro14 h=2 m=0 @1": {
+    "success": 64.1,
+    "first_booking": 46.9,
+    "redundant": 1.38,
+    "premature": 0.0,
+    "calls": 3.38,
+    "n": 64
+   },
+   "ouro14 h=2 m=0 @2": {
+    "success": 89.1,
+    "first_booking": 89.1,
+    "redundant": 1.73,
+    "premature": 0.0,
+    "calls": 2.75,
+    "n": 64
+   },
+   "ouro14 h=2 m=0 @3": {
+    "success": 100.0,
+    "first_booking": 100.0,
+    "redundant": 1.61,
+    "premature": 0.0,
+    "calls": 2.61,
+    "n": 64
+   },
+   "ouro14 h=2 m=0 @4": {
+    "success": 98.4,
+    "first_booking": 98.4,
+    "redundant": 1.56,
+    "premature": 0.0,
+    "calls": 2.58,
+    "n": 64
+   },
+   "ouro14 h=2 m=1 @1": {
+    "success": 59.4,
+    "first_booking": 59.4,
+    "redundant": 0.0,
+    "premature": 1.62,
+    "calls": 3.22,
+    "n": 64
+   },
+   "ouro14 h=2 m=1 @2": {
+    "success": 96.9,
+    "first_booking": 96.9,
+    "redundant": 0.95,
+    "premature": 0.05,
+    "calls": 2.97,
+    "n": 64
+   },
+   "ouro14 h=2 m=1 @3": {
+    "success": 100.0,
+    "first_booking": 100.0,
+    "redundant": 1.0,
+    "premature": 0.0,
+    "calls": 3.0,
+    "n": 64
+   },
+   "ouro14 h=2 m=1 @4": {
+    "success": 100.0,
+    "first_booking": 100.0,
+    "redundant": 1.0,
+    "premature": 0.0,
+    "calls": 3.0,
+    "n": 64
+   },
+   "ouro14 h=2 m=2 @1": {
+    "success": 100.0,
+    "first_booking": 100.0,
+    "redundant": 0.0,
+    "premature": 0.0,
+    "calls": 3.0,
+    "n": 64
+   },
+   "ouro14 h=2 m=2 @2": {
+    "success": 100.0,
+    "first_booking": 100.0,
+    "redundant": 0.0,
+    "premature": 0.0,
+    "calls": 3.0,
+    "n": 64
+   },
+   "ouro14 h=2 m=2 @3": {
+    "success": 100.0,
+    "first_booking": 100.0,
+    "redundant": 0.0,
+    "premature": 0.0,
+    "calls": 3.0,
+    "n": 64
+   },
+   "ouro14 h=2 m=2 @4": {
+    "success": 100.0,
+    "first_booking": 100.0,
+    "redundant": 0.0,
+    "premature": 0.0,
+    "calls": 3.0,
+    "n": 64
+   },
+   "ouro14 h=3 m=0 @1": {
+    "success": 34.4,
+    "first_booking": 21.9,
+    "redundant": 1.31,
+    "premature": 0.0,
+    "calls": 4.86,
+    "n": 64
+   },
+   "ouro14 h=3 m=0 @2": {
+    "success": 7.8,
+    "first_booking": 7.8,
+    "redundant": 5.64,
+    "premature": 0.0,
+    "calls": 5.81,
+    "n": 64
+   },
+   "ouro14 h=3 m=0 @3": {
+    "success": 59.4,
+    "first_booking": 59.4,
+    "redundant": 3.12,
+    "premature": 0.0,
+    "calls": 4.14,
+    "n": 64
+   },
+   "ouro14 h=3 m=0 @4": {
+    "success": 79.7,
+    "first_booking": 79.7,
+    "redundant": 3.41,
+    "premature": 0.0,
+    "calls": 4.31,
+    "n": 64
+   },
+   "ouro14 h=3 m=1 @1": {
+    "success": 50.0,
+    "first_booking": 48.4,
+    "redundant": 2.25,
+    "premature": 0.72,
+    "calls": 4.53,
+    "n": 64
+   },
+   "ouro14 h=3 m=1 @2": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 3.05,
+    "premature": 0.0,
+    "calls": 6.0,
+    "n": 64
+   },
+   "ouro14 h=3 m=1 @3": {
+    "success": 31.2,
+    "first_booking": 31.2,
+    "redundant": 2.59,
+    "premature": 0.12,
+    "calls": 5.12,
+    "n": 64
+   },
+   "ouro14 h=3 m=1 @4": {
+    "success": 79.7,
+    "first_booking": 79.7,
+    "redundant": 1.83,
+    "premature": 0.09,
+    "calls": 4.03,
+    "n": 64
+   },
+   "ouro14 h=3 m=2 @1": {
+    "success": 35.9,
+    "first_booking": 34.4,
+    "redundant": 1.88,
+    "premature": 0.61,
+    "calls": 4.97,
+    "n": 64
+   },
+   "ouro14 h=3 m=2 @2": {
+    "success": 1.6,
+    "first_booking": 1.6,
+    "redundant": 3.95,
+    "premature": 0.0,
+    "calls": 5.97,
+    "n": 64
+   },
+   "ouro14 h=3 m=2 @3": {
+    "success": 40.6,
+    "first_booking": 40.6,
+    "redundant": 2.78,
+    "premature": 0.0,
+    "calls": 5.19,
+    "n": 64
+   },
+   "ouro14 h=3 m=2 @4": {
+    "success": 100.0,
+    "first_booking": 100.0,
+    "redundant": 1.0,
+    "premature": 0.0,
+    "calls": 4.0,
+    "n": 64
+   },
+   "ouro14 h=4 m=0 @1": {
+    "success": 40.6,
+    "first_booking": 32.8,
+    "redundant": 1.47,
+    "premature": 0.0,
+    "calls": 5.12,
+    "n": 64
+   },
+   "ouro14 h=4 m=0 @2": {
+    "success": 4.7,
+    "first_booking": 4.7,
+    "redundant": 6.86,
+    "premature": 0.0,
+    "calls": 6.92,
+    "n": 64
+   },
+   "ouro14 h=4 m=0 @3": {
+    "success": 26.6,
+    "first_booking": 26.6,
+    "redundant": 6.06,
+    "premature": 0.0,
+    "calls": 6.44,
+    "n": 64
+   },
+   "ouro14 h=4 m=0 @4": {
+    "success": 59.4,
+    "first_booking": 57.8,
+    "redundant": 4.5,
+    "premature": 0.0,
+    "calls": 5.3,
+    "n": 64
+   },
+   "ouro14 h=4 m=1 @1": {
+    "success": 42.2,
+    "first_booking": 37.5,
+    "redundant": 3.5,
+    "premature": 0.75,
+    "calls": 5.88,
+    "n": 64
+   },
+   "ouro14 h=4 m=1 @2": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 4.95,
+    "premature": 0.0,
+    "calls": 7.0,
+    "n": 64
+   },
+   "ouro14 h=4 m=1 @3": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 4.55,
+    "premature": 0.0,
+    "calls": 7.0,
+    "n": 64
+   },
+   "ouro14 h=4 m=1 @4": {
+    "success": 3.1,
+    "first_booking": 3.1,
+    "redundant": 4.45,
+    "premature": 0.0,
+    "calls": 6.91,
+    "n": 64
+   },
+   "ouro14 h=4 m=2 @1": {
+    "success": 12.5,
+    "first_booking": 12.5,
+    "redundant": 4.23,
+    "premature": 0.27,
+    "calls": 6.62,
+    "n": 64
+   },
+   "ouro14 h=4 m=2 @2": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 2.48,
+    "premature": 0.0,
+    "calls": 7.0,
+    "n": 64
+   },
+   "ouro14 h=4 m=2 @3": {
+    "success": 4.7,
+    "first_booking": 4.7,
+    "redundant": 1.73,
+    "premature": 0.02,
+    "calls": 6.86,
+    "n": 64
+   },
+   "ouro14 h=4 m=2 @4": {
+    "success": 6.2,
+    "first_booking": 6.2,
+    "redundant": 1.23,
+    "premature": 0.0,
+    "calls": 6.81,
+    "n": 64
+   },
+   "ouro14 h=6 m=0 @1": {
+    "success": 40.6,
+    "first_booking": 37.5,
+    "redundant": 4.12,
+    "premature": 0.0,
+    "calls": 6.3,
+    "n": 64
+   },
+   "ouro14 h=6 m=0 @2": {
+    "success": 32.8,
+    "first_booking": 32.8,
+    "redundant": 7.61,
+    "premature": 0.0,
+    "calls": 8.02,
+    "n": 64
+   },
+   "ouro14 h=6 m=0 @3": {
+    "success": 82.8,
+    "first_booking": 82.8,
+    "redundant": 5.19,
+    "premature": 0.0,
+    "calls": 6.33,
+    "n": 64
+   },
+   "ouro14 h=6 m=0 @4": {
+    "success": 89.1,
+    "first_booking": 89.1,
+    "redundant": 5.42,
+    "premature": 0.0,
+    "calls": 6.53,
+    "n": 64
+   },
+   "ouro14 h=6 m=1 @1": {
+    "success": 34.4,
+    "first_booking": 34.4,
+    "redundant": 6.16,
+    "premature": 0.41,
+    "calls": 7.97,
+    "n": 64
+   },
+   "ouro14 h=6 m=1 @2": {
+    "success": 3.1,
+    "first_booking": 3.1,
+    "redundant": 6.89,
+    "premature": 0.03,
+    "calls": 8.94,
+    "n": 64
+   },
+   "ouro14 h=6 m=1 @3": {
+    "success": 56.2,
+    "first_booking": 56.2,
+    "redundant": 5.44,
+    "premature": 0.09,
+    "calls": 7.42,
+    "n": 64
+   },
+   "ouro14 h=6 m=1 @4": {
+    "success": 81.2,
+    "first_booking": 81.2,
+    "redundant": 4.64,
+    "premature": 0.12,
+    "calls": 6.77,
+    "n": 64
+   },
+   "ouro14 h=6 m=2 @1": {
+    "success": 40.6,
+    "first_booking": 40.6,
+    "redundant": 4.64,
+    "premature": 0.69,
+    "calls": 7.78,
+    "n": 64
+   },
+   "ouro14 h=6 m=2 @2": {
+    "success": 20.3,
+    "first_booking": 20.3,
+    "redundant": 4.94,
+    "premature": 0.03,
+    "calls": 8.5,
+    "n": 64
+   },
+   "ouro14 h=6 m=2 @3": {
+    "success": 73.4,
+    "first_booking": 73.4,
+    "redundant": 3.78,
+    "premature": 0.08,
+    "calls": 6.97,
+    "n": 64
+   },
+   "ouro14 h=6 m=2 @4": {
+    "success": 89.1,
+    "first_booking": 89.1,
+    "redundant": 3.5,
+    "premature": 0.11,
+    "calls": 6.61,
+    "n": 64
+   },
+   "ouro26 h=1 m=0 @1": {
+    "success": 100.0,
+    "first_booking": 100.0,
+    "redundant": 1.03,
+    "premature": 0.0,
+    "calls": 2.03,
+    "n": 64
+   },
+   "ouro26 h=1 m=0 @2": {
+    "success": 100.0,
+    "first_booking": 100.0,
+    "redundant": 1.0,
+    "premature": 0.0,
+    "calls": 2.0,
+    "n": 64
+   },
+   "ouro26 h=1 m=0 @3": {
+    "success": 100.0,
+    "first_booking": 100.0,
+    "redundant": 1.0,
+    "premature": 0.0,
+    "calls": 2.0,
+    "n": 64
+   },
+   "ouro26 h=1 m=0 @4": {
+    "success": 100.0,
+    "first_booking": 100.0,
+    "redundant": 1.0,
+    "premature": 0.0,
+    "calls": 2.0,
+    "n": 64
+   },
+   "ouro26 h=1 m=1 @1": {
+    "success": 26.6,
+    "first_booking": 26.6,
+    "redundant": 2.3,
+    "premature": 0.0,
+    "calls": 3.56,
+    "n": 64
+   },
+   "ouro26 h=1 m=1 @2": {
+    "success": 79.7,
+    "first_booking": 79.7,
+    "redundant": 1.0,
+    "premature": 0.0,
+    "calls": 2.8,
+    "n": 64
+   },
+   "ouro26 h=1 m=1 @3": {
+    "success": 100.0,
+    "first_booking": 100.0,
+    "redundant": 0.0,
+    "premature": 0.0,
+    "calls": 2.0,
+    "n": 64
+   },
+   "ouro26 h=1 m=1 @4": {
+    "success": 100.0,
+    "first_booking": 100.0,
+    "redundant": 0.0,
+    "premature": 0.0,
+    "calls": 2.0,
+    "n": 64
+   },
+   "ouro26 h=2 m=0 @1": {
+    "success": 37.5,
+    "first_booking": 37.5,
+    "redundant": 3.09,
+    "premature": 0.0,
+    "calls": 4.16,
+    "n": 64
+   },
+   "ouro26 h=2 m=0 @2": {
+    "success": 93.8,
+    "first_booking": 79.7,
+    "redundant": 1.44,
+    "premature": 0.0,
+    "calls": 2.61,
+    "n": 64
+   },
+   "ouro26 h=2 m=0 @3": {
+    "success": 95.3,
+    "first_booking": 95.3,
+    "redundant": 1.0,
+    "premature": 0.0,
+    "calls": 2.05,
+    "n": 64
+   },
+   "ouro26 h=2 m=0 @4": {
+    "success": 100.0,
+    "first_booking": 100.0,
+    "redundant": 1.0,
+    "premature": 0.0,
+    "calls": 2.0,
+    "n": 64
+   },
+   "ouro26 h=2 m=1 @1": {
+    "success": 54.7,
+    "first_booking": 53.1,
+    "redundant": 0.75,
+    "premature": 0.67,
+    "calls": 3.41,
+    "n": 64
+   },
+   "ouro26 h=2 m=1 @2": {
+    "success": 100.0,
+    "first_booking": 95.3,
+    "redundant": 0.0,
+    "premature": 0.05,
+    "calls": 2.09,
+    "n": 64
+   },
+   "ouro26 h=2 m=1 @3": {
+    "success": 100.0,
+    "first_booking": 100.0,
+    "redundant": 0.0,
+    "premature": 0.0,
+    "calls": 2.0,
+    "n": 64
+   },
+   "ouro26 h=2 m=1 @4": {
+    "success": 100.0,
+    "first_booking": 100.0,
+    "redundant": 0.03,
+    "premature": 0.0,
+    "calls": 2.03,
+    "n": 64
+   },
+   "ouro26 h=2 m=2 @1": {
+    "success": 100.0,
+    "first_booking": 100.0,
+    "redundant": 0.17,
+    "premature": 0.0,
+    "calls": 3.17,
+    "n": 64
+   },
+   "ouro26 h=2 m=2 @2": {
+    "success": 100.0,
+    "first_booking": 100.0,
+    "redundant": 0.0,
+    "premature": 0.0,
+    "calls": 3.0,
+    "n": 64
+   },
+   "ouro26 h=2 m=2 @3": {
+    "success": 100.0,
+    "first_booking": 100.0,
+    "redundant": 0.0,
+    "premature": 0.0,
+    "calls": 3.0,
+    "n": 64
+   },
+   "ouro26 h=2 m=2 @4": {
+    "success": 100.0,
+    "first_booking": 100.0,
+    "redundant": 0.0,
+    "premature": 0.0,
+    "calls": 3.0,
+    "n": 64
+   },
+   "ouro26 h=3 m=0 @1": {
+    "success": 6.2,
+    "first_booking": 6.2,
+    "redundant": 5.73,
+    "premature": 0.0,
+    "calls": 5.92,
+    "n": 64
+   },
+   "ouro26 h=3 m=0 @2": {
+    "success": 67.2,
+    "first_booking": 59.4,
+    "redundant": 4.02,
+    "premature": 0.0,
+    "calls": 4.86,
+    "n": 64
+   },
+   "ouro26 h=3 m=0 @3": {
+    "success": 90.6,
+    "first_booking": 90.6,
+    "redundant": 2.03,
+    "premature": 0.0,
+    "calls": 3.12,
+    "n": 64
+   },
+   "ouro26 h=3 m=0 @4": {
+    "success": 98.4,
+    "first_booking": 95.3,
+    "redundant": 1.97,
+    "premature": 0.0,
+    "calls": 3.02,
+    "n": 64
+   },
+   "ouro26 h=3 m=1 @1": {
+    "success": 9.4,
+    "first_booking": 9.4,
+    "redundant": 4.88,
+    "premature": 0.03,
+    "calls": 5.92,
+    "n": 64
+   },
+   "ouro26 h=3 m=1 @2": {
+    "success": 23.4,
+    "first_booking": 21.9,
+    "redundant": 3.09,
+    "premature": 0.06,
+    "calls": 5.62,
+    "n": 64
+   },
+   "ouro26 h=3 m=1 @3": {
+    "success": 96.9,
+    "first_booking": 95.3,
+    "redundant": 1.02,
+    "premature": 0.05,
+    "calls": 3.08,
+    "n": 64
+   },
+   "ouro26 h=3 m=1 @4": {
+    "success": 96.9,
+    "first_booking": 96.9,
+    "redundant": 1.02,
+    "premature": 0.03,
+    "calls": 3.05,
+    "n": 64
+   },
+   "ouro26 h=3 m=2 @1": {
+    "success": 46.9,
+    "first_booking": 46.9,
+    "redundant": 2.55,
+    "premature": 0.38,
+    "calls": 5.44,
+    "n": 64
+   },
+   "ouro26 h=3 m=2 @2": {
+    "success": 6.2,
+    "first_booking": 6.2,
+    "redundant": 2.97,
+    "premature": 0.02,
+    "calls": 5.86,
+    "n": 64
+   },
+   "ouro26 h=3 m=2 @3": {
+    "success": 100.0,
+    "first_booking": 100.0,
+    "redundant": 0.0,
+    "premature": 0.0,
+    "calls": 3.0,
+    "n": 64
+   },
+   "ouro26 h=3 m=2 @4": {
+    "success": 100.0,
+    "first_booking": 100.0,
+    "redundant": 0.03,
+    "premature": 0.0,
+    "calls": 3.03,
+    "n": 64
+   },
+   "ouro26 h=4 m=0 @1": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 7.0,
+    "premature": 0.0,
+    "calls": 7.0,
+    "n": 64
+   },
+   "ouro26 h=4 m=0 @2": {
+    "success": 26.6,
+    "first_booking": 26.6,
+    "redundant": 6.0,
+    "premature": 0.0,
+    "calls": 6.36,
+    "n": 64
+   },
+   "ouro26 h=4 m=0 @3": {
+    "success": 90.6,
+    "first_booking": 90.6,
+    "redundant": 3.03,
+    "premature": 0.0,
+    "calls": 4.09,
+    "n": 64
+   },
+   "ouro26 h=4 m=0 @4": {
+    "success": 93.8,
+    "first_booking": 93.8,
+    "redundant": 2.91,
+    "premature": 0.0,
+    "calls": 3.97,
+    "n": 64
+   },
+   "ouro26 h=4 m=1 @1": {
+    "success": 1.6,
+    "first_booking": 1.6,
+    "redundant": 4.53,
+    "premature": 0.0,
+    "calls": 7.0,
+    "n": 64
+   },
+   "ouro26 h=4 m=1 @2": {
+    "success": 3.1,
+    "first_booking": 3.1,
+    "redundant": 4.78,
+    "premature": 0.02,
+    "calls": 6.98,
+    "n": 64
+   },
+   "ouro26 h=4 m=1 @3": {
+    "success": 85.9,
+    "first_booking": 85.9,
+    "redundant": 2.31,
+    "premature": 0.02,
+    "calls": 4.34,
+    "n": 64
+   },
+   "ouro26 h=4 m=1 @4": {
+    "success": 95.3,
+    "first_booking": 95.3,
+    "redundant": 1.75,
+    "premature": 0.03,
+    "calls": 3.75,
+    "n": 64
+   },
+   "ouro26 h=4 m=2 @1": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 5.66,
+    "premature": 0.0,
+    "calls": 7.0,
+    "n": 64
+   },
+   "ouro26 h=4 m=2 @2": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 5.09,
+    "premature": 0.0,
+    "calls": 7.0,
+    "n": 64
+   },
+   "ouro26 h=4 m=2 @3": {
+    "success": 95.3,
+    "first_booking": 95.3,
+    "redundant": 1.02,
+    "premature": 0.03,
+    "calls": 4.09,
+    "n": 64
+   },
+   "ouro26 h=4 m=2 @4": {
+    "success": 100.0,
+    "first_booking": 100.0,
+    "redundant": 1.0,
+    "premature": 0.0,
+    "calls": 4.0,
+    "n": 64
+   },
+   "ouro26 h=6 m=0 @1": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 8.95,
+    "premature": 0.0,
+    "calls": 9.0,
+    "n": 64
+   },
+   "ouro26 h=6 m=0 @2": {
+    "success": 90.6,
+    "first_booking": 90.6,
+    "redundant": 5.47,
+    "premature": 0.0,
+    "calls": 6.42,
+    "n": 64
+   },
+   "ouro26 h=6 m=0 @3": {
+    "success": 98.4,
+    "first_booking": 98.4,
+    "redundant": 4.95,
+    "premature": 0.0,
+    "calls": 5.97,
+    "n": 64
+   },
+   "ouro26 h=6 m=0 @4": {
+    "success": 100.0,
+    "first_booking": 100.0,
+    "redundant": 5.03,
+    "premature": 0.0,
+    "calls": 6.03,
+    "n": 64
+   },
+   "ouro26 h=6 m=1 @1": {
+    "success": 14.1,
+    "first_booking": 14.1,
+    "redundant": 6.72,
+    "premature": 0.14,
+    "calls": 8.56,
+    "n": 64
+   },
+   "ouro26 h=6 m=1 @2": {
+    "success": 75.0,
+    "first_booking": 75.0,
+    "redundant": 4.8,
+    "premature": 0.22,
+    "calls": 6.77,
+    "n": 64
+   },
+   "ouro26 h=6 m=1 @3": {
+    "success": 100.0,
+    "first_booking": 100.0,
+    "redundant": 4.0,
+    "premature": 0.0,
+    "calls": 6.0,
+    "n": 64
+   },
+   "ouro26 h=6 m=1 @4": {
+    "success": 98.4,
+    "first_booking": 98.4,
+    "redundant": 4.08,
+    "premature": 0.02,
+    "calls": 6.09,
+    "n": 64
+   },
+   "ouro26 h=6 m=2 @1": {
+    "success": 1.6,
+    "first_booking": 1.6,
+    "redundant": 5.52,
+    "premature": 0.05,
+    "calls": 8.95,
+    "n": 64
+   },
+   "ouro26 h=6 m=2 @2": {
+    "success": 79.7,
+    "first_booking": 79.7,
+    "redundant": 3.64,
+    "premature": 0.19,
+    "calls": 6.64,
+    "n": 64
+   },
+   "ouro26 h=6 m=2 @3": {
+    "success": 96.9,
+    "first_booking": 96.9,
+    "redundant": 2.98,
+    "premature": 0.03,
+    "calls": 6.02,
+    "n": 64
+   },
+   "ouro26 h=6 m=2 @4": {
+    "success": 96.9,
+    "first_booking": 96.9,
+    "redundant": 3.03,
+    "premature": 0.03,
+    "calls": 6.06,
+    "n": 64
+   },
+   "qwen h=1 m=0 @1": {
+    "success": 100.0,
+    "first_booking": 100.0,
+    "redundant": 1.0,
+    "premature": 0.0,
+    "calls": 2.0,
+    "n": 64
+   },
+   "qwen h=1 m=1 @1": {
+    "success": 100.0,
+    "first_booking": 100.0,
+    "redundant": 0.0,
+    "premature": 0.0,
+    "calls": 2.0,
+    "n": 64
+   },
+   "qwen h=2 m=0 @1": {
+    "success": 75.0,
+    "first_booking": 68.8,
+    "redundant": 2.48,
+    "premature": 0.0,
+    "calls": 3.41,
+    "n": 64
+   },
+   "qwen h=2 m=1 @1": {
+    "success": 82.8,
+    "first_booking": 82.8,
+    "redundant": 0.31,
+    "premature": 0.06,
+    "calls": 3.09,
+    "n": 64
+   },
+   "qwen h=2 m=2 @1": {
+    "success": 100.0,
+    "first_booking": 100.0,
+    "redundant": 0.0,
+    "premature": 0.0,
+    "calls": 3.0,
+    "n": 64
+   },
+   "qwen h=3 m=0 @1": {
+    "success": 48.4,
+    "first_booking": 48.4,
+    "redundant": 4.34,
+    "premature": 0.0,
+    "calls": 4.92,
+    "n": 64
+   },
+   "qwen h=3 m=1 @1": {
+    "success": 20.3,
+    "first_booking": 18.8,
+    "redundant": 4.0,
+    "premature": 0.05,
+    "calls": 5.62,
+    "n": 64
+   },
+   "qwen h=3 m=2 @1": {
+    "success": 51.6,
+    "first_booking": 51.6,
+    "redundant": 2.16,
+    "premature": 0.03,
+    "calls": 4.89,
+    "n": 64
+   },
+   "qwen h=4 m=0 @1": {
+    "success": 17.2,
+    "first_booking": 17.2,
+    "redundant": 6.41,
+    "premature": 0.0,
+    "calls": 6.58,
+    "n": 64
+   },
+   "qwen h=4 m=1 @1": {
+    "success": 1.6,
+    "first_booking": 1.6,
+    "redundant": 4.72,
+    "premature": 0.0,
+    "calls": 6.97,
+    "n": 64
+   },
+   "qwen h=4 m=2 @1": {
+    "success": 4.7,
+    "first_booking": 4.7,
+    "redundant": 4.41,
+    "premature": 0.0,
+    "calls": 6.91,
+    "n": 64
+   },
+   "qwen h=6 m=0 @1": {
+    "success": 92.2,
+    "first_booking": 92.2,
+    "redundant": 6.08,
+    "premature": 0.0,
+    "calls": 7.0,
+    "n": 64
+   },
+   "qwen h=6 m=1 @1": {
+    "success": 84.4,
+    "first_booking": 82.8,
+    "redundant": 5.16,
+    "premature": 0.06,
+    "calls": 7.11,
+    "n": 64
+   },
+   "qwen h=6 m=2 @1": {
+    "success": 26.6,
+    "first_booking": 26.6,
+    "redundant": 5.09,
+    "premature": 0.02,
+    "calls": 8.34,
+    "n": 64
+   },
+   "r4 h=1 m=0 @1": {
+    "success": 62.5,
+    "first_booking": 57.8,
+    "redundant": 1.7,
+    "premature": 0.0,
+    "calls": 2.8,
+    "n": 64
+   },
+   "r4 h=1 m=0 @2": {
+    "success": 1.6,
+    "first_booking": 1.6,
+    "redundant": 3.95,
+    "premature": 0.0,
+    "calls": 3.97,
+    "n": 64
+   },
+   "r4 h=1 m=0 @4": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 4.0,
+    "premature": 0.0,
+    "calls": 4.0,
+    "n": 64
+   },
+   "r4 h=1 m=0 @8": {
+    "success": 40.6,
+    "first_booking": 40.6,
+    "redundant": 2.78,
+    "premature": 0.0,
+    "calls": 3.19,
+    "n": 64
+   },
+   "r4 h=1 m=1 @1": {
+    "success": 100.0,
+    "first_booking": 100.0,
+    "redundant": 0.0,
+    "premature": 0.0,
+    "calls": 2.0,
+    "n": 64
+   },
+   "r4 h=1 m=1 @2": {
+    "success": 10.9,
+    "first_booking": 10.9,
+    "redundant": 2.67,
+    "premature": 0.0,
+    "calls": 3.78,
+    "n": 64
+   },
+   "r4 h=1 m=1 @4": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 3.0,
+    "premature": 0.0,
+    "calls": 4.0,
+    "n": 64
+   },
+   "r4 h=1 m=1 @8": {
+    "success": 92.2,
+    "first_booking": 92.2,
+    "redundant": 0.23,
+    "premature": 0.0,
+    "calls": 2.16,
+    "n": 64
+   },
+   "r4 h=2 m=0 @1": {
+    "success": 60.9,
+    "first_booking": 26.6,
+    "redundant": 1.0,
+    "premature": 0.0,
+    "calls": 3.52,
+    "n": 64
+   },
+   "r4 h=2 m=0 @2": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 5.0,
+    "premature": 0.0,
+    "calls": 5.0,
+    "n": 64
+   },
+   "r4 h=2 m=0 @4": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 5.0,
+    "premature": 0.0,
+    "calls": 5.0,
+    "n": 64
+   },
+   "r4 h=2 m=0 @8": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 5.0,
+    "premature": 0.0,
+    "calls": 5.0,
+    "n": 64
+   },
+   "r4 h=2 m=1 @1": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 5.0,
+    "premature": 0.0,
+    "calls": 5.0,
+    "n": 64
+   },
+   "r4 h=2 m=1 @2": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 5.0,
+    "premature": 0.0,
+    "calls": 5.0,
+    "n": 64
+   },
+   "r4 h=2 m=1 @4": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 5.0,
+    "premature": 0.0,
+    "calls": 5.0,
+    "n": 64
+   },
+   "r4 h=2 m=1 @8": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 5.0,
+    "premature": 0.0,
+    "calls": 5.0,
+    "n": 64
+   },
+   "r4 h=2 m=2 @1": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 4.0,
+    "premature": 0.0,
+    "calls": 5.0,
+    "n": 64
+   },
+   "r4 h=2 m=2 @2": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 4.0,
+    "premature": 0.0,
+    "calls": 5.0,
+    "n": 64
+   },
+   "r4 h=2 m=2 @4": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 4.0,
+    "premature": 0.0,
+    "calls": 5.0,
+    "n": 64
+   },
+   "r4 h=2 m=2 @8": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 4.0,
+    "premature": 0.0,
+    "calls": 5.0,
+    "n": 64
+   },
+   "r4 h=3 m=0 @1": {
+    "success": 46.9,
+    "first_booking": 25.0,
+    "redundant": 1.12,
+    "premature": 0.0,
+    "calls": 3.66,
+    "n": 64
+   },
+   "r4 h=3 m=0 @2": {
+    "success": 10.9,
+    "first_booking": 4.7,
+    "redundant": 4.75,
+    "premature": 0.0,
+    "calls": 5.59,
+    "n": 64
+   },
+   "r4 h=3 m=0 @4": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 6.0,
+    "premature": 0.0,
+    "calls": 6.0,
+    "n": 64
+   },
+   "r4 h=3 m=0 @8": {
+    "success": 1.6,
+    "first_booking": 0.0,
+    "redundant": 5.88,
+    "premature": 0.0,
+    "calls": 5.98,
+    "n": 64
+   },
+   "r4 h=3 m=1 @1": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 6.0,
+    "premature": 0.0,
+    "calls": 6.0,
+    "n": 64
+   },
+   "r4 h=3 m=1 @2": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 6.0,
+    "premature": 0.0,
+    "calls": 6.0,
+    "n": 64
+   },
+   "r4 h=3 m=1 @4": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 6.0,
+    "premature": 0.0,
+    "calls": 6.0,
+    "n": 64
+   },
+   "r4 h=3 m=1 @8": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 6.0,
+    "premature": 0.0,
+    "calls": 6.0,
+    "n": 64
+   },
+   "r4 h=3 m=2 @1": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 6.0,
+    "premature": 0.0,
+    "calls": 6.0,
+    "n": 64
+   },
+   "r4 h=3 m=2 @2": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 6.0,
+    "premature": 0.0,
+    "calls": 6.0,
+    "n": 64
+   },
+   "r4 h=3 m=2 @4": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 6.0,
+    "premature": 0.0,
+    "calls": 6.0,
+    "n": 64
+   },
+   "r4 h=3 m=2 @8": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 6.0,
+    "premature": 0.0,
+    "calls": 6.0,
+    "n": 64
+   },
+   "r4 h=4 m=0 @1": {
+    "success": 54.7,
+    "first_booking": 29.7,
+    "redundant": 1.0,
+    "premature": 0.0,
+    "calls": 4.62,
+    "n": 64
+   },
+   "r4 h=4 m=0 @2": {
+    "success": 29.7,
+    "first_booking": 20.3,
+    "redundant": 3.06,
+    "premature": 0.0,
+    "calls": 5.69,
+    "n": 64
+   },
+   "r4 h=4 m=0 @4": {
+    "success": 1.6,
+    "first_booking": 1.6,
+    "redundant": 6.91,
+    "premature": 0.0,
+    "calls": 6.92,
+    "n": 64
+   },
+   "r4 h=4 m=0 @8": {
+    "success": 6.2,
+    "first_booking": 3.1,
+    "redundant": 6.56,
+    "premature": 0.0,
+    "calls": 6.75,
+    "n": 64
+   },
+   "r4 h=4 m=1 @1": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 7.0,
+    "premature": 0.0,
+    "calls": 7.0,
+    "n": 64
+   },
+   "r4 h=4 m=1 @2": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 7.0,
+    "premature": 0.0,
+    "calls": 7.0,
+    "n": 64
+   },
+   "r4 h=4 m=1 @4": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 7.0,
+    "premature": 0.0,
+    "calls": 7.0,
+    "n": 64
+   },
+   "r4 h=4 m=1 @8": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 7.0,
+    "premature": 0.0,
+    "calls": 7.0,
+    "n": 64
+   },
+   "r4 h=4 m=2 @1": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 7.0,
+    "premature": 0.0,
+    "calls": 7.0,
+    "n": 64
+   },
+   "r4 h=4 m=2 @2": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 7.0,
+    "premature": 0.0,
+    "calls": 7.0,
+    "n": 64
+   },
+   "r4 h=4 m=2 @4": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 7.0,
+    "premature": 0.0,
+    "calls": 7.0,
+    "n": 64
+   },
+   "r4 h=4 m=2 @8": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 7.0,
+    "premature": 0.0,
+    "calls": 7.0,
+    "n": 64
+   },
+   "r4 h=6 m=0 @1": {
+    "success": 45.3,
+    "first_booking": 26.6,
+    "redundant": 1.0,
+    "premature": 0.0,
+    "calls": 6.02,
+    "n": 64
+   },
+   "r4 h=6 m=0 @2": {
+    "success": 43.8,
+    "first_booking": 26.6,
+    "redundant": 1.12,
+    "premature": 0.0,
+    "calls": 6.14,
+    "n": 64
+   },
+   "r4 h=6 m=0 @4": {
+    "success": 21.9,
+    "first_booking": 12.5,
+    "redundant": 5.02,
+    "premature": 0.0,
+    "calls": 7.56,
+    "n": 64
+   },
+   "r4 h=6 m=0 @8": {
+    "success": 39.1,
+    "first_booking": 18.8,
+    "redundant": 2.88,
+    "premature": 0.0,
+    "calls": 6.52,
+    "n": 64
+   },
+   "r4 h=6 m=1 @1": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 9.0,
+    "premature": 0.0,
+    "calls": 9.0,
+    "n": 64
+   },
+   "r4 h=6 m=1 @2": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 9.0,
+    "premature": 0.0,
+    "calls": 9.0,
+    "n": 64
+   },
+   "r4 h=6 m=1 @4": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 9.0,
+    "premature": 0.0,
+    "calls": 9.0,
+    "n": 64
+   },
+   "r4 h=6 m=1 @8": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 9.0,
+    "premature": 0.0,
+    "calls": 9.0,
+    "n": 64
+   },
+   "r4 h=6 m=2 @1": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 8.75,
+    "premature": 0.25,
+    "calls": 9.0,
+    "n": 64
+   },
+   "r4 h=6 m=2 @2": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 8.88,
+    "premature": 0.12,
+    "calls": 9.0,
+    "n": 64
+   },
+   "r4 h=6 m=2 @4": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 9.0,
+    "premature": 0.0,
+    "calls": 9.0,
+    "n": 64
+   },
+   "r4 h=6 m=2 @8": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 9.0,
+    "premature": 0.0,
+    "calls": 9.0,
+    "n": 64
+   },
+   "regular h=1 m=0 @1": {
+    "success": 9.4,
+    "first_booking": 9.4,
+    "redundant": 3.84,
+    "premature": 0.0,
+    "calls": 3.95,
+    "n": 64
+   },
+   "regular h=1 m=1 @1": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 3.0,
+    "premature": 0.0,
+    "calls": 4.0,
+    "n": 64
+   },
+   "regular h=2 m=0 @1": {
+    "success": 10.9,
+    "first_booking": 10.9,
+    "redundant": 4.56,
+    "premature": 0.0,
+    "calls": 4.69,
+    "n": 64
+   },
+   "regular h=2 m=1 @1": {
+    "success": 28.1,
+    "first_booking": 28.1,
+    "redundant": 3.44,
+    "premature": 0.12,
+    "calls": 4.16,
+    "n": 64
+   },
+   "regular h=2 m=2 @1": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 4.0,
+    "premature": 0.0,
+    "calls": 5.0,
+    "n": 64
+   },
+   "regular h=3 m=0 @1": {
+    "success": 26.6,
+    "first_booking": 20.3,
+    "redundant": 3.66,
+    "premature": 0.0,
+    "calls": 5.25,
+    "n": 64
+   },
+   "regular h=3 m=1 @1": {
+    "success": 4.7,
+    "first_booking": 4.7,
+    "redundant": 4.31,
+    "premature": 0.42,
+    "calls": 5.91,
+    "n": 64
+   },
+   "regular h=3 m=2 @1": {
+    "success": 1.6,
+    "first_booking": 1.6,
+    "redundant": 5.61,
+    "premature": 0.0,
+    "calls": 5.97,
+    "n": 64
+   },
+   "regular h=4 m=0 @1": {
+    "success": 35.9,
+    "first_booking": 21.9,
+    "redundant": 2.38,
+    "premature": 0.0,
+    "calls": 5.67,
+    "n": 64
+   },
+   "regular h=4 m=1 @1": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 6.66,
+    "premature": 0.0,
+    "calls": 7.0,
+    "n": 64
+   },
+   "regular h=4 m=2 @1": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 6.39,
+    "premature": 0.0,
+    "calls": 7.0,
+    "n": 64
+   },
+   "regular h=6 m=0 @1": {
+    "success": 10.9,
+    "first_booking": 7.8,
+    "redundant": 7.56,
+    "premature": 0.0,
+    "calls": 8.36,
+    "n": 64
+   },
+   "regular h=6 m=1 @1": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 9.0,
+    "premature": 0.0,
+    "calls": 9.0,
+    "n": 64
+   },
+   "regular h=6 m=2 @1": {
+    "success": 0.0,
+    "first_booking": 0.0,
+    "redundant": 8.78,
+    "premature": 0.22,
+    "calls": 9.0,
+    "n": 64
+   }
+  },
+  "tests": {
+   "A2a ouro14": {
+    "gain_by_h": {
+     "1": {
+      "mean": 0.0156,
+      "lo": 0.0,
+      "hi": 0.0469,
+      "n": 64
+     },
+     "2": {
+      "mean": 0.0938,
+      "lo": 0.0312,
+      "hi": 0.1719,
+      "n": 64
+     },
+     "3": {
+      "mean": 0.7188,
+      "lo": 0.5938,
+      "hi": 0.8281,
+      "n": 64
+     },
+     "4": {
+      "mean": 0.5312,
+      "lo": 0.3906,
+      "hi": 0.6562,
+      "n": 64
+     },
+     "6": {
+      "mean": 0.5625,
+      "lo": 0.4219,
+      "hi": 0.6875,
+      "n": 64
+     }
+    },
+    "slope": 0.1155,
+    "slope_lo": 0.0872,
+    "slope_hi": 0.1438
+   },
+   "A2b ouro14": {
+    "0": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 128
+    },
+    "1": {
+     "mean": -0.9896,
+     "lo": -1.1979,
+     "hi": -0.7865,
+     "n": 192
+    },
+    "2": {
+     "mean": -0.8802,
+     "lo": -1.1042,
+     "hi": -0.6562,
+     "n": 192
+    },
+    "3": {
+     "mean": -1.3672,
+     "lo": -1.6484,
+     "hi": -1.0781,
+     "n": 128
+    },
+    "4": {
+     "mean": -1.8984,
+     "lo": -2.1797,
+     "hi": -1.6172,
+     "n": 128
+    },
+    "5": {
+     "mean": -2.25,
+     "lo": -2.5312,
+     "hi": -1.9688,
+     "n": 64
+    },
+    "6": {
+     "mean": -2.1875,
+     "lo": -2.6719,
+     "hi": -1.7031,
+     "n": 64
+    }
+   },
+   "A2a ouro26": {
+    "gain_by_h": {
+     "1": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 64
+     },
+     "2": {
+      "mean": 0.2031,
+      "lo": 0.1094,
+      "hi": 0.2969,
+      "n": 64
+     },
+     "3": {
+      "mean": 0.3594,
+      "lo": 0.2344,
+      "hi": 0.4844,
+      "n": 64
+     },
+     "4": {
+      "mean": 0.6719,
+      "lo": 0.5312,
+      "hi": 0.7969,
+      "n": 64
+     },
+     "6": {
+      "mean": 0.0938,
+      "lo": 0.0312,
+      "hi": 0.1719,
+      "n": 64
+     }
+    },
+    "slope": 0.0327,
+    "slope_lo": 0.0165,
+    "slope_hi": 0.0509
+   },
+   "A2b ouro26": {
+    "0": {
+     "mean": -0.5,
+     "lo": -0.6641,
+     "hi": -0.3438,
+     "n": 128
+    },
+    "1": {
+     "mean": -0.9688,
+     "lo": -1.2135,
+     "hi": -0.7344,
+     "n": 192
+    },
+    "2": {
+     "mean": -2.2031,
+     "lo": -2.4427,
+     "hi": -1.9688,
+     "n": 192
+    },
+    "3": {
+     "mean": -2.5391,
+     "lo": -2.7891,
+     "hi": -2.2812,
+     "n": 128
+    },
+    "4": {
+     "mean": -1.8516,
+     "lo": -2.1875,
+     "hi": -1.5234,
+     "n": 128
+    },
+    "5": {
+     "mean": -0.7188,
+     "lo": -1.0625,
+     "hi": -0.375,
+     "n": 64
+    },
+    "6": {
+     "mean": -0.4375,
+     "lo": -0.7188,
+     "hi": -0.1875,
+     "n": 64
+    }
+   },
+   "A2a huginn": {
+    "gain_by_h": {
+     "1": {
+      "mean": 0.0417,
+      "lo": 0.0,
+      "hi": 0.125,
+      "n": 24
+     },
+     "2": {
+      "mean": 0.0833,
+      "lo": -0.1667,
+      "hi": 0.2917,
+      "n": 24
+     },
+     "3": {
+      "mean": 0.0417,
+      "lo": -0.2083,
+      "hi": 0.2917,
+      "n": 24
+     },
+     "4": {
+      "mean": -0.1667,
+      "lo": -0.3333,
+      "hi": -0.0417,
+      "n": 24
+     },
+     "6": {
+      "mean": 0.125,
+      "lo": -0.0833,
+      "hi": 0.3333,
+      "n": 24
+     }
+    },
+    "slope": 0.0011,
+    "slope_lo": -0.0439,
+    "slope_hi": 0.0473
+   },
+   "A2b huginn": {
+    "0": {
+     "mean": -0.4375,
+     "lo": -0.75,
+     "hi": -0.1875,
+     "n": 48
+    },
+    "1": {
+     "mean": -0.4167,
+     "lo": -0.6528,
+     "hi": -0.2083,
+     "n": 72
+    },
+    "2": {
+     "mean": 0.4444,
+     "lo": 0.0694,
+     "hi": 0.8056,
+     "n": 72
+    },
+    "3": {
+     "mean": 0.875,
+     "lo": 0.2292,
+     "hi": 1.4797,
+     "n": 48
+    },
+    "4": {
+     "mean": -0.0833,
+     "lo": -0.8958,
+     "hi": 0.75,
+     "n": 48
+    },
+    "5": {
+     "mean": -0.5,
+     "lo": -1.375,
+     "hi": 0.375,
+     "n": 24
+    },
+    "6": {
+     "mean": 1.875,
+     "lo": 0.4583,
+     "hi": 3.25,
+     "n": 24
+    }
+   },
+   "A2c": {
+    "regular": {
+     "1": 9.4,
+     "2": 10.9,
+     "3": 26.6,
+     "4": 35.9,
+     "6": 10.9
+    },
+    "r4": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 1.6,
+     "6": 21.9
+    }
+   }
+  }
+ },
+ "a3": {
+  "cells": {
+   "ouro14 fixed @2 T=1": {
+    "success": 68.8,
+    "shipped": 0.69,
+    "errors": 0.52,
+    "recovery": 40.0,
+    "stopped_early": 31.2,
+    "no_stop": 0.0,
+    "calls": 5.42,
+    "tokens": 439,
+    "block_tokens": 21089,
+    "n": 48
+   },
+   "ouro14 fixed @2 T=2": {
+    "success": 6.2,
+    "shipped": 1.0,
+    "errors": 1.06,
+    "recovery": 60.8,
+    "stopped_early": 79.2,
+    "no_stop": 14.6,
+    "calls": 8.23,
+    "tokens": 555,
+    "block_tokens": 26649,
+    "n": 48
+   },
+   "ouro14 fixed @2 T=4": {
+    "success": 0.0,
+    "shipped": 1.46,
+    "errors": 2.21,
+    "recovery": 74.5,
+    "stopped_early": 54.2,
+    "no_stop": 45.8,
+    "calls": 15.08,
+    "tokens": 843,
+    "block_tokens": 40473,
+    "n": 48
+   },
+   "ouro14 fixed @2 T=8": {
+    "success": 0.0,
+    "shipped": 2.9,
+    "errors": 5.23,
+    "recovery": 75.3,
+    "stopped_early": 62.5,
+    "no_stop": 37.5,
+    "calls": 29.06,
+    "tokens": 1384,
+    "block_tokens": 66413,
+    "n": 48
+   },
+   "ouro14 fixed @3 T=1": {
+    "success": 79.2,
+    "shipped": 0.79,
+    "errors": 1.02,
+    "recovery": 16.3,
+    "stopped_early": 6.2,
+    "no_stop": 14.6,
+    "calls": 5.67,
+    "tokens": 443,
+    "block_tokens": 31922,
+    "n": 48
+   },
+   "ouro14 fixed @3 T=2": {
+    "success": 27.1,
+    "shipped": 1.12,
+    "errors": 2.08,
+    "recovery": 8.0,
+    "stopped_early": 58.3,
+    "no_stop": 14.6,
+    "calls": 7.15,
+    "tokens": 489,
+    "block_tokens": 35210,
+    "n": 48
+   },
+   "ouro14 fixed @3 T=4": {
+    "success": 20.8,
+    "shipped": 2.06,
+    "errors": 3.73,
+    "recovery": 22.3,
+    "stopped_early": 66.7,
+    "no_stop": 12.5,
+    "calls": 10.92,
+    "tokens": 619,
+    "block_tokens": 44544,
+    "n": 48
+   },
+   "ouro14 fixed @3 T=8": {
+    "success": 6.2,
+    "shipped": 3.1,
+    "errors": 9.69,
+    "recovery": 15.1,
+    "stopped_early": 72.9,
+    "no_stop": 20.8,
+    "calls": 17.54,
+    "tokens": 813,
+    "block_tokens": 58546,
+    "n": 48
+   },
+   "ouro14 fixed @4 T=1": {
+    "success": 100.0,
+    "shipped": 1.0,
+    "errors": 0.33,
+    "recovery": 87.5,
+    "stopped_early": 0.0,
+    "no_stop": 0.0,
+    "calls": 5.33,
+    "tokens": 436,
+    "block_tokens": 41816,
+    "n": 48
+   },
+   "ouro14 fixed @4 T=2": {
+    "success": 54.2,
+    "shipped": 1.54,
+    "errors": 1.0,
+    "recovery": 47.9,
+    "stopped_early": 45.8,
+    "no_stop": 0.0,
+    "calls": 8.21,
+    "tokens": 543,
+    "block_tokens": 52162,
+    "n": 48
+   },
+   "ouro14 fixed @4 T=4": {
+    "success": 50.0,
+    "shipped": 3.21,
+    "errors": 1.77,
+    "recovery": 40.0,
+    "stopped_early": 37.5,
+    "no_stop": 12.5,
+    "calls": 16.06,
+    "tokens": 849,
+    "block_tokens": 81488,
+    "n": 48
+   },
+   "ouro14 fixed @4 T=8": {
+    "success": 41.7,
+    "shipped": 6.21,
+    "errors": 3.02,
+    "recovery": 52.4,
+    "stopped_early": 45.8,
+    "no_stop": 12.5,
+    "calls": 27.48,
+    "tokens": 1296,
+    "block_tokens": 124398,
+    "n": 48
+   },
+   "ouro14 rule @4 T=2": {
+    "success": 10.4,
+    "shipped": 1.02,
+    "errors": 1.48,
+    "recovery": 22.5,
+    "stopped_early": 85.4,
+    "no_stop": 4.2,
+    "calls": 6.88,
+    "tokens": 487,
+    "block_tokens": 26223,
+    "n": 48
+   },
+   "ouro14 rule @4 T=4": {
+    "success": 2.1,
+    "shipped": 1.88,
+    "errors": 1.98,
+    "recovery": 51.6,
+    "stopped_early": 93.8,
+    "no_stop": 4.2,
+    "calls": 9.54,
+    "tokens": 593,
+    "block_tokens": 32612,
+    "n": 48
+   },
+   "ouro14 think @2 T=1": {
+    "success": 6.2,
+    "shipped": 0.06,
+    "errors": 0.0,
+    "recovery": null,
+    "stopped_early": 0.0,
+    "no_stop": 93.8,
+    "calls": 7.81,
+    "tokens": 746,
+    "block_tokens": 35800,
+    "n": 48
+   },
+   "ouro14 think @2 T=2": {
+    "success": 0.0,
+    "shipped": 0.04,
+    "errors": 0.19,
+    "recovery": 0.0,
+    "stopped_early": 10.4,
+    "no_stop": 89.6,
+    "calls": 11.58,
+    "tokens": 965,
+    "block_tokens": 46343,
+    "n": 48
+   },
+   "ouro14 think @2 T=4": {
+    "success": 0.0,
+    "shipped": 0.31,
+    "errors": 0.1,
+    "recovery": 40.0,
+    "stopped_early": 31.2,
+    "no_stop": 68.8,
+    "calls": 15.54,
+    "tokens": 1216,
+    "block_tokens": 58382,
+    "n": 48
+   },
+   "ouro26 fixed @2 T=1": {
+    "success": 100.0,
+    "shipped": 1.0,
+    "errors": 0.06,
+    "recovery": 100.0,
+    "stopped_early": 0.0,
+    "no_stop": 0.0,
+    "calls": 5.06,
+    "tokens": 429,
+    "block_tokens": 41154,
+    "n": 48
+   },
+   "ouro26 fixed @2 T=2": {
+    "success": 81.2,
+    "shipped": 1.88,
+    "errors": 0.65,
+    "recovery": 58.1,
+    "stopped_early": 12.5,
+    "no_stop": 6.2,
+    "calls": 8.81,
+    "tokens": 573,
+    "block_tokens": 54998,
+    "n": 48
+   },
+   "ouro26 fixed @2 T=4": {
+    "success": 27.1,
+    "shipped": 2.92,
+    "errors": 1.27,
+    "recovery": 16.4,
+    "stopped_early": 68.8,
+    "no_stop": 4.2,
+    "calls": 14.54,
+    "tokens": 800,
+    "block_tokens": 76774,
+    "n": 48
+   },
+   "ouro26 fixed @2 T=8": {
+    "success": 4.2,
+    "shipped": 5.31,
+    "errors": 2.88,
+    "recovery": 10.1,
+    "stopped_early": 89.6,
+    "no_stop": 6.2,
+    "calls": 26.96,
+    "tokens": 1287,
+    "block_tokens": 123594,
+    "n": 48
+   },
+   "ouro26 fixed @3 T=1": {
+    "success": 100.0,
+    "shipped": 1.0,
+    "errors": 0.0,
+    "recovery": null,
+    "stopped_early": 0.0,
+    "no_stop": 0.0,
+    "calls": 5.0,
+    "tokens": 427,
+    "block_tokens": 61506,
+    "n": 48
+   },
+   "ouro26 fixed @3 T=2": {
+    "success": 100.0,
+    "shipped": 2.0,
+    "errors": 0.46,
+    "recovery": 90.9,
+    "stopped_early": 0.0,
+    "no_stop": 0.0,
+    "calls": 8.46,
+    "tokens": 558,
+    "block_tokens": 80382,
+    "n": 48
+   },
+   "ouro26 fixed @3 T=4": {
+    "success": 75.0,
+    "shipped": 3.69,
+    "errors": 1.1,
+    "recovery": 66.0,
+    "stopped_early": 25.0,
+    "no_stop": 0.0,
+    "calls": 14.79,
+    "tokens": 804,
+    "block_tokens": 115773,
+    "n": 48
+   },
+   "ouro26 fixed @3 T=8": {
+    "success": 16.7,
+    "shipped": 6.12,
+    "errors": 2.38,
+    "recovery": 18.4,
+    "stopped_early": 83.3,
+    "no_stop": 0.0,
+    "calls": 26.62,
+    "tokens": 1270,
+    "block_tokens": 182916,
+    "n": 48
+   },
+   "ouro26 fixed @4 T=1": {
+    "success": 100.0,
+    "shipped": 1.0,
+    "errors": 0.02,
+    "recovery": 100.0,
+    "stopped_early": 0.0,
+    "no_stop": 0.0,
+    "calls": 5.02,
+    "tokens": 428,
+    "block_tokens": 82108,
+    "n": 48
+   },
+   "ouro26 fixed @4 T=2": {
+    "success": 100.0,
+    "shipped": 2.0,
+    "errors": 0.06,
+    "recovery": 100.0,
+    "stopped_early": 0.0,
+    "no_stop": 0.0,
+    "calls": 8.06,
+    "tokens": 548,
+    "block_tokens": 105276,
+    "n": 48
+   },
+   "ouro26 fixed @4 T=4": {
+    "success": 83.3,
+    "shipped": 3.83,
+    "errors": 0.25,
+    "recovery": 16.7,
+    "stopped_early": 16.7,
+    "no_stop": 0.0,
+    "calls": 14.17,
+    "tokens": 791,
+    "block_tokens": 151832,
+    "n": 48
+   },
+   "ouro26 fixed @4 T=8": {
+    "success": 43.8,
+    "shipped": 7.15,
+    "errors": 0.92,
+    "recovery": 4.5,
+    "stopped_early": 56.2,
+    "no_stop": 0.0,
+    "calls": 26.1,
+    "tokens": 1263,
+    "block_tokens": 242500,
+    "n": 48
+   },
+   "ouro26 rule @4 T=2": {
+    "success": 100.0,
+    "shipped": 2.0,
+    "errors": 0.79,
+    "recovery": 73.7,
+    "stopped_early": 0.0,
+    "no_stop": 0.0,
+    "calls": 8.79,
+    "tokens": 567,
+    "block_tokens": 61872,
+    "n": 48
+   },
+   "ouro26 rule @4 T=4": {
+    "success": 62.5,
+    "shipped": 3.46,
+    "errors": 1.4,
+    "recovery": 35.8,
+    "stopped_early": 35.4,
+    "no_stop": 2.1,
+    "calls": 15.0,
+    "tokens": 810,
+    "block_tokens": 91162,
+    "n": 48
+   },
+   "ouro26 think @2 T=1": {
+    "success": 97.9,
+    "shipped": 0.98,
+    "errors": 0.44,
+    "recovery": 95.2,
+    "stopped_early": 0.0,
+    "no_stop": 2.1,
+    "calls": 5.56,
+    "tokens": 581,
+    "block_tokens": 55752,
+    "n": 48
+   },
+   "ouro26 think @2 T=2": {
+    "success": 81.2,
+    "shipped": 1.77,
+    "errors": 1.12,
+    "recovery": 96.3,
+    "stopped_early": 2.1,
+    "no_stop": 16.7,
+    "calls": 10.29,
+    "tokens": 837,
+    "block_tokens": 80380,
+    "n": 48
+   },
+   "ouro26 think @2 T=4": {
+    "success": 62.5,
+    "shipped": 3.23,
+    "errors": 2.08,
+    "recovery": 99.0,
+    "stopped_early": 2.1,
+    "no_stop": 35.4,
+    "calls": 18.04,
+    "tokens": 1265,
+    "block_tokens": 121444,
+    "n": 48
+   },
+   "qwen fixed @1 T=1": {
+    "success": 95.8,
+    "shipped": 0.96,
+    "errors": 0.6,
+    "recovery": 65.5,
+    "stopped_early": 4.2,
+    "no_stop": 0.0,
+    "calls": 5.56,
+    "tokens": 385,
+    "block_tokens": 10768,
+    "n": 48
+   },
+   "qwen fixed @1 T=2": {
+    "success": 33.3,
+    "shipped": 1.27,
+    "errors": 1.0,
+    "recovery": 43.8,
+    "stopped_early": 66.7,
+    "no_stop": 0.0,
+    "calls": 6.9,
+    "tokens": 432,
+    "block_tokens": 12101,
+    "n": 48
+   },
+   "qwen fixed @1 T=4": {
+    "success": 10.4,
+    "shipped": 2.17,
+    "errors": 2.17,
+    "recovery": 55.8,
+    "stopped_early": 89.6,
+    "no_stop": 0.0,
+    "calls": 10.27,
+    "tokens": 548,
+    "block_tokens": 15350,
+    "n": 48
+   },
+   "qwen fixed @1 T=8": {
+    "success": 4.2,
+    "shipped": 4.38,
+    "errors": 4.58,
+    "recovery": 66.8,
+    "stopped_early": 95.8,
+    "no_stop": 0.0,
+    "calls": 15.75,
+    "tokens": 722,
+    "block_tokens": 20226,
+    "n": 48
+   },
+   "r4 fixed @2 T=1": {
+    "success": 100.0,
+    "shipped": 1.0,
+    "errors": 2.88,
+    "recovery": 14.5,
+    "stopped_early": 0.0,
+    "no_stop": 0.0,
+    "calls": 7.88,
+    "tokens": 414,
+    "block_tokens": 8290,
+    "n": 48
+   },
+   "r4 fixed @2 T=2": {
+    "success": 29.2,
+    "shipped": 1.31,
+    "errors": 3.58,
+    "recovery": 20.9,
+    "stopped_early": 56.2,
+    "no_stop": 14.6,
+    "calls": 8.75,
+    "tokens": 438,
+    "block_tokens": 8750,
+    "n": 48
+   },
+   "r4 fixed @2 T=4": {
+    "success": 0.0,
+    "shipped": 1.38,
+    "errors": 9.71,
+    "recovery": 8.4,
+    "stopped_early": 47.9,
+    "no_stop": 52.1,
+    "calls": 14.56,
+    "tokens": 574,
+    "block_tokens": 11474,
+    "n": 48
+   },
+   "r4 fixed @2 T=8": {
+    "success": 0.0,
+    "shipped": 2.06,
+    "errors": 25.15,
+    "recovery": 5.5,
+    "stopped_early": 20.8,
+    "no_stop": 79.2,
+    "calls": 30.42,
+    "tokens": 937,
+    "block_tokens": 18732,
+    "n": 48
+   },
+   "r4 fixed @4 T=1": {
+    "success": 100.0,
+    "shipped": 1.0,
+    "errors": 3.0,
+    "recovery": 13.9,
+    "stopped_early": 0.0,
+    "no_stop": 0.0,
+    "calls": 8.0,
+    "tokens": 417,
+    "block_tokens": 13352,
+    "n": 48
+   },
+   "r4 fixed @4 T=2": {
+    "success": 52.1,
+    "shipped": 1.71,
+    "errors": 4.46,
+    "recovery": 26.2,
+    "stopped_early": 29.2,
+    "no_stop": 18.8,
+    "calls": 9.98,
+    "tokens": 465,
+    "block_tokens": 14878,
+    "n": 48
+   },
+   "r4 fixed @4 T=4": {
+    "success": 33.3,
+    "shipped": 3.65,
+    "errors": 11.04,
+    "recovery": 24.9,
+    "stopped_early": 14.6,
+    "no_stop": 52.1,
+    "calls": 18.17,
+    "tokens": 656,
+    "block_tokens": 20990,
+    "n": 48
+   },
+   "r4 fixed @4 T=8": {
+    "success": 2.1,
+    "shipped": 6.27,
+    "errors": 23.65,
+    "recovery": 22.0,
+    "stopped_early": 12.5,
+    "no_stop": 85.4,
+    "calls": 33.06,
+    "tokens": 1001,
+    "block_tokens": 32031,
+    "n": 48
+   },
+   "regular fixed @1 T=1": {
+    "success": 37.5,
+    "shipped": 0.38,
+    "errors": 0.62,
+    "recovery": 0.0,
+    "stopped_early": 62.5,
+    "no_stop": 0.0,
+    "calls": 5.0,
+    "tokens": 349,
+    "block_tokens": 5590,
+    "n": 48
+   },
+   "regular fixed @1 T=2": {
+    "success": 0.0,
+    "shipped": 0.38,
+    "errors": 0.62,
+    "recovery": 0.0,
+    "stopped_early": 100.0,
+    "no_stop": 0.0,
+    "calls": 5.0,
+    "tokens": 352,
+    "block_tokens": 5632,
+    "n": 48
+   },
+   "regular fixed @1 T=4": {
+    "success": 0.0,
+    "shipped": 0.48,
+    "errors": 0.52,
+    "recovery": 0.0,
+    "stopped_early": 100.0,
+    "no_stop": 0.0,
+    "calls": 5.0,
+    "tokens": 359,
+    "block_tokens": 5737,
+    "n": 48
+   },
+   "regular fixed @1 T=8": {
+    "success": 0.0,
+    "shipped": 0.62,
+    "errors": 0.38,
+    "recovery": 0.0,
+    "stopped_early": 100.0,
+    "no_stop": 0.0,
+    "calls": 5.0,
+    "tokens": 371,
+    "block_tokens": 5937,
+    "n": 48
+   }
+  },
+  "tests": {
+   "A3a ouro14": {
+    "1": {
+     "ratio": {
+      "ratio": 1.4545,
+      "lo": 1.2308,
+      "hi": 1.7778,
+      "n": 48
+     },
+     "diff": {
+      "mean": 0.3125,
+      "lo": 0.1875,
+      "hi": 0.4375,
+      "n": 48
+     }
+    },
+    "2": {
+     "ratio": {
+      "ratio": 8.6667,
+      "lo": 3.7143,
+      "hi": 29.0,
+      "n": 48
+     },
+     "diff": {
+      "mean": 0.4792,
+      "lo": 0.3333,
+      "hi": 0.625,
+      "n": 48
+     }
+    },
+    "4": {
+     "ratio": null,
+     "diff": {
+      "mean": 0.5,
+      "lo": 0.3542,
+      "hi": 0.6458,
+      "n": 48
+     }
+    },
+    "8": {
+     "ratio": null,
+     "diff": {
+      "mean": 0.4167,
+      "lo": 0.2708,
+      "hi": 0.5625,
+      "n": 48
+     }
+    }
+   },
+   "A3c ouro14 recovery": {
+    "T=1 @2": 40.0,
+    "T=1 @4": 87.5,
+    "T=2 @2": 60.8,
+    "T=2 @4": 47.9,
+    "T=4 @2": 74.5,
+    "T=4 @4": 40.0,
+    "T=8 @2": 75.3,
+    "T=8 @4": 52.4
+   },
+   "A3b ouro14": {
+    "1": {
+     "think2": {
+      "success": 6.2,
+      "shipped": 0.06,
+      "errors": 0.0,
+      "recovery": null,
+      "stopped_early": 0.0,
+      "no_stop": 93.8,
+      "calls": 7.81,
+      "tokens": 746,
+      "block_tokens": 35800,
+      "n": 48
+     },
+     "fixed4": {
+      "success": 100.0,
+      "shipped": 1.0,
+      "errors": 0.33,
+      "recovery": 87.5,
+      "stopped_early": 0.0,
+      "no_stop": 0.0,
+      "calls": 5.33,
+      "tokens": 436,
+      "block_tokens": 41816,
+      "n": 48
+     }
+    },
+    "2": {
+     "think2": {
+      "success": 0.0,
+      "shipped": 0.04,
+      "errors": 0.19,
+      "recovery": 0.0,
+      "stopped_early": 10.4,
+      "no_stop": 89.6,
+      "calls": 11.58,
+      "tokens": 965,
+      "block_tokens": 46343,
+      "n": 48
+     },
+     "fixed4": {
+      "success": 54.2,
+      "shipped": 1.54,
+      "errors": 1.0,
+      "recovery": 47.9,
+      "stopped_early": 45.8,
+      "no_stop": 0.0,
+      "calls": 8.21,
+      "tokens": 543,
+      "block_tokens": 52162,
+      "n": 48
+     }
+    },
+    "4": {
+     "think2": {
+      "success": 0.0,
+      "shipped": 0.31,
+      "errors": 0.1,
+      "recovery": 40.0,
+      "stopped_early": 31.2,
+      "no_stop": 68.8,
+      "calls": 15.54,
+      "tokens": 1216,
+      "block_tokens": 58382,
+      "n": 48
+     },
+     "fixed4": {
+      "success": 50.0,
+      "shipped": 3.21,
+      "errors": 1.77,
+      "recovery": 40.0,
+      "stopped_early": 37.5,
+      "no_stop": 12.5,
+      "calls": 16.06,
+      "tokens": 849,
+      "block_tokens": 81488,
+      "n": 48
+     }
+    }
+   },
+   "A4-2 ouro14": {
+    "2": {
+     "rule": 10.4,
+     "fixed4": 54.2,
+     "fixed2": 6.2,
+     "success_share": 0.192,
+     "cost_share": 0.503
+    },
+    "4": {
+     "rule": 2.1,
+     "fixed4": 50.0,
+     "fixed2": 0.0,
+     "success_share": 0.042,
+     "cost_share": 0.4
+    }
+   },
+   "A3a ouro26": {
+    "1": {
+     "ratio": {
+      "ratio": 1.0,
+      "lo": 1.0,
+      "hi": 1.0,
+      "n": 48
+     },
+     "diff": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 48
+     }
+    },
+    "2": {
+     "ratio": {
+      "ratio": 1.2308,
+      "lo": 1.0909,
+      "hi": 1.4545,
+      "n": 48
+     },
+     "diff": {
+      "mean": 0.1875,
+      "lo": 0.0833,
+      "hi": 0.3125,
+      "n": 48
+     }
+    },
+    "4": {
+     "ratio": {
+      "ratio": 3.0769,
+      "lo": 2.1053,
+      "hi": 5.4286,
+      "n": 48
+     },
+     "diff": {
+      "mean": 0.5625,
+      "lo": 0.4167,
+      "hi": 0.6875,
+      "n": 48
+     }
+    },
+    "8": {
+     "ratio": {
+      "ratio": 10.5,
+      "lo": 3.75,
+      "hi": 26.0,
+      "n": 48
+     },
+     "diff": {
+      "mean": 0.3958,
+      "lo": 0.25,
+      "hi": 0.5417,
+      "n": 48
+     }
+    }
+   },
+   "A3c ouro26 recovery": {
+    "T=1 @2": 100.0,
+    "T=1 @4": 100.0,
+    "T=2 @2": 58.1,
+    "T=2 @4": 100.0,
+    "T=4 @2": 16.4,
+    "T=4 @4": 16.7,
+    "T=8 @2": 10.1,
+    "T=8 @4": 4.5
+   },
+   "A3b ouro26": {
+    "1": {
+     "think2": {
+      "success": 97.9,
+      "shipped": 0.98,
+      "errors": 0.44,
+      "recovery": 95.2,
+      "stopped_early": 0.0,
+      "no_stop": 2.1,
+      "calls": 5.56,
+      "tokens": 581,
+      "block_tokens": 55752,
+      "n": 48
+     },
+     "fixed4": {
+      "success": 100.0,
+      "shipped": 1.0,
+      "errors": 0.02,
+      "recovery": 100.0,
+      "stopped_early": 0.0,
+      "no_stop": 0.0,
+      "calls": 5.02,
+      "tokens": 428,
+      "block_tokens": 82108,
+      "n": 48
+     }
+    },
+    "2": {
+     "think2": {
+      "success": 81.2,
+      "shipped": 1.77,
+      "errors": 1.12,
+      "recovery": 96.3,
+      "stopped_early": 2.1,
+      "no_stop": 16.7,
+      "calls": 10.29,
+      "tokens": 837,
+      "block_tokens": 80380,
+      "n": 48
+     },
+     "fixed4": {
+      "success": 100.0,
+      "shipped": 2.0,
+      "errors": 0.06,
+      "recovery": 100.0,
+      "stopped_early": 0.0,
+      "no_stop": 0.0,
+      "calls": 8.06,
+      "tokens": 548,
+      "block_tokens": 105276,
+      "n": 48
+     }
+    },
+    "4": {
+     "think2": {
+      "success": 62.5,
+      "shipped": 3.23,
+      "errors": 2.08,
+      "recovery": 99.0,
+      "stopped_early": 2.1,
+      "no_stop": 35.4,
+      "calls": 18.04,
+      "tokens": 1265,
+      "block_tokens": 121444,
+      "n": 48
+     },
+     "fixed4": {
+      "success": 83.3,
+      "shipped": 3.83,
+      "errors": 0.25,
+      "recovery": 16.7,
+      "stopped_early": 16.7,
+      "no_stop": 0.0,
+      "calls": 14.17,
+      "tokens": 791,
+      "block_tokens": 151832,
+      "n": 48
+     }
+    }
+   },
+   "A4-2 ouro26": {
+    "2": {
+     "rule": 100.0,
+     "fixed4": 100.0,
+     "fixed2": 81.2,
+     "success_share": 1.0,
+     "cost_share": 0.588
+    },
+    "4": {
+     "rule": 62.5,
+     "fixed4": 83.3,
+     "fixed2": 27.1,
+     "success_share": 0.75,
+     "cost_share": 0.6
+    }
+   },
+   "A3d": {
+    "1": {
+     "r4_4": 100.0,
+     "regular": 37.5
+    },
+    "2": {
+     "r4_4": 52.1,
+     "regular": 0.0
+    },
+    "4": {
+     "r4_4": 33.3,
+     "regular": 0.0
+    },
+    "8": {
+     "r4_4": 2.1,
+     "regular": 0.0
+    }
+   }
+  }
+ },
+ "a4_settle": {
+  "ouro14": {
+   "copied": {
+    "n": 1323,
+    "mean": 1.316,
+    "dist": {
+     "1": 73.6,
+     "2": 21.2,
+     "3": 5.1,
+     "4": 0.1
+    }
+   },
+   "joined": {
+    "n": 1810,
+    "mean": 1.342,
+    "dist": {
+     "1": 78.6,
+     "2": 11.4,
+     "3": 7.2,
+     "4": 2.8
+    }
+   },
+   "other": {
+    "n": 3764,
+    "mean": 1.42,
+    "dist": {
+     "1": 74.9,
+     "2": 13.3,
+     "3": 6.8,
+     "4": 5.0
+    }
+   },
+   "tool name": {
+    "n": 10169,
+    "mean": 1.436,
+    "dist": {
+     "1": 76.1,
+     "2": 8.1,
+     "3": 12.0,
+     "4": 3.9
+    }
+   }
+  },
+  "ouro26": {
+   "copied": {
+    "n": 835,
+    "mean": 1.15,
+    "dist": {
+     "1": 85.7,
+     "2": 13.5,
+     "3": 0.7,
+     "4": 0.0
+    }
+   },
+   "joined": {
+    "n": 2042,
+    "mean": 1.173,
+    "dist": {
+     "1": 87.9,
+     "2": 7.7,
+     "3": 3.6,
+     "4": 0.8
+    }
+   },
+   "other": {
+    "n": 2994,
+    "mean": 1.324,
+    "dist": {
+     "1": 78.9,
+     "2": 11.4,
+     "3": 8.0,
+     "4": 1.6
+    }
+   },
+   "tool name": {
+    "n": 8213,
+    "mean": 1.286,
+    "dist": {
+     "1": 82.7,
+     "2": 7.2,
+     "3": 8.8,
+     "4": 1.3
+    }
+   }
+  }
+ },
+ "counts": {
+  "a2/episode": 13888,
+  "a1/point": 21504,
+  "a1/episode": 3584,
+  "a3/episode": 2400
+ }
+}
