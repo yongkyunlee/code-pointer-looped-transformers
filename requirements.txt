@@ -1,0 +1,4 @@
+torch>=2.6
+safetensors>=0.5
+huggingface_hub>=0.30
+matplotlib>=3.9
