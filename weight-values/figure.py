@@ -48,7 +48,7 @@ ax.axhline(0, color=AXIS, lw=1)
 for t in TYPES:
     ax.plot(DEPTH, change("core_median", t), color=BLUE_L, lw=1.2, zorder=1)
     ax.plot(DEPTH, change("control_median", t), color=PURPLE_L, lw=1.2, zorder=1)
-for group, color, label in [("core_median", BLUE, "shared core"),
+for group, color, label in [("core_median", BLUE, "looped core"),
                             ("control_median", PURPLE, "prelude and coda (control)")]:
     y = change(group, "pooled")
     ax.plot(DEPTH, y, "-o", color=color, lw=2.4, zorder=3, label=label)
