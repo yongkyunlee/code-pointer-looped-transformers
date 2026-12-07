@@ -16,7 +16,6 @@ HERE = Path(__file__).resolve().parent
 RESULTS = HERE / "results"
 LOOPED = ["llama4", "llama8", "llama16", "llama32"]
 DEPTH = [4, 8, 16, 32]
-TYPES = ["q", "k", "v", "o", "gate", "up", "down"]
 
 BLUE, BLUE_L = "#2a78d6", "#d7e6f8"
 PURPLE, PURPLE_L = "#7b5cc4", "#e6defa"
@@ -45,22 +44,18 @@ def change(group, t):
 
 fig, ax = plt.subplots(figsize=(7.2, 4.6))
 ax.axhline(0, color=AXIS, lw=1)
-for t in TYPES:
-    ax.plot(DEPTH, change("core_median", t), color=BLUE_L, lw=1.2, zorder=1)
-    ax.plot(DEPTH, change("control_median", t), color=PURPLE_L, lw=1.2, zorder=1)
 for group, color, label in [("core_median", BLUE, "looped core"),
                             ("control_median", PURPLE, "prelude and coda (control)")]:
     y = change(group, "pooled")
-    ax.plot(DEPTH, y, "-o", color=color, lw=2.4, zorder=3, label=label)
+    ax.plot(DEPTH, y, "-o", color=color, lw=2.6, zorder=3, label=label)
     ax.annotate(f"{y[-1]:+.1f}%", (DEPTH[-1], y[-1]), xytext=(7, 0), textcoords="offset points",
                 va="center", color=color, fontsize=11, fontweight="bold")
-ax.text(DEPTH[-1] * 1.04, 2.4, "thin lines:\none per\nmatrix type", color=MUTED, fontsize=9, va="center")
 ax.set_xscale("log", base=2)
 ax.set_xticks(DEPTH, [str(d) for d in DEPTH])
 ax.set_xlim(3.4, 52)
 ax.yaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:+.0f}%" if v else "0%"))
-ax.set_xlabel("Mean loops in training")
-ax.set_ylabel("Distance from the regular layer,\nchange since the 4-loop checkpoint")
+ax.set_xlabel("Average loops per training batch", fontsize=12.5, color=INK)
+ax.set_ylabel("Change in distance from regular Llama", fontsize=12.5, color=INK)
 ax.legend(frameon=False, loc="upper left", fontsize=10.5)
 ax.grid(axis="y", color=GRID)
 fig.tight_layout()
