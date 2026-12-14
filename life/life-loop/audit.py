@@ -13,7 +13,7 @@ import numpy as np
 HERE = Path(__file__).resolve().parent
 SOURCE_DIR = 'experiments/loop-transformer/life-loop'
 SEEDS = (17, 29, 43, 71)
-ARMS = ('tied_fixed', 'tied_final', 'tied_every', 'tied_gate', 'regular_final', 'regular_every')
+ARMS = ('tied_fixed', 'tied_final', 'tied_every', 'regular_final', 'regular_every')
 PATTERNS = ('glider', 'blinker', 'block')
 READERS = ('native', 'probe')
 BOOT = np.random.default_rng(9973).integers(0,64,size=(2000,64))
@@ -65,8 +65,9 @@ def verify_files(evidence, repo, slim):
     runtime = evidence.json('runtime.json')
     require(runtime['source_commit']==commit, 'runtime and manifest SHA differ')
     require(len(runtime['gpus'])==2 and all('T4' in g for g in runtime['gpus']), 'expected two T4s')
-    require(set(runtime['arms'])==set(ARMS) and set(runtime['seeds'])==set(SEEDS), 'run grid differs')
-    jobs = {name.split('/')[1] for name in evidence.files if name.startswith('jobs/')}
+    require(set(ARMS)<=set(runtime['arms']) and set(runtime['seeds'])==set(SEEDS), 'run grid differs')
+    # The archived run also holds a gated arm, which this repository leaves out.
+    jobs = {name.split('/')[1] for name in evidence.files if name.startswith('jobs/') and name.split('/')[1].split('-',1)[1] in ARMS}
     require(jobs=={f'{s}-{a}' for s in SEEDS for a in ARMS}, 'missing or unexpected fits')
     return manifest, runtime, sorted(missing)
 
@@ -202,7 +203,7 @@ def check_train(meta, seed, arm, manifest, hashes):
     # Three LayerNorms, one 32x24 projection, one 8x32 projection and a 32-64-32 MLP.
     block_params = 3 * 2 * 32 + (32 + 1) * 24 + (8 + 1) * 32 + (32 + 1) * 64 + (64 + 1) * 32
     expected_params = 2 * 32 + 2 * 32 + 33 + block_params * (8 if arm.startswith('regular') else 1)
-    expected_params += 32 if arm.startswith('regular') else 1056 if arm == 'tied_gate' else 0
+    expected_params += 32 if arm.startswith('regular') else 0
     require(meta['params'] == expected_params, 'parameter count differs from architecture')
     return {k:meta[k] for k in ('params','attempts','block_calls','skipped_steps','checkpoint_sha256','initial_shared_sha256')}
 
@@ -312,7 +313,7 @@ def summarize(fits, raw):
         agg[arm] = result
 
     contrasts = (('tied_final','regular_final'), ('tied_final','tied_fixed'), ('tied_every','tied_final'),
-                 ('tied_gate','tied_every'), ('tied_every','regular_every'))
+                 ('tied_every','regular_every'))
     for a,b in contrasts:
         output = {}
         for reader in READERS:

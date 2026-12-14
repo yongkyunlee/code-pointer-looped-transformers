@@ -53,14 +53,8 @@ Does a loop keep applying a rule beyond its training length, and what training m
 
 | Folder | Question |
 |---|---|
-| [maze](one-rule/maze/) | Does a looped model trained on 9×9 mazes solve 17×17 mazes with more loops? |
-| [maze-recipes](one-rule/maze-recipes/) | Do other training recipes keep the maze path past the trained depth? |
-| [maze-film](one-rule/maze-film/) | Does the looped maze model learn a step it can repeat, and lose it later in training? |
-| [repeat-control](one-rule/repeat-control/) | Does a regular stack keep its maze score better when it repeats its last pair or its middle pair? |
 | [dynamics-classes](one-rule/dynamics-classes/) | Which one-dimensional systems, Rule 110 among them, can a shared layer pair keep simulating past 8 steps? |
 | [rule110-tying](one-rule/rule110-tying/) | How close must a regular model's layers be pulled together before it runs Rule 110 for 72 steps? |
-| [tying-dial](one-rule/tying-dial/) | Does a regular maze stack whose blocks are pulled toward a shared pair keep its score past its trained depth? |
-| [recipe-robustness](one-rule/recipe-robustness/) | Does the training recipe change what extra loops do, on mazes and binary addition? |
 | [practical-tracing](one-rule/practical-tracing/) | Does a one-layer loop learn to trace variable assignments with fewer programs than eight regular layers? |
 | [tracing-inside](one-rule/tracing-inside/) | Does the tracing loop follow one hop of the chain per loop? |
 | [nested-arithmetic](one-rule/nested-arithmetic/) | Does a loop trained on nesting depth 1 to 4 evaluate deeper expressions with more loops? |
@@ -98,7 +92,6 @@ Results that changed once a control was added.
 | [state-edit-duration](did-not-hold/state-edit-duration/) | How long must a state edit stay in place before the Recurrent Llama gives the new answer? |
 | [exposure-ledger](did-not-hold/exposure-ledger/) | Is a shared weight more fragile under noise once the damage is counted per use? |
 | [stopping-rule](did-not-hold/stopping-rule/) | Can a rule that sees only the loops so far pick an exit better than the best fixed depth? |
-| [maze-mechanism](did-not-hold/maze-mechanism/) | Does each maze loop run one step of a search? |
 | [reread-training](did-not-hold/reread-training/) | Does adding the input before every loop, and nothing else, make a small loop stable? |
 
 The router-confidence result is in [experts/moeut-router-signals](experts/moeut-router-signals/).
@@ -126,7 +119,7 @@ The scripts download the pinned Hugging Face checkpoints on first run. Model rev
 
 ## Moved folders and large files
 
-The experiments were written in one flat folder. Some scripts still read a sibling by its old path, such as `../maze/`. Each folder's README says where that sibling now lives. Some scripts also run `git show` against the original working tree to check their sources. Those checks do not run here.
+The experiments were written in one flat folder. Some scripts still read a sibling by its old path, such as `../dynamics-classes/`. Each folder's README says where that sibling now lives. Some scripts also run `git show` against the original working tree to check their sources. Those checks do not run here.
 
-Results archives larger than 20 MB, Kaggle screenshots and the LoRA adapters in `finetune-keeps-dial` are not included. Each folder's README lists what it leaves out. The summaries and smaller raw files the post's numbers come from are included.
+Results archives larger than 20 MB, Kaggle screenshots and the LoRA adapters in `finetune-keeps-dial` are not included. Each folder's README lists what it leaves out. The summaries and smaller raw files the post's numbers come from are included. The maze experiments and the gated Life arm are not included, because the post no longer reports them.
 

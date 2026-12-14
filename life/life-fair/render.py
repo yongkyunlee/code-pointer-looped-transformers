@@ -14,9 +14,8 @@ HERE = Path(__file__).resolve().parent
 SEEDS = (17, 29, 43, 71)
 DISPLAY_SEED = 17
 DISPLAY_BOARDS = ("glider", "blinker", "random_00")
-ARMS = ("regular_every", "tied_every", "tied_gate")
-NAMES = ("Regular", "Looped", "Looped, gated")
-# The post compares only the plain loop with the regular stack, so the film leaves out the gated arm.
+ARMS = ("regular_every", "tied_every")
+NAMES = ("Regular", "Looped")
 FILM_ARMS = ARMS[:2]
 FILM_NAMES = NAMES[:2]
 FILM_W = 762
@@ -186,8 +185,8 @@ def random_chart(out, curves):
         y = 199 + i * 317
         text(d, 36, y, heading, 29, style="bold")
         for j, (arm, name) in enumerate(zip(ARMS, NAMES)):
-            x1 = 96 + j * 347
-            x2, y1, y2 = x1 + 251, y + 91, y + 238
+            x1 = 96 + j * 520
+            x2, y1, y2 = x1 + 448, y + 91, y + 238
             text(d, x1, y + 49, name, 23, style="bold")
             def xx(g):
                 return x1 + (g - 1) / (END - 1) * (x2 - x1)
@@ -209,13 +208,13 @@ def random_chart(out, curves):
                 d.line([(xx(g), yy(v)) for g, v in enumerate(scores, 1)], fill=color, width=3)
     text(d, 550, 813, "Life generation", 21, SUB, anchor="mt")
     d.line((36, 853, 1064, 853), fill=LINE, width=2)
-    text(d, 36, 871, "At generations 9–32, the regular model repeats layer 8. Looped models reuse their shared block.",
+    text(d, 36, 871, "At generations 9–32, the regular model repeats layer 8. The looped model reuses its shared block.",
          21, SUB)
     im.save(out, optimize=True)
 
 
 def pattern_chart(out, exact):
-    im = Image.new("RGB", (1115, 718), PAPER)
+    im = Image.new("RGB", (1115, 590), PAPER)
     d = ImageDraw.Draw(im)
     text(d, 32, 24, "Glider and blinker correctness by generation", 43, style="title")
     text(d, 33, 84, "Each row follows one trained model. A single wrong cell makes the whole board wrong.", 22, SUB)
@@ -244,9 +243,9 @@ def pattern_chart(out, exact):
                     d.rectangle((x, y, x + stride - 2, y + 18), fill=LIVE if good else PALE_ERROR)
             x = left + TRAIN_END * stride - 1
             d.line((x, top - 4, x, top + 3 * 24 + 22), fill=INK, width=3)
-    text(d, 32, 655, "Numbers beside the rows identify training seeds. Columns mark generations 1 through 32.",
+    text(d, 32, 527, "Numbers beside the rows identify training seeds. Columns mark generations 1 through 32.",
          20, SUB)
-    text(d, 32, 685, "After generation 8, the regular model repeats its final layer and the looped models keep looping.",
+    text(d, 32, 557, "After generation 8, the regular model repeats its final layer and the looped model keeps looping.",
          20, SUB)
     im.save(out, optimize=True)
 

@@ -27,7 +27,7 @@ TRAINING_SOURCE_SHA256 = {
     "measure.py": "cca0eeb5e8fbac4ff2330d45c33a8ca7ef2dd006173b5840b3966c74d6ab83d5",
 }
 SEEDS = (17, 29, 43, 71)
-ARMS = ("tied_every", "tied_gate", "regular_every")
+ARMS = ("tied_every", "regular_every")
 RANDOM_BOARD_SEED = 481518
 LAST_GENERATION = 32
 NATIVE_DEPTH = 8

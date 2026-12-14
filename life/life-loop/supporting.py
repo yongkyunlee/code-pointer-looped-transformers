@@ -20,7 +20,6 @@ ARMS = (
     ("tied_fixed", "Looped · fixed four", "Loss at loop 4"),
     ("tied_final", "Looped · random depth", "Final loss"),
     ("tied_every", "Looped · random depth", "Loss at every loop"),
-    ("tied_gate", "Gated · random depth", "Loss at every loop"),
     ("regular_final", "Regular · eight layers", "Final loss"),
     ("regular_every", "Regular · eight layers", "Loss at every layer"),
 )

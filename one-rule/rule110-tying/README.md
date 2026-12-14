@@ -8,7 +8,7 @@ This folder backs the post's tying paragraph. At λ = 0 the regular model kept 0
 
 The fits ran on the Mac CPU in FP32 with four threads. The dynamics-classes code is pinned at commit `cc827e85fcbe9cc53525af3c1d4af75a2205276a` of the original working tree.
 
-The design and predictions were written in PREREGISTRATION.md before measurement. Its session names and references to earlier result write-ups point into the original working tree and do not resolve here. Its link to `../tying-dial/PREREGISTRATION.md` resolves to [one-rule/tying-dial](../tying-dial/PREREGISTRATION.md).
+The design and predictions were written in PREREGISTRATION.md before measurement. Its session names and references to earlier result write-ups point into the original working tree and do not resolve here. Its link to `../tying-dial/PREREGISTRATION.md`, the maze version of the same penalty, does not resolve here because the maze experiments are not included.
 
 ## Files
 

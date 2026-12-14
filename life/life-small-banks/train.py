@@ -27,7 +27,7 @@ class LocalBlock(nn.Module):
         self.ff = nn.Sequential(nn.Linear(WIDTH, 64), nn.GELU(), nn.Linear(64, WIDTH))
         self.state_norm = nn.LayerNorm(WIDTH)
 
-    def forward(self, state, neighbors, gate=None):
+    def forward(self, state, neighbors):
         batch, height, width, channels = state.shape
         tokens = state.reshape(batch, height * width, channels)
         query, key_value = self.qkv(self.norm1(tokens)).split([HEAD_WIDTH, 2 * HEAD_WIDTH], dim=-1)
@@ -38,9 +38,6 @@ class LocalBlock(nn.Module):
         mixed = (attention.unsqueeze(-1) * values).sum(-2)
         hidden = tokens + self.out(mixed)
         updated = hidden + self.ff(self.norm2(hidden))
-        if gate is not None:
-            update_fraction = gate(tokens).sigmoid()
-            updated = tokens + update_fraction * (updated - tokens)
         return self.state_norm(updated).reshape(batch, height, width, channels)
 
 
@@ -56,7 +53,6 @@ class LifeTransformer(nn.Module):
         block = LocalBlock()
         self.blocks = nn.ModuleList([copy.deepcopy(block) for _ in range(MAX_DEPTH if self.regular else 1)])
         self.time_direction = nn.Parameter(torch.randn(WIDTH) * .1) if self.regular else None
-        self.gate = nn.Linear(WIDTH, WIDTH) if arm == "tied_gate" else None
         self._neighbors = {}
 
     def start(self, boards, T):
@@ -75,7 +71,7 @@ class LifeTransformer(nn.Module):
             adjacent = [positions.roll((-dy, -dx), dims=(0, 1)).flatten() for dy, dx in OFFSETS]
             self._neighbors[cache_key] = torch.stack(adjacent, dim=1)
         block = self.blocks[step - 1 if self.regular else 0]
-        return block(state, self._neighbors[cache_key], self.gate)
+        return block(state, self._neighbors[cache_key])
 
     def features(self, state):
         return self.head[0](state)

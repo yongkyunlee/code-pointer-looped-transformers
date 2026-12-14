@@ -8,12 +8,12 @@ The design and predictions were written in [PREREGISTRATION.md](PREREGISTRATION.
 
 ## Files
 
-- `train.py`, the Life board generator, the block and the six training arms
+- `train.py`, the Life board generator, the block and the five training arms
 - `measure.py`, the frozen evaluation that saves every board and exit
 - `run.py`, the Kaggle driver that trains and evaluates each seed and arm
 - `life-loop-results.zip`, the Kaggle output: checkpoints, saved predictions, training logs and a manifest with the hashes of the source files that ran
 
-These four source files are byte-identical to the copies under `source/` in the results archive.
+The recorded run also trained a sixth, gated arm, in which a learned gate scaled each block update. The post does not report it, so its code is removed from `train.py`, `run.py`, `audit.py` and `supporting.py`, and its entries are removed from `summary.json`. Its checkpoints remain in `life-loop-results.zip`, whose `source/` copies of `train.py` and `run.py` still include it, and `audit.py` skips them. `measure.py` is byte-identical to its archived copy. The preregistration still describes six arms.
 
 The Kaggle notebook, the CPU audit and the figures:
 
@@ -43,4 +43,4 @@ python supporting.py summary.json .
 python animate.py life-loop-results.zip life-loop.gif
 ```
 
-`audit.py` compares the four source files in the archive with `git show` of the pinned commit under `experiments/loop-transformer/life-loop/`, so `--repo` must point at a checkout of the original working tree. `build_notebook.py` reads the same Git objects and loads its packer from `../maze-recipes/build_notebook.py`. That packer now lives at [one-rule/maze-recipes/build_notebook.py](../../one-rule/maze-recipes/build_notebook.py), so the builder does not run from this folder as is.
+`audit.py` compares the four source files in the archive with `git show` of the pinned commit under `experiments/loop-transformer/life-loop/`, so `--repo` must point at a checkout of the original working tree. `build_notebook.py` reads the same Git objects and loads its packer from `../maze-recipes/build_notebook.py`, a maze experiment that is not included in this repository, so the builder does not run here. `life-loop.ipynb` holds the sources as they ran, gated arm included. `audit.py` checks the archived copies against the pinned commit, so it checks the code that ran rather than the edited files here.

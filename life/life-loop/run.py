@@ -18,7 +18,7 @@ import zipfile
 SOURCE = Path(__file__).resolve().parent
 FILES = ("train.py", "measure.py", "run.py", "PREREGISTRATION.md")
 SEEDS = (17, 29, 43, 71)
-ARMS = ("tied_final", "regular_final", "tied_fixed", "tied_every", "regular_every", "tied_gate")
+ARMS = ("tied_final", "regular_final", "tied_fixed", "tied_every", "regular_every")
 
 
 def digest(path):

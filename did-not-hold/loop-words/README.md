@@ -27,6 +27,6 @@ python audit.py loop-words-results.zip summary.json
 python figure.py summary.json .
 ```
 
-`audit.py` and `figure.py` need only NumPy and Pillow. `audit.py --wave1-root DIR` adds optional context from the `maze-film` and `ouro-depth-sweep` archives, looked up as sibling folders of this one. Both archives are left out of [one-rule/maze-film](../../one-rule/maze-film) and [trained-range/ouro-depth-sweep](../../trained-range/ouro-depth-sweep) because of their size. The audit runs without them.
+`audit.py` and `figure.py` need only NumPy and Pillow. `audit.py --wave1-root DIR` adds optional context from the `maze-film` and `ouro-depth-sweep` archives, looked up as sibling folders of this one. The `maze-film` experiment is not included in this repository, and the `ouro-depth-sweep` archive is left out of [trained-range/ouro-depth-sweep](../../trained-range/ouro-depth-sweep) because of its size. The audit runs without them.
 
 `build.py` reads the corpus from `../highlighter-scale/corpus.jsonl`, which resolves to [did-not-hold/highlighter-scale](../highlighter-scale/), and imports `build_notebook.py` from the parent folder. That helper is now at [common/build_notebook.py](../../common/build_notebook.py). The corpus is also inside `loop-words-results.zip`. Not included: `kaggle-version-1.jpg`, a Kaggle screenshot.

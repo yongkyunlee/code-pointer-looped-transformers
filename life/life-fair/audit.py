@@ -21,7 +21,7 @@ TRAIN_COMMIT = '24a3843f379f525211beb8c75cfe9a063277cae2'
 ARCHIVE_COMMIT = '1f9c7d507246bf8fec5a239eb03bc19e3700b270'
 ARCHIVE_HASH = '6dd480ee3346dfdef040678db0e570639b837e12de01ad9a3e97b7e587ff3d50'
 SEEDS = (17, 29, 43, 71)
-ARMS = ('tied_every', 'tied_gate', 'regular_every')
+ARMS = ('tied_every', 'regular_every')
 BOARDS = ('glider', 'blinker', *(f'random_{i:02d}' for i in range(64)))
 DEPTH = 32
 CHECKPOINT_ARCHIVE = HERE.parent / 'life-loop/life-loop-results.zip'
@@ -71,6 +71,8 @@ def read_tables(result):
     seen = np.zeros(shape, dtype=bool)
     packed = np.empty((*shape, 32), dtype=np.uint8)
     for row in read_csv(pred_bytes, ['seed', 'arm', 'board_id', 'generation', 'prediction_hex']):
+        if row['arm'] not in ARMS:
+            continue  # the archived run also holds a gated arm, which this repository leaves out
         step = int(row['generation'])
         require(1 <= step <= DEPTH, f'invalid generation {step}')
         key = (ARMS.index(row['arm']), SEEDS.index(int(row['seed'])), step - 1, indices[row['board_id']])
@@ -105,9 +107,9 @@ def verify_provenance(prov, hashes, old, old_blob):
         require(digest(source) == prov['source_sha256'][filename], f'runtime digest differs: {filename}')
     evaluator = git_blob(commit, 'life-fair/evaluate.py')
     require(digest(evaluator) == prov['source_sha256']['evaluate.py'], 'evaluation SHA-256 differs')
-    require(set(prov['jobs']) == {f'{s}-{a}' for a in ARMS for s in SEEDS}, 'job grid differs')
+    require({f'{s}-{a}' for a in ARMS for s in SEEDS} <= set(prov['jobs']), 'job grid differs')
     expected_config = {
-        'seeds': list(SEEDS), 'arms': list(ARMS), 'random_board_seed': 481518,
+        'seeds': list(SEEDS), 'random_board_seed': 481518,
         'random_boards': 64, 'requested_horizon': 8, 'last_generation': DEPTH,
         'regular_continuation': 'repeat layer 8 on continuous state', 'threshold': 'logit >= 0',
         'encoding': 'row-major 16x16, big bit order, hex',
@@ -232,7 +234,7 @@ def summarize(initial, packed, old):
             primary[arm][name] = seed_and_board_boot(values[:, :8].mean(axis=1), indices)
             delta = values[:, 31].astype(float) - values[:, 7]
             changes[arm][name] = seed_and_board_boot(delta, indices)
-    for a, b in ((0, 2), (1, 2), (1, 0)):
+    for a, b in ((0, 1),):
         contrast = ARMS[a] + '-minus-' + ARMS[b]
         rows = {}
         for name, metric in metrics.items():
