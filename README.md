@@ -18,6 +18,14 @@ Which step do extra loops improve, recalling a fact or combining two recalled fa
 | [agent-episodes](retrieval/agent-episodes/) | Do extra loops help a looped model act as an agent, and which step of a tool call do they improve? |
 | [agent-derived-calls](retrieval/agent-derived-calls/) | Do extra loops help a looped model compute a call argument from records it already has? |
 
+### [life](life/)
+
+Can a looped block learn a rule and keep applying it past its training depth? Small Transformers on Conway's Game of Life.
+
+| Folder | Question |
+|---|---|
+| [life-loop](life/life-loop/) | Does one shared block run T times learn Life and keep advancing a board, compared with eight separate layers? |
+
 ## Setup
 
 ```sh
