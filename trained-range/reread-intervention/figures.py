@@ -24,6 +24,7 @@ def scale(ax):
     ax.set_xlim(1, 65)
     ax.set_xticks([1, 8, 16, 24, 32, 40, 48, 56, 64])
     ax.set_xlabel("Complete loops", loc="left", labelpad=9)
+    ax.set_ylabel("Distance from the unchanged run\n(× size of the added change)", size=10, color=INK, labelpad=8)
     ax.grid(which="major", color=GRID, linewidth=.45, linestyle="-")
     ax.set_axisbelow(True)
     ax.spines[["top", "right"]].set_visible(False)
@@ -36,7 +37,7 @@ def scale(ax):
 
 def growth(summary, dest):
     fig, axes = plt.subplots(2, figsize=(10, 7.8))
-    fig.subplots_adjust(left=.11, right=.74, bottom=.085, top=.84, hspace=.62)
+    fig.subplots_adjust(left=.15, right=.74, bottom=.085, top=.84, hspace=.62)
     fig.text(.06, .962, "Growth of a 0.1% state change", size=22, weight="bold", color=INK)
     fig.text(.06, .916, "Distance from the clean run divided by the injected distance · geometric mean over 100 prompts",
              size=10, color=INK)
@@ -76,6 +77,7 @@ def growth(summary, dest):
             ax.plot([.985, 1.045, 1.065], [y, ly, ly], transform=xy, color=col, lw=.8, clip_on=False)
             value = f"{end:,.0f}" if end >= 1000 else f"{end:.3g}"
             ax.text(1.078, ly, f"{name}   {value}×", transform=xy, va="center", size=10, color=INK)
+    fig.align_ylabels(axes)
     fig.savefig(dest, dpi=170, facecolor="white")
     plt.close(fig)
 

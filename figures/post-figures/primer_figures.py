@@ -739,6 +739,100 @@ def wipe_mechanism():
     save(fig, "22_wipe_mechanism.png")
 
 
+def state_swap():
+    """Post figure 70: the path-independence swap in a read-once and a re-reading model, on the rows of figure 07."""
+    W, H = 640, 650
+    fig, ax = canvas(W, H)
+    bw, bh, step, size = 240, 50, 82, 13
+    lx, rx, top = 24, 344, 96
+    row = [top + k * step for k in range(7)]
+
+    text(ax, lx, 40, "Read once (Ouro)", size=15, weight="bold", color=ORANGE)
+    text(ax, rx, 40, "Re-read every loop", size=15, weight="bold", color=BLUE)
+    text(ax, rx, 66, "Huginn, Recurrent Llama", size=12, color=INK2)
+
+    swap_text = "swap in the loop-8 state\nof “The capital of Japan is”"
+    for x, w, c, cl, reread in ((lx, bw, ORANGE, ORANGE_L, False), (rx, bw - 40, BLUE, BLUE_L, True)):
+        cx = x + w / 2
+        box(ax, x, row[0], w, bh, GRAY_L, GRAY, "“The capital of France is”", size=12)
+        if reread:
+            box(ax, x, row[1], w, bh, PURPLE_L, PURPLE, "prelude", size=size)
+            arrow(ax, cx, row[0] + bh, cx, row[1])
+            arrow(ax, cx, row[1] + bh, cx, row[2], color=c)
+        else:
+            arrow(ax, cx, row[0] + bh, cx, row[2], color=c)
+        box(ax, x, row[2], w, bh, cl, c, "loops 1 to 8", size=size)
+        arrow(ax, cx, row[2] + bh, cx, row[3], color=c)
+        box(ax, x, row[3], w, bh + 6, RED_L, RED, swap_text, color=RED, size=11)
+        arrow(ax, cx, row[3] + bh + 6, cx, row[4], color=RED)
+        box(ax, x, row[4], w, bh, cl, c, "loops 9 to 64", size=size)
+        arrow(ax, cx, row[4] + bh, cx, row[5], color=c)
+        box(ax, x, row[5], w, bh, AQUA_L, AQUA, "coda, LM head" if reread else "LM head", size=size)
+        arrow(ax, cx, row[5] + bh, cx, row[6] - 4, color=INK2)
+    text(ax, lx + bw / 2, row[6] + 14, "Tokyo, later neither", size=14, weight="bold", color=RED, ha="center")
+    text(ax, rx + (bw - 40) / 2, row[6] + 14, "Paris", size=14, weight="bold", color=AQUA, ha="center")
+
+    rw = bw - 40
+    bus = rx + rw + 26
+    ax.plot([rx + rw, bus, bus], [row[1] + bh / 2, row[1] + bh / 2, row[4] + bh / 2], color=PURPLE, lw=2,
+            solid_capstyle="round")
+    for k in (2, 4):
+        arrow(ax, bus, row[k] + bh / 2, rx + rw, row[k] + bh / 2, color=PURPLE, lw=2)
+    text(ax, bus + 12, (row[1] + row[4] + bh) / 2, "encoded “France” input", size=12, color=PURPLE,
+         rotation=-90, ha="center")
+    save(fig, "70_state_swap.png")
+
+
+def input_interventions():
+    """Post figure 71: removing the re-read input from Recurrent Llama 4 and adding the input to Ouro, on the rows of figure 70."""
+    W, H = 640, 590
+    fig, ax = canvas(W, H)
+    bw, bh, step, size = 180, 50, 82, 13
+    lx, rx, top = 24, 344, 96
+    row = [top + k * step for k in range(6)]
+
+    text(ax, lx, 40, "Removing the input", size=15, weight="bold", color=BLUE)
+    text(ax, lx, 66, "Recurrent Llama 4, trained to re-read", size=12, color=INK2)
+    text(ax, rx, 40, "Adding the input", size=15, weight="bold", color=ORANGE)
+    text(ax, rx, 66, "Ouro, trained to read once", size=12, color=INK2)
+
+    for x, c, cl, second, last in ((lx, BLUE, BLUE_L, "prelude", "coda, LM head"),
+                                   (rx, ORANGE, ORANGE_L, "embedding", "LM head")):
+        cx = x + bw / 2
+        box(ax, x, row[0], bw, bh, GRAY_L, GRAY, "input", size=size)
+        box(ax, x, row[1], bw, bh, PURPLE_L, PURPLE, second, size=size)
+        arrow(ax, cx, row[0] + bh, cx, row[1])
+        box(ax, x, row[2], bw, bh, cl, c, "loops 1 to 8", size=size)
+        box(ax, x, row[3], bw, bh, cl, c, "loops 9 to 64", size=size)
+        box(ax, x, row[4], bw, bh, AQUA_L, AQUA, last, size=size)
+        for k in range(1, 4):
+            arrow(ax, cx, row[k] + bh, cx, row[k + 1], color=c)
+
+    # Recurrent Llama 4: the encoded input reaches loops 1 to 8, zeros reach loops 9 to 64.
+    bus = lx + bw + 26
+    mid = lambda k: row[k] + bh / 2
+    ax.plot([lx + bw, bus, bus], [mid(1), mid(1), mid(2)], color=PURPLE, lw=2, solid_capstyle="round")
+    arrow(ax, bus, mid(2), lx + bw, mid(2), color=PURPLE, lw=2)
+    text(ax, bus + 10, (mid(1) + mid(2)) / 2, "input", size=12, color=PURPLE)
+    box(ax, bus - 6, mid(3) - 14, 50, 28, PAPER, MUTED, "zeros", size=11.5, color=INK2, lw=1, ls=(0, (3, 2)))
+    arrow(ax, bus - 6, mid(3), lx + bw, mid(3), color=MUTED, lw=2, ls=(0, (3, 2)))
+
+    # Ouro: input embeddings times alpha, added to the state before every loop.
+    bus = rx + bw + 26
+    ax.plot([rx + bw, bus, bus], [mid(1), mid(1), mid(3)], color=PURPLE, lw=2, ls=(0, (4, 2)))
+    for k in (2, 3):
+        arrow(ax, bus, mid(k), rx + bw, mid(k), color=PURPLE, lw=2, ls=(0, (4, 2)))
+    text(ax, bus + 10, (mid(1) + mid(3)) / 2, "input × α,\nadded", size=12, color=PURPLE)
+
+    text(ax, lx, row[5] + 10, "0.1% change grows 23.9×\n0 of 300 recover from a swap", size=12.5,
+         weight="bold", color=RED, va="top")
+    text(ax, rx, row[5] + 10, "change still grows at every α\n0 of 300 recover from a swap", size=12.5,
+         weight="bold", color=RED, va="top")
+    for x in (lx, rx):
+        arrow(ax, x + bw / 2, row[4] + bh, x + bw / 2, row[5] + 4, color=INK2)
+    save(fig, "71_input_interventions.png")
+
+
 def rule_copies():
     W, H = 1500, 560
     fig, ax = canvas(W, H)
@@ -1639,6 +1733,151 @@ def regular_passes():
     save(fig, "60_regular_passes.png")
 
 
+def _half_up(v, places=1):
+    from decimal import ROUND_HALF_UP, Decimal
+    return str(Decimal(repr(v)).quantize(Decimal(1).scaleb(-places), rounding=ROUND_HALF_UP))
+
+
+def maze_size():
+    """Post figure 61: exact solutions on 9x9 and 17x17 mazes, and 17x17 path F1.
+
+    Reads figures/test-summary.json inside maze/evidence/maze-results.zip. Looped and
+    regular-8 arms average three seeds; the 32-layer regular model is seed 1729 only.
+    """
+    from zipfile import ZipFile
+    with ZipFile(ROOT / "maze" / "evidence" / "maze-results.zip") as z:
+        rows = json.loads(z.read("figures/test-summary.json"))
+    get = {(r["arm"], r["size"]): r for r in rows}
+    arms = [("tied · four loops", "Looped, 4 loops", BLUE),
+            ("tied · extra loops", "Looped, 16 loops", BLUE),
+            ("untied", "Regular, 8 layers", ORANGE),
+            ("deep", "Regular, 32 layers", ORANGE)]
+    fig, (a1, a2) = plt.subplots(1, 2, figsize=(7.4, 3.3), dpi=100, sharey=True,
+                                 gridspec_kw=dict(width_ratios=[1.25, 1], wspace=0.12))
+    fig.subplots_adjust(left=0.215, right=0.97, top=0.84, bottom=0.17)
+    ys = np.arange(len(arms))[::-1]
+    for y, (arm, name, c) in zip(ys, arms):
+        e9, e17 = 100 * get[arm, 9]["exact"], 100 * get[arm, 17]["exact"]
+        f17 = get[arm, 17]["f1"]
+        a1.plot([e17, e9], [y, y], color=c, lw=2, alpha=.45, zorder=1)
+        a1.scatter([e9], [y], s=60, fc=PAPER, ec=c, lw=2, zorder=3)
+        a1.scatter([e17], [y], s=60, color=c, zorder=3)
+        a1.text(e17 - 4, y, f"{_half_up(e17)}%", ha="right", va="center", fontsize=11.5, color=c,
+                weight="bold")
+        a2.barh(y, f17, height=.55, color=c, alpha=.85)
+        a2.text(f17 + .02, y, f"{f17:.2f}", va="center", fontsize=11.5, color=c, weight="bold")
+    a1.set_yticks(ys)
+    a1.set_yticklabels([n for _, n, _ in arms], fontsize=12)
+    a1.tick_params(axis="y", length=0)
+    for lab, (_, _, c) in zip(a1.get_yticklabels(), arms):
+        lab.set_color(c)
+    a1.set_xlim(-28, 108)
+    a1.set_xticks([0, 25, 50, 75, 100])
+    a1.set_xticklabels(["0", "25", "50", "75", "100%"])
+    a2.set_xlim(0, 1.15)
+    a2.set_xticks([0, .5, 1])
+    for ax in (a1, a2):
+        ax.grid(axis="x", color=GRID)
+        ax.set_axisbelow(True)
+        ax.tick_params(axis="x", labelsize=11)
+        ax.spines["left"].set_visible(False)
+    a1.set_title("Mazes solved exactly", fontsize=12.5, pad=24)
+    a2.set_title("Path F1 on 17×17", fontsize=12.5, pad=24)
+    a1.scatter([2], [3.72], s=40, fc=PAPER, ec=INK2, lw=1.6, clip_on=False)
+    a1.text(6, 3.72, "9×9, trained size", fontsize=10.5, color=INK2, va="center")
+    a1.scatter([62], [3.72], s=40, color=INK2, clip_on=False)
+    a1.text(66, 3.72, "17×17", fontsize=10.5, color=INK2, va="center")
+    a1.set_ylim(-.5, 3.85)
+    save(fig, "61_maze_size.png")
+
+
+def maze_repeat():
+    """Post figure 62: 17x17 path F1 at 8 and at 32 layer calls for three 8-call stacks.
+
+    Reads panels.maze.transfer in repeat-control/summary.json. Kept share is the
+    mean over eight seeds of each seed's score32 / score8.
+    """
+    s = json.loads((ROOT / "repeat-control" / "summary.json").read_text())
+    arms = s["panels"]["maze"]["transfer"]["arms"]
+    dark = "#c4501f"
+    rows = [("regular_last", "Regular, last pair repeated", ORANGE),
+            ("tied", "Fully looped", BLUE),
+            ("regular_middle", "Regular, middle pair repeated", dark)]
+    fig, ax = plt.subplots(figsize=(7.4, 2.9), dpi=100)
+    fig.subplots_adjust(left=0.34, right=0.82, top=0.86, bottom=0.2)
+    ys = np.arange(len(rows))[::-1]
+    for y, (key, name, c) in zip(ys, rows):
+        a = arms[key]
+        s8, s32, kept = a["score8"]["mean"], a["score32"]["mean"], a["retention"]["mean"]
+        ax.annotate("", xy=(s32, y), xytext=(s8, y),
+                    arrowprops=dict(arrowstyle="-|>", color=c, lw=2.2, mutation_scale=16,
+                                    shrinkA=6, shrinkB=5))
+        ax.scatter([s8], [y], s=70, fc=PAPER, ec=c, lw=2, zorder=3)
+        ax.scatter([s32], [y], s=70, color=c, zorder=3)
+        ax.text(1.04, y, f"kept {100 * kept:.0f}%", va="center", fontsize=12.5, color=c,
+                weight="bold", clip_on=False)
+    ax.set_yticks(ys)
+    ax.set_yticklabels([n for _, n, _ in rows], fontsize=12)
+    for lab, (_, _, c) in zip(ax.get_yticklabels(), rows):
+        lab.set_color(c)
+    ax.tick_params(axis="y", length=0)
+    ax.spines["left"].set_visible(False)
+    ax.set_xlim(0, 1)
+    ax.set_xticks([0, .25, .5, .75, 1])
+    ax.tick_params(axis="x", labelsize=11)
+    ax.set_xlabel("Path F1 on 17×17 mazes", fontsize=12)
+    ax.grid(axis="x", color=GRID)
+    ax.set_axisbelow(True)
+    ax.set_ylim(-.5, 2.75)
+    ax.scatter([.02], [2.6], s=40, fc=PAPER, ec=INK2, lw=1.6, clip_on=False)
+    ax.text(.045, 2.6, "8 layer calls, trained depth", fontsize=10.5, color=INK2, va="center")
+    ax.scatter([.66], [2.6], s=40, color=INK2, clip_on=False)
+    ax.text(.685, 2.6, "32 layer calls", fontsize=10.5, color=INK2, va="center")
+    save(fig, "62_maze_repeat.png")
+
+
+def maze_state_change():
+    """Post figure 63: the looped maze model's state change and exact paths per loop.
+
+    Reads cone_stop.stop.overall in maze-mechanism/summary.json (tied arm, 17x17 boards,
+    pooled seeds). Relative change is ||h_t - h_{t-1}|| / ||h_{t-1}|| per board, averaged.
+    """
+    s = json.loads((ROOT / "maze-mechanism" / "summary.json").read_text())
+    rows = s["cone_stop"]["stop"]["overall"]
+    loops = list(range(1, 17))
+    chg = [100 * rows[f"pair{t}_relative_change"]["tied"]["mean"] for t in loops]
+    ex = [rows[f"pair{t}_exact"]["tied"] for t in loops]
+    exm = [100 * e["mean"] for e in ex]
+    lo = [100 * e["ci95"][0] for e in ex]
+    hi = [100 * e["ci95"][1] for e in ex]
+    best = int(np.argmax(exm))
+    fig, (a1, a2) = plt.subplots(2, 1, figsize=(7.4, 5.0), dpi=100, sharex=True)
+    fig.subplots_adjust(left=0.12, right=0.95, top=0.92, bottom=0.11, hspace=0.42)
+    a1.axvline(loops[best], color=MUTED, lw=1.2, ls="--", zorder=1)
+    a2.axvline(loops[best], color=MUTED, lw=1.2, ls="--", zorder=1)
+    a1.plot(loops, exm, color=BLUE, lw=2.6, marker="o", ms=5, zorder=3)
+    a1.fill_between(loops, lo, hi, color=BLUE, alpha=.15, lw=0)
+    a1.text(loops[best] + .3, exm[best] + 6, f"most exact paths at loop {loops[best]}",
+            fontsize=11, color=INK2, va="bottom")
+    a2.plot(loops, chg, color=BLUE, lw=2.6, marker="o", ms=5, zorder=3)
+    a2.text(16.3, chg[-1] + 12, f"{chg[-1]:.0f}% at loop 16", fontsize=11, color=INK2, ha="right")
+    a1.set_title("17×17 mazes solved exactly", fontsize=12.5, pad=8)
+    a2.set_title("Change in the hidden state from the previous loop", fontsize=12.5, pad=8)
+    a1.set_ylim(0, 50)
+    a1.set_yticks([0, 25, 50])
+    a2.set_ylim(0, 210)
+    a2.set_yticks([0, 100, 200])
+    for ax in (a1, a2):
+        ax.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: f"{v:.0f}%"))
+        ax.grid(axis="y", color=GRID)
+        ax.set_axisbelow(True)
+        ax.tick_params(labelsize=11)
+        ax.set_xlim(.5, 16.5)
+    a2.set_xticks([1, 4, 8, 12, 16])
+    a2.set_xlabel("Loop", fontsize=12)
+    save(fig, "63_maze_state_change.png")
+
+
 if __name__ == "__main__":
     import sys
     if len(sys.argv) > 1:
@@ -1659,6 +1898,8 @@ if __name__ == "__main__":
     llm_vs_life()
     life_overview()
     wipe_mechanism()
+    state_swap()
+    input_interventions()
     rule_copies()
     two_hop_lookup()
     two_hop_by_loop()

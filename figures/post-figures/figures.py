@@ -176,21 +176,18 @@ def state_anchor():
 
 
 def state_anchor_post():
-    """Post figure 20: the two state-anchor panels stacked at full width, labeled directly, no legend."""
+    """Post figure 20: growth of a 0.1% change, labeled directly, no legend. The swap result is shown by figure 21."""
     growth = load("growth-and-break/summary.json")["models"]
-    swap = load("question-swap/summary.json")["models"]
     label = dict(fontsize=14, color=INK, va="center")
     note = dict(fontsize=13, color=INK2)
 
-    fig = plt.figure(figsize=(9, 9.8))
-    ax1 = fig.add_axes([0.15, 0.575, 0.57, 0.375])
-    ax2 = fig.add_axes([0.15, 0.08, 0.57, 0.375])
-    for ax in (ax1, ax2):
-        ax.tick_params(labelsize=13)
-        ax.xaxis.label.set_size(14)
-        ax.yaxis.label.set_size(14)
+    fig = plt.figure(figsize=(9, 5.1))
+    ax1 = fig.add_axes([0.15, 0.17, 0.57, 0.72])
+    ax1.tick_params(labelsize=13)
+    ax1.xaxis.label.set_size(14)
+    ax1.yaxis.label.set_size(14)
 
-    # Top: growth of a 0.1% change added after loop 1, geometric mean over 100 prompts.
+    # Growth of a 0.1% change added after loop 1, geometric mean over 100 prompts.
     loops = np.arange(1, 65)
     reread = ["huginn", "parcae", "llama4", "llama8", "llama16", "llama32"]
     for key in reread:
@@ -225,28 +222,6 @@ def state_anchor_post():
     ax1.set_xlabel("Loop")
     ax1.set_ylabel("Size of the change")
     ax1.set_title("A 0.1% change added after loop 1", fontsize=15.5, pad=12)
-
-    # Bottom: correct answers after the whole state is replaced at loop 8, 300 prompts per model.
-    after = np.arange(0, 25)
-    wipe = lambda key, cond: np.array(swap[key]["p2"]["by_wipe"]["8"][cond]["all"]["correct"])
-    ax2.plot(after, wipe("ouro", "clean"), color=GRAY, lw=2)
-    for key in ("huginn", "llama32", "llama4"):
-        ax2.plot(after, wipe(key, "donor_all"), color=BLUE, lw=2.2)
-    ax2.plot(after, wipe("ouro", "initial_all"), color=ORANGE, lw=2.2, ls=(0, (4, 2.5)))
-    ax2.plot(after, wipe("ouro", "donor_all"), color=ORANGE, lw=3, clip_on=False, zorder=4)
-    ax2.text(25.2, 292, "Recurrent Llama\n4 and 32, Huginn", linespacing=1.1, **label)
-    ax2.text(5.4, 135, "Huginn", ha="right", **note)
-    ax2.text(25.2, wipe("ouro", "initial_all")[-1], "Ouro, state reset\nto its own start",
-             linespacing=1.1, **label)
-    ax2.text(25.2, wipe("ouro", "clean")[-1], "Ouro, no swap", **label)
-    ax2.text(25.2, 0, "Ouro after\nthe swap", linespacing=1.1, **label)
-    ax2.set_xlim(0, 24)
-    ax2.set_ylim(0, 315)
-    ax2.set_xticks([0, 4, 8, 12, 16, 20, 24])
-    ax2.set_yticks([0, 100, 200, 300])
-    ax2.set_xlabel("Loops after the swap")
-    ax2.set_ylabel("Correct answers (of 300)")
-    ax2.set_title("The whole state swapped at loop 8", fontsize=15.5, pad=12)
 
     out = ROOT.parent.parent / "posts" / "2026" / "images" / "40_loop_transformers" / "20_state_anchor.png"
     fig.savefig(out, dpi=200)
