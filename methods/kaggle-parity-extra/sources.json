@@ -1,0 +1,8 @@
+{
+  "mac-setup/models.json": "7549182a9816945035b604b0d707a7d217682d701c241df7b8dc86e7a4498c3f",
+  "mac-setup/mac-setup-results.zip": "20e8321b2600cd432e2d636e080c506059444dcc5243eb39289cba386777d126",
+  "question-swap/pairs.jsonl": "b322c50d5efa8ff8bd873721fd92970a7273298e56519b3dac6ced0afb3a5f0b",
+  "question-swap/question-swap-results.zip": "6dd21c80dc464b5d8d4b7609bc76828375dbdb7cb09c0ee867b8290900169889",
+  "growth-and-break/prompts.jsonl": "dd2590f9eab486ef7ce602ce034afcc55c867684e86b2e82e8915c605732bbe9",
+  "growth-and-break/growth-and-break-results.zip": "50976f5a1f3463a83b44ba4289c093b96dbaeb5187da12be2d5d89c096071b3f"
+}

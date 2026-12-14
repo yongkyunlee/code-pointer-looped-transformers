@@ -1,0 +1,16 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.81s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.57s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.60s/it]
+moment {'tokens': 50000, 'dimension': 8192, 'sha256': '4191ba12e72c99569204de7d7217b2ad274d7425cef7d4749e66630a7704e165', 'diagonal_mean': 0.0007950133876875043, 'cholesky_min': 0.00526054110378027} layer 1
+validated 10
+validated 20
+validated 30
+validated 40
+validated 50
+validated 60
+validated 70
+validated 80
+validated 90
+validated 100
+validated 110
+validated 120
+validated 130
+validated 140

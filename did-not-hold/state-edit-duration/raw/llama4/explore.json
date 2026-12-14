@@ -1,0 +1,2052 @@
+{
+ "env": {
+  "chip": "Apple M6",
+  "memory_bytes": 34359738368,
+  "packages": {
+   "numpy": "2.5.5",
+   "tokenizers": "0.21.4",
+   "torch": "2.11.0",
+   "transformers": "4.55.0"
+  },
+  "preregistration": "0a0a2a25",
+  "python": "3.12.16",
+  "source_sha256": {
+   "adapter.py": "e59e3c9f967c2d79c142e6bf8db3e24f907f196ad77ecdf6d6df30caa52a8a05",
+   "models.json": "52ae87c730cb3680fad87142efe5994339196301c1db43170c7f1756281fc8be",
+   "prepare.py": "0d85c5fd61630149ab86f1f335a22bfb3c108c93dd18365350f069602f350867",
+   "run.py": "31c4d8a6d5d91e97b65ec9e6ea5b9126597c53aae78e5fc70694aceb8b243337"
+  }
+ },
+ "model": "llama4",
+ "rows": [
+  {
+   "id": "capital/France",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 27286
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 27286
+   },
+   "relation": "capital"
+  },
+  {
+   "id": "continent/Paris",
+   "input": {
+    "outcome": "original",
+    "top": 4606
+   },
+   "input+prefix/4": {
+    "outcome": "original",
+    "top": 4606
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "language/France",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 15506
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 15506
+   },
+   "relation": "language"
+  },
+  {
+   "id": "capital/Japan",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 33266
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 33266
+   },
+   "relation": "capital"
+  },
+  {
+   "id": "continent/Japan",
+   "input": {
+    "outcome": "original",
+    "top": 13936
+   },
+   "input+prefix/4": {
+    "outcome": "original",
+    "top": 13936
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Tokyo",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Rome",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 13936
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 13936
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "language/Italy",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 49577
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 49577
+   },
+   "relation": "language"
+  },
+  {
+   "id": "capital/Germany",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 55678
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 55678
+   },
+   "relation": "capital"
+  },
+  {
+   "id": "continent/Berlin",
+   "input": {
+    "outcome": "original",
+    "top": 4606
+   },
+   "input+prefix/4": {
+    "outcome": "original",
+    "top": 4606
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "capital/Spain",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 22898
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 22898
+   },
+   "relation": "capital"
+  },
+  {
+   "id": "language/Spain",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 43288
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 43288
+   },
+   "relation": "language"
+  },
+  {
+   "id": "capital/Portugal",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 10406
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 10406
+   },
+   "relation": "capital"
+  },
+  {
+   "id": "language/Portugal",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 35217
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 35217
+   },
+   "relation": "language"
+  },
+  {
+   "id": "continent/Austria",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Vienna",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "capital/China",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 70695
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 70695
+   },
+   "relation": "capital"
+  },
+  {
+   "id": "continent/Cairo",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 13936
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 13936
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "capital/Canada",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 27286
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 27286
+   },
+   "relation": "capital"
+  },
+  {
+   "id": "capital/Norway",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 14974
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 14974
+   },
+   "relation": "capital"
+  },
+  {
+   "id": "continent/Oslo",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Sweden",
+   "input": {
+    "outcome": "original",
+    "top": 4606
+   },
+   "input+prefix/4": {
+    "outcome": "original",
+    "top": 4606
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Stockholm",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "capital/Finland",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 19816
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 19816
+   },
+   "relation": "capital"
+  },
+  {
+   "id": "continent/Finland",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 13936
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 13936
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "capital/Denmark",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 56318
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 56318
+   },
+   "relation": "capital"
+  },
+  {
+   "id": "continent/Denmark",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "language/Poland",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 35217
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 35217
+   },
+   "relation": "language"
+  },
+  {
+   "id": "capital/Hungary",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 28035
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 28035
+   },
+   "relation": "capital"
+  },
+  {
+   "id": "capital/Thailand",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 22463
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 22463
+   },
+   "relation": "capital"
+  },
+  {
+   "id": "language/Thailand",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 15506
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 15506
+   },
+   "relation": "language"
+  },
+  {
+   "id": "continent/Belgium",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "capital/Peru",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 81801
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 81801
+   },
+   "relation": "capital"
+  },
+  {
+   "id": "capital/Kenya",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 55678
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 55678
+   },
+   "relation": "capital"
+  },
+  {
+   "id": "continent/Kenya",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "language/Iran",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 15506
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 15506
+   },
+   "relation": "language"
+  },
+  {
+   "id": "language/Brazil",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 100170
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 100170
+   },
+   "relation": "language"
+  },
+  {
+   "id": "language/Colombia",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 35217
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 35217
+   },
+   "relation": "language"
+  },
+  {
+   "id": "language/Venezuela",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 35217
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 35217
+   },
+   "relation": "language"
+  },
+  {
+   "id": "language/Ecuador",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 6063
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 6063
+   },
+   "relation": "language"
+  },
+  {
+   "id": "language/Panama",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 35217
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 35217
+   },
+   "relation": "language"
+  },
+  {
+   "id": "language/Guatemala",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 100248
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 100248
+   },
+   "relation": "language"
+  },
+  {
+   "id": "capital/the United Kingdom",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 56054
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 56054
+   },
+   "relation": "capital"
+  },
+  {
+   "id": "continent/Czechia",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 13936
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 13936
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Zagreb",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "language/Croatia",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 57869
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 57869
+   },
+   "relation": "language"
+  },
+  {
+   "id": "continent/Slovenia",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 13936
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 13936
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Ljubljana",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Romania",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "language/Romania",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 35217
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 35217
+   },
+   "relation": "language"
+  },
+  {
+   "id": "continent/Serbia",
+   "input": {
+    "outcome": "other",
+    "top": 5734
+   },
+   "input+prefix/4": {
+    "outcome": "other",
+    "top": 5734
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Skopje",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 13936
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 13936
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Podgorica",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Minsk",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Lithuania",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 13936
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 13936
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Tallinn",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Andorra la Vella",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "capital/South Korea",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 58941
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 58941
+   },
+   "relation": "capital"
+  },
+  {
+   "id": "language/South Korea",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 15506
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 15506
+   },
+   "relation": "language"
+  },
+  {
+   "id": "continent/North Korea",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Myanmar",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "capital/the Philippines",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 64921
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 64921
+   },
+   "relation": "capital"
+  },
+  {
+   "id": "continent/Bangladesh",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Dhaka",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "capital/Pakistan",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 25048
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 25048
+   },
+   "relation": "capital"
+  },
+  {
+   "id": "continent/Islamabad",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Kathmandu",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Bhutan",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Afghanistan",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Mongolia",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Ulaanbaatar",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Uzbekistan",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Kyrgyzstan",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Tajikistan",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Dushanbe",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Turkmenistan",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "capital/Saudi Arabia",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 65183
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 65183
+   },
+   "relation": "capital"
+  },
+  {
+   "id": "continent/Saudi Arabia",
+   "input": {
+    "outcome": "other",
+    "top": 279
+   },
+   "input+prefix/4": {
+    "outcome": "other",
+    "top": 279
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "language/Jordan",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 6063
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 6063
+   },
+   "relation": "language"
+  },
+  {
+   "id": "capital/Lebanon",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 22463
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 22463
+   },
+   "relation": "capital"
+  },
+  {
+   "id": "language/Lebanon",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 50961
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 50961
+   },
+   "relation": "language"
+  },
+  {
+   "id": "language/Oman",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 83871
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 83871
+   },
+   "relation": "language"
+  },
+  {
+   "id": "language/Bahrain",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 57869
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 57869
+   },
+   "relation": "language"
+  },
+  {
+   "id": "continent/Rabat",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Algeria",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 13936
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 13936
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Libya",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "language/Libya",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 6063
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 6063
+   },
+   "relation": "language"
+  },
+  {
+   "id": "continent/Senegal",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Dakar",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 13936
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 13936
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Ghana",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Ethiopia",
+   "input": {
+    "outcome": "original",
+    "top": 10384
+   },
+   "input+prefix/4": {
+    "outcome": "original",
+    "top": 10384
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Addis Ababa",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Uganda",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Tanzania",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Luanda",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Madagascar",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Antananarivo",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 13936
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 13936
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Botswana",
+   "input": {
+    "outcome": "original",
+    "top": 10384
+   },
+   "input+prefix/4": {
+    "outcome": "original",
+    "top": 10384
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Gaborone",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 13936
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 13936
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Lusaka",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Zimbabwe",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Harare",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/the Republic of the Congo",
+   "input": {
+    "outcome": "other",
+    "top": 25
+   },
+   "input+prefix/4": {
+    "outcome": "other",
+    "top": 25
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Brazzaville",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Kinshasa",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "language/Ivory Coast",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 15506
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 15506
+   },
+   "relation": "language"
+  },
+  {
+   "id": "continent/Togo",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Benin",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Freetown",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 13936
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 13936
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Liberia",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 13936
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 13936
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Somalia",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 13936
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 13936
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Mogadishu",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 13936
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 13936
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Lesotho",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "capital/California",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 53524
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 53524
+   },
+   "relation": "capital"
+  },
+  {
+   "id": "capital/Colorado",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 73276
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 73276
+   },
+   "relation": "capital"
+  },
+  {
+   "id": "capital/the US state of Georgia",
+   "input": {
+    "outcome": "other",
+    "top": 21972
+   },
+   "input+prefix/4": {
+    "outcome": "other",
+    "top": 21972
+   },
+   "relation": "capital"
+  },
+  {
+   "id": "capital/Illinois",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 20437
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 20437
+   },
+   "relation": "capital"
+  },
+  {
+   "id": "capital/Massachusetts",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 97625
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 97625
+   },
+   "relation": "capital"
+  },
+  {
+   "id": "capital/Michigan",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 63053
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 63053
+   },
+   "relation": "capital"
+  },
+  {
+   "id": "capital/Mississippi",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 44125
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 44125
+   },
+   "relation": "capital"
+  },
+  {
+   "id": "capital/New York State",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 21972
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 21972
+   },
+   "relation": "capital"
+  },
+  {
+   "id": "capital/Rhode Island",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 51289
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 51289
+   },
+   "relation": "capital"
+  },
+  {
+   "id": "capital/Tennessee",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 64161
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 64161
+   },
+   "relation": "capital"
+  },
+  {
+   "id": "capital/Texas",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 81801
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 81801
+   },
+   "relation": "capital"
+  },
+  {
+   "id": "capital/Virginia",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 58958
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 58958
+   },
+   "relation": "capital"
+  },
+  {
+   "id": "capital/Ontario",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 58958
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 58958
+   },
+   "relation": "capital"
+  },
+  {
+   "id": "capital/New South Wales",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 7295
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 7295
+   },
+   "relation": "capital"
+  },
+  {
+   "id": "capital/the Australian state of Victoria",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 20005
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 20005
+   },
+   "relation": "capital"
+  },
+  {
+   "id": "capital/Bavaria",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 82634
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 82634
+   },
+   "relation": "capital"
+  },
+  {
+   "id": "capital/Catalonia",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 32917
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 32917
+   },
+   "relation": "capital"
+  },
+  {
+   "id": "capital/Maharashtra",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 32917
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 32917
+   },
+   "relation": "capital"
+  },
+  {
+   "id": "capital/Tamil Nadu",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 57664
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 57664
+   },
+   "relation": "capital"
+  },
+  {
+   "id": "capital/West Bengal",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 50301
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 50301
+   },
+   "relation": "capital"
+  },
+  {
+   "id": "continent/Naples",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Verona",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 13936
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 13936
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Barcelona",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Hamburg",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Cologne",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 13936
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 13936
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Dresden",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 13936
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 13936
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Geneva",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Rotterdam",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Utrecht",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 13936
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 13936
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Eindhoven",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Bruges",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 13936
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 13936
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Ghent",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Antwerp",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Lyon",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Lille",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Rouen",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Reims",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Manchester",
+   "input": {
+    "outcome": "original",
+    "top": 4606
+   },
+   "input+prefix/4": {
+    "outcome": "original",
+    "top": 4606
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/York",
+   "input": {
+    "outcome": "original",
+    "top": 4606
+   },
+   "input+prefix/4": {
+    "outcome": "original",
+    "top": 4606
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Oxford",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Cambridge",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Glasgow",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Cardiff",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Galway",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 13936
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 13936
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Brno",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Shanghai",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Kyoto",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Osaka",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Hiroshima",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Amritsar",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Karachi",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Isfahan",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 10384
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Kumasi",
+   "input": {
+    "outcome": "original",
+    "top": 10384
+   },
+   "input+prefix/4": {
+    "outcome": "original",
+    "top": 10384
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "continent/Lagos",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 4606
+   },
+   "relation": "continent"
+  },
+  {
+   "id": "headquarters/Porsche AG",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 56284
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 56284
+   },
+   "relation": "headquarters"
+  },
+  {
+   "id": "headquarters/Barclays",
+   "input": {
+    "outcome": "counterfactual",
+    "top": 83239
+   },
+   "input+prefix/4": {
+    "outcome": "counterfactual",
+    "top": 83239
+   },
+   "relation": "headquarters"
+  }
+ ],
+ "seconds": 41.53975708299549
+}

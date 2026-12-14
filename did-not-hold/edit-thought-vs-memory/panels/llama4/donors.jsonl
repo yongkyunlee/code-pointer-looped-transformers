@@ -1,0 +1,561 @@
+{"answer": "Tokyo", "donor_id": "capital/Japan", "id": "capital/France", "subject": "Japan", "text": "The capital of Japan is"}
+{"answer": "Asia", "donor_id": "continent/Iran", "id": "continent/France", "subject": "Iran", "text": "Iran is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/China", "id": "continent/Paris", "subject": "China", "text": "China is on the continent of"}
+{"answer": "Spanish", "donor_id": "language/Cuba", "id": "language/France", "subject": "Cuba", "text": "The official language of Cuba is"}
+{"answer": "Ottawa", "donor_id": "capital/Canada", "id": "capital/Japan", "subject": "Canada", "text": "The capital of Canada is"}
+{"answer": "Europe", "donor_id": "continent/York", "id": "continent/Japan", "subject": "York", "text": "York is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Utrecht", "id": "continent/Tokyo", "subject": "Utrecht", "text": "Utrecht is on the continent of"}
+{"answer": "Salem", "donor_id": "capital/Oregon", "id": "capital/Italy", "subject": "Oregon", "text": "The capital of Oregon is"}
+{"answer": "Asia", "donor_id": "continent/Iran", "id": "continent/Italy", "subject": "Iran", "text": "Iran is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Karachi", "id": "continent/Rome", "subject": "Karachi", "text": "Karachi is on the continent of"}
+{"answer": "Vietnamese", "donor_id": "language/Vietnam", "id": "language/Italy", "subject": "Vietnam", "text": "The official language of Vietnam is"}
+{"answer": "Santiago", "donor_id": "capital/Chile", "id": "capital/Germany", "subject": "Chile", "text": "The capital of Chile is"}
+{"answer": "Asia", "donor_id": "continent/Pakistan", "id": "continent/Germany", "subject": "Pakistan", "text": "Pakistan is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/India", "id": "continent/Berlin", "subject": "India", "text": "India is on the continent of"}
+{"answer": "Arabic", "donor_id": "language/Tunisia", "id": "language/Germany", "subject": "Tunisia", "text": "The official language of Tunisia is"}
+{"answer": "Denver", "donor_id": "capital/Colorado", "id": "capital/Spain", "subject": "Colorado", "text": "The capital of Colorado is"}
+{"answer": "Asia", "donor_id": "continent/Pakistan", "id": "continent/Spain", "subject": "Pakistan", "text": "Pakistan is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Senegal", "id": "continent/Madrid", "subject": "Senegal", "text": "Senegal is on the continent of"}
+{"answer": "Portuguese", "donor_id": "language/Portugal", "id": "language/Spain", "subject": "Portugal", "text": "The official language of Portugal is"}
+{"answer": "Boston", "donor_id": "capital/Massachusetts", "id": "capital/Portugal", "subject": "Massachusetts", "text": "The capital of Massachusetts is"}
+{"answer": "Asia", "donor_id": "continent/Hangzhou", "id": "continent/Portugal", "subject": "Hangzhou", "text": "Hangzhou is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Kuala Lumpur", "id": "continent/Lisbon", "subject": "Kuala Lumpur", "text": "Kuala Lumpur is on the continent of"}
+{"answer": "Arabic", "donor_id": "language/Lebanon", "id": "language/Portugal", "subject": "Lebanon", "text": "The official language of Lebanon is"}
+{"answer": "Tunis", "donor_id": "capital/Tunisia", "id": "capital/Austria", "subject": "Tunisia", "text": "The capital of Tunisia is"}
+{"answer": "Africa", "donor_id": "continent/Cameroon", "id": "continent/Austria", "subject": "Cameroon", "text": "Cameroon is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Libya", "id": "continent/Vienna", "subject": "Libya", "text": "Libya is on the continent of"}
+{"answer": "Bulgarian", "donor_id": "language/Bulgaria", "id": "language/Austria", "subject": "Bulgaria", "text": "The official language of Bulgaria is"}
+{"answer": "Regina", "donor_id": "capital/Saskatchewan", "id": "capital/Greece", "subject": "Saskatchewan", "text": "The capital of Saskatchewan is"}
+{"answer": "Africa", "donor_id": "continent/Benin", "id": "continent/Greece", "subject": "Benin", "text": "Benin is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Cambodia", "id": "continent/Athens", "subject": "Cambodia", "text": "Cambodia is on the continent of"}
+{"answer": "Arabic", "donor_id": "language/Qatar", "id": "language/Greece", "subject": "Qatar", "text": "The official language of Qatar is"}
+{"answer": "Budapest", "donor_id": "capital/Hungary", "id": "capital/China", "subject": "Hungary", "text": "The capital of Hungary is"}
+{"answer": "Europe", "donor_id": "continent/Split", "id": "continent/China", "subject": "Split", "text": "Split is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Cairo", "id": "continent/Beijing", "subject": "Cairo", "text": "Cairo is on the continent of"}
+{"answer": "English", "donor_id": "language/Nigeria", "id": "language/China", "subject": "Nigeria", "text": "The official language of Nigeria is"}
+{"answer": "Winnipeg", "donor_id": "capital/Manitoba", "id": "capital/Egypt", "subject": "Manitoba", "text": "The capital of Manitoba is"}
+{"answer": "Asia", "donor_id": "continent/Tokyo", "id": "continent/Cairo", "subject": "Tokyo", "text": "Tokyo is on the continent of"}
+{"answer": "Thai", "donor_id": "language/Thailand", "id": "language/Egypt", "subject": "Thailand", "text": "The official language of Thailand is"}
+{"answer": "Winnipeg", "donor_id": "capital/Manitoba", "id": "capital/Ireland", "subject": "Manitoba", "text": "The capital of Manitoba is"}
+{"answer": "Asia", "donor_id": "continent/Busan", "id": "continent/Ireland", "subject": "Busan", "text": "Busan is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Senegal", "id": "continent/Dublin", "subject": "Senegal", "text": "Senegal is on the continent of"}
+{"answer": "Tokyo", "donor_id": "capital/Japan", "id": "capital/Canada", "subject": "Japan", "text": "The capital of Japan is"}
+{"answer": "Toronto", "donor_id": "capital/Ontario", "id": "capital/Norway", "subject": "Ontario", "text": "The capital of Ontario is"}
+{"answer": "Africa", "donor_id": "continent/Tripoli", "id": "continent/Norway", "subject": "Tripoli", "text": "Tripoli is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Lagos", "id": "continent/Oslo", "subject": "Lagos", "text": "Lagos is on the continent of"}
+{"answer": "Winnipeg", "donor_id": "capital/Manitoba", "id": "capital/Sweden", "subject": "Manitoba", "text": "The capital of Manitoba is"}
+{"answer": "Asia", "donor_id": "continent/India", "id": "continent/Sweden", "subject": "India", "text": "India is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Cairo", "id": "continent/Stockholm", "subject": "Cairo", "text": "Cairo is on the continent of"}
+{"answer": "Portuguese", "donor_id": "language/Angola", "id": "language/Sweden", "subject": "Angola", "text": "The official language of Angola is"}
+{"answer": "Austin", "donor_id": "capital/Texas", "id": "capital/Finland", "subject": "Texas", "text": "The capital of Texas is"}
+{"answer": "Asia", "donor_id": "continent/Karachi", "id": "continent/Finland", "subject": "Karachi", "text": "Karachi is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Malaysia", "id": "continent/Helsinki", "subject": "Malaysia", "text": "Malaysia is on the continent of"}
+{"answer": "Baghdad", "donor_id": "capital/Iraq", "id": "capital/Denmark", "subject": "Iraq", "text": "The capital of Iraq is"}
+{"answer": "Africa", "donor_id": "continent/Burundi", "id": "continent/Denmark", "subject": "Burundi", "text": "Burundi is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Mecca", "id": "continent/Copenhagen", "subject": "Mecca", "text": "Mecca is on the continent of"}
+{"answer": "Icelandic", "donor_id": "language/Iceland", "id": "language/Denmark", "subject": "Iceland", "text": "The official language of Iceland is"}
+{"answer": "Tunis", "donor_id": "capital/Tunisia", "id": "capital/Poland", "subject": "Tunisia", "text": "The capital of Tunisia is"}
+{"answer": "Asia", "donor_id": "continent/the Philippines", "id": "continent/Poland", "subject": "the Philippines", "text": "The Philippines is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Bahrain", "id": "continent/Warsaw", "subject": "Bahrain", "text": "Bahrain is on the continent of"}
+{"answer": "Arabic", "donor_id": "language/Jordan", "id": "language/Poland", "subject": "Jordan", "text": "The official language of Jordan is"}
+{"answer": "Barcelona", "donor_id": "capital/Catalonia", "id": "capital/Hungary", "subject": "Catalonia", "text": "The capital of Catalonia is"}
+{"answer": "Asia", "donor_id": "continent/Medina", "id": "continent/Hungary", "subject": "Medina", "text": "Medina is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Suzhou", "id": "continent/Budapest", "subject": "Suzhou", "text": "Suzhou is on the continent of"}
+{"answer": "Danish", "donor_id": "language/Denmark", "id": "language/Hungary", "subject": "Denmark", "text": "The official language of Denmark is"}
+{"answer": "Rome", "donor_id": "capital/Italy", "id": "capital/Thailand", "subject": "Italy", "text": "The capital of Italy is"}
+{"answer": "Europe", "donor_id": "continent/Stockholm", "id": "continent/Thailand", "subject": "Stockholm", "text": "Stockholm is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Cambridge", "id": "continent/Bangkok", "subject": "Cambridge", "text": "Cambridge is on the continent of"}
+{"answer": "Spanish", "donor_id": "language/Colombia", "id": "language/Thailand", "subject": "Colombia", "text": "The official language of Colombia is"}
+{"answer": "Nashville", "donor_id": "capital/Tennessee", "id": "capital/Belgium", "subject": "Tennessee", "text": "The capital of Tennessee is"}
+{"answer": "Africa", "donor_id": "continent/Botswana", "id": "continent/Belgium", "subject": "Botswana", "text": "Botswana is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Fez", "id": "continent/Brussels", "subject": "Fez", "text": "Fez is on the continent of"}
+{"answer": "Augusta", "donor_id": "capital/Maine", "id": "capital/Chile", "subject": "Maine", "text": "The capital of Maine is"}
+{"answer": "Lima", "donor_id": "capital/Peru", "id": "capital/Cuba", "subject": "Peru", "text": "The capital of Peru is"}
+{"answer": "Arabic", "donor_id": "language/Egypt", "id": "language/Cuba", "subject": "Egypt", "text": "The official language of Egypt is"}
+{"answer": "Lisbon", "donor_id": "capital/Portugal", "id": "capital/Peru", "subject": "Portugal", "text": "The capital of Portugal is"}
+{"answer": "Santiago", "donor_id": "capital/Chile", "id": "capital/Kenya", "subject": "Chile", "text": "The capital of Chile is"}
+{"answer": "Europe", "donor_id": "continent/Cork", "id": "continent/Kenya", "subject": "Cork", "text": "Cork is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Seville", "id": "continent/Nairobi", "subject": "Seville", "text": "Seville is on the continent of"}
+{"answer": "Dover", "donor_id": "capital/Delaware", "id": "capital/Iraq", "subject": "Delaware", "text": "The capital of Delaware is"}
+{"answer": "Europe", "donor_id": "continent/Paris", "id": "continent/Iraq", "subject": "Paris", "text": "Paris is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Kampala", "id": "continent/Baghdad", "subject": "Kampala", "text": "Kampala is on the continent of"}
+{"answer": "Indianapolis", "donor_id": "capital/Indiana", "id": "capital/Iran", "subject": "Indiana", "text": "The capital of Indiana is"}
+{"answer": "Europe", "donor_id": "continent/Split", "id": "continent/Iran", "subject": "Split", "text": "Split is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Bissau", "id": "continent/Tehran", "subject": "Bissau", "text": "Bissau is on the continent of"}
+{"answer": "Spanish", "donor_id": "language/Ecuador", "id": "language/Iran", "subject": "Ecuador", "text": "The official language of Ecuador is"}
+{"answer": "Europe", "donor_id": "continent/Spain", "id": "continent/India", "subject": "Spain", "text": "Spain is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Guinea", "id": "continent/New Delhi", "subject": "Guinea", "text": "Guinea is on the continent of"}
+{"answer": "Regina", "donor_id": "capital/Saskatchewan", "id": "capital/Australia", "subject": "Saskatchewan", "text": "The capital of Saskatchewan is"}
+{"answer": "Croatian", "donor_id": "language/Croatia", "id": "language/Brazil", "subject": "Croatia", "text": "The official language of Croatia is"}
+{"answer": "Arabic", "donor_id": "language/Bahrain", "id": "language/Colombia", "subject": "Bahrain", "text": "The official language of Bahrain is"}
+{"answer": "Arabic", "donor_id": "language/Oman", "id": "language/Venezuela", "subject": "Oman", "text": "The official language of Oman is"}
+{"answer": "German", "donor_id": "language/Germany", "id": "language/Ecuador", "subject": "Germany", "text": "The official language of Germany is"}
+{"answer": "Arabic", "donor_id": "language/Libya", "id": "language/Panama", "subject": "Libya", "text": "The official language of Libya is"}
+{"answer": "French", "donor_id": "language/Togo", "id": "language/Costa Rica", "subject": "Togo", "text": "The official language of Togo is"}
+{"answer": "Icelandic", "donor_id": "language/Iceland", "id": "language/Guatemala", "subject": "Iceland", "text": "The official language of Iceland is"}
+{"answer": "German", "donor_id": "language/Liechtenstein", "id": "language/the Dominican Republic", "subject": "Liechtenstein", "text": "The official language of Liechtenstein is"}
+{"answer": "Regina", "donor_id": "capital/Saskatchewan", "id": "capital/Jamaica", "subject": "Saskatchewan", "text": "The capital of Saskatchewan is"}
+{"answer": "Ukrainian", "donor_id": "language/Ukraine", "id": "language/Jamaica", "subject": "Ukraine", "text": "The official language of Ukraine is"}
+{"answer": "Portuguese", "donor_id": "language/Mozambique", "id": "language/the Bahamas", "subject": "Mozambique", "text": "The official language of Mozambique is"}
+{"answer": "Dutch", "donor_id": "language/Suriname", "id": "language/Barbados", "subject": "Suriname", "text": "The official language of Suriname is"}
+{"answer": "Ukrainian", "donor_id": "language/Ukraine", "id": "language/Belize", "subject": "Ukraine", "text": "The official language of Ukraine is"}
+{"answer": "Raleigh", "donor_id": "capital/North Carolina", "id": "capital/Guyana", "subject": "North Carolina", "text": "The capital of North Carolina is"}
+{"answer": "Uzbek", "donor_id": "language/Uzbekistan", "id": "language/Guyana", "subject": "Uzbekistan", "text": "The official language of Uzbekistan is"}
+{"answer": "Arabic", "donor_id": "language/Saudi Arabia", "id": "language/Suriname", "subject": "Saudi Arabia", "text": "The official language of Saudi Arabia is"}
+{"answer": "Portuguese", "donor_id": "language/Guinea-Bissau", "id": "language/Trinidad and Tobago", "subject": "Guinea-Bissau", "text": "The official language of Guinea-Bissau is"}
+{"answer": "Albany", "donor_id": "capital/New York State", "id": "capital/the United Kingdom", "subject": "New York State", "text": "The capital of New York State is"}
+{"answer": "Africa", "donor_id": "continent/Cabo Verde", "id": "continent/the United Kingdom", "subject": "Cabo Verde", "text": "Cabo Verde is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Iran", "id": "continent/London", "subject": "Iran", "text": "Iran is on the continent of"}
+{"answer": "Milan", "donor_id": "capital/Lombardy", "id": "capital/the Netherlands", "subject": "Lombardy", "text": "The capital of Lombardy is"}
+{"answer": "Africa", "donor_id": "continent/Fez", "id": "continent/the Netherlands", "subject": "Fez", "text": "Fez is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Busan", "id": "continent/Amsterdam", "subject": "Busan", "text": "Busan is on the continent of"}
+{"answer": "English", "donor_id": "language/Sierra Leone", "id": "language/the Netherlands", "subject": "Sierra Leone", "text": "The official language of Sierra Leone is"}
+{"answer": "Asia", "donor_id": "continent/Beirut", "id": "continent/Switzerland", "subject": "Beirut", "text": "Beirut is on the continent of"}
+{"answer": "Olympia", "donor_id": "capital/Washington state", "id": "capital/Czechia", "subject": "Washington state", "text": "The capital of Washington state is"}
+{"answer": "Asia", "donor_id": "continent/Afghanistan", "id": "continent/Czechia", "subject": "Afghanistan", "text": "Afghanistan is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Fez", "id": "continent/Prague", "subject": "Fez", "text": "Fez is on the continent of"}
+{"answer": "English", "donor_id": "language/Sierra Leone", "id": "language/Czechia", "subject": "Sierra Leone", "text": "The official language of Sierra Leone is"}
+{"answer": "Asia", "donor_id": "continent/Lebanon", "id": "continent/Slovakia", "subject": "Lebanon", "text": "Lebanon is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Windhoek", "id": "continent/Bratislava", "subject": "Windhoek", "text": "Windhoek is on the continent of"}
+{"answer": "Danish", "donor_id": "language/Denmark", "id": "language/Slovakia", "subject": "Denmark", "text": "The official language of Denmark is"}
+{"answer": "Asia", "donor_id": "continent/Baghdad", "id": "continent/Croatia", "subject": "Baghdad", "text": "Baghdad is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Bissau", "id": "continent/Zagreb", "subject": "Bissau", "text": "Bissau is on the continent of"}
+{"answer": "Hungarian", "donor_id": "language/Hungary", "id": "language/Croatia", "subject": "Hungary", "text": "The official language of Hungary is"}
+{"answer": "Asia", "donor_id": "continent/Afghanistan", "id": "continent/Slovenia", "subject": "Afghanistan", "text": "Afghanistan is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Mogadishu", "id": "continent/Ljubljana", "subject": "Mogadishu", "text": "Mogadishu is on the continent of"}
+{"answer": "Augusta", "donor_id": "capital/Maine", "id": "capital/Bulgaria", "subject": "Maine", "text": "The capital of Maine is"}
+{"answer": "Africa", "donor_id": "continent/Alexandria", "id": "continent/Bulgaria", "subject": "Alexandria", "text": "Alexandria is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Nanjing", "id": "continent/Sofia", "subject": "Nanjing", "text": "Nanjing is on the continent of"}
+{"answer": "Greek", "donor_id": "language/Greece", "id": "language/Bulgaria", "subject": "Greece", "text": "The official language of Greece is"}
+{"answer": "Africa", "donor_id": "continent/Ghana", "id": "continent/Romania", "subject": "Ghana", "text": "Ghana is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Windhoek", "id": "continent/Bucharest", "subject": "Windhoek", "text": "Windhoek is on the continent of"}
+{"answer": "Arabic", "donor_id": "language/Jordan", "id": "language/Romania", "subject": "Jordan", "text": "The official language of Jordan is"}
+{"answer": "Asia", "donor_id": "continent/Shanghai", "id": "continent/Serbia", "subject": "Shanghai", "text": "Shanghai is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Huế", "id": "continent/Belgrade", "subject": "Huế", "text": "Huế is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Abu Dhabi", "id": "continent/Albania", "subject": "Abu Dhabi", "text": "Abu Dhabi is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Tanzania", "id": "continent/Tirana", "subject": "Tanzania", "text": "Tanzania is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Algiers", "id": "continent/North Macedonia", "subject": "Algiers", "text": "Algiers is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Hiroshima", "id": "continent/Skopje", "subject": "Hiroshima", "text": "Hiroshima is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Amman", "id": "continent/Montenegro", "subject": "Amman", "text": "Amman is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Kigali", "id": "continent/Podgorica", "subject": "Kigali", "text": "Kigali is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/New Delhi", "id": "continent/Ukraine", "subject": "New Delhi", "text": "New Delhi is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Kandy", "id": "continent/Kyiv", "subject": "Kandy", "text": "Kandy is on the continent of"}
+{"answer": "Spanish", "donor_id": "language/Venezuela", "id": "language/Ukraine", "subject": "Venezuela", "text": "The official language of Venezuela is"}
+{"answer": "Africa", "donor_id": "continent/Fez", "id": "continent/Belarus", "subject": "Fez", "text": "Fez is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Abuja", "id": "continent/Minsk", "subject": "Abuja", "text": "Abuja is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Kyrgyzstan", "id": "continent/Lithuania", "subject": "Kyrgyzstan", "text": "Kyrgyzstan is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Ashgabat", "id": "continent/Vilnius", "subject": "Ashgabat", "text": "Ashgabat is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Nara", "id": "continent/Latvia", "subject": "Nara", "text": "Nara is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Manama", "id": "continent/Riga", "subject": "Manama", "text": "Manama is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Gitega", "id": "continent/Estonia", "subject": "Gitega", "text": "Gitega is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Liberia", "id": "continent/Tallinn", "subject": "Liberia", "text": "Liberia is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Hanoi", "id": "continent/Iceland", "subject": "Hanoi", "text": "Hanoi is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Bengaluru", "id": "continent/Reykjavík", "subject": "Bengaluru", "text": "Bengaluru is on the continent of"}
+{"answer": "Danish", "donor_id": "language/Denmark", "id": "language/Iceland", "subject": "Denmark", "text": "The official language of Denmark is"}
+{"answer": "Asia", "donor_id": "continent/Kandy", "id": "continent/Malta", "subject": "Kandy", "text": "Kandy is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Freetown", "id": "continent/Valletta", "subject": "Freetown", "text": "Freetown is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Durban", "id": "continent/Luxembourg", "subject": "Durban", "text": "Durban is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Dubai", "id": "continent/Andorra", "subject": "Dubai", "text": "Dubai is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Djibouti", "id": "continent/Andorra la Vella", "subject": "Djibouti", "text": "Djibouti is on the continent of"}
+{"answer": "Dutch", "donor_id": "language/Suriname", "id": "language/Andorra", "subject": "Suriname", "text": "The official language of Suriname is"}
+{"answer": "Asia", "donor_id": "continent/Shiraz", "id": "continent/Liechtenstein", "subject": "Shiraz", "text": "Shiraz is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Sri Lanka", "id": "continent/Vaduz", "subject": "Sri Lanka", "text": "Sri Lanka is on the continent of"}
+{"answer": "Portuguese", "donor_id": "language/Cabo Verde", "id": "language/Liechtenstein", "subject": "Cabo Verde", "text": "The official language of Cabo Verde is"}
+{"answer": "Providence", "donor_id": "capital/Rhode Island", "id": "capital/South Korea", "subject": "Rhode Island", "text": "The capital of Rhode Island is"}
+{"answer": "Europe", "donor_id": "continent/Porto", "id": "continent/South Korea", "subject": "Porto", "text": "Porto is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Minsk", "id": "continent/Seoul", "subject": "Minsk", "text": "Minsk is on the continent of"}
+{"answer": "Spanish", "donor_id": "language/Costa Rica", "id": "language/South Korea", "subject": "Costa Rica", "text": "The official language of Costa Rica is"}
+{"answer": "Perth", "donor_id": "capital/Western Australia", "id": "capital/North Korea", "subject": "Western Australia", "text": "The capital of Western Australia is"}
+{"answer": "Europe", "donor_id": "continent/Reims", "id": "continent/North Korea", "subject": "Reims", "text": "Reims is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Malta", "id": "continent/Pyongyang", "subject": "Malta", "text": "Malta is on the continent of"}
+{"answer": "Catalan", "donor_id": "language/Andorra", "id": "language/North Korea", "subject": "Andorra", "text": "The official language of Andorra is"}
+{"answer": "Africa", "donor_id": "continent/Fez", "id": "continent/Vietnam", "subject": "Fez", "text": "Fez is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Amsterdam", "id": "continent/Hanoi", "subject": "Amsterdam", "text": "Amsterdam is on the continent of"}
+{"answer": "Portuguese", "donor_id": "language/Angola", "id": "language/Vietnam", "subject": "Angola", "text": "The official language of Angola is"}
+{"answer": "Europe", "donor_id": "continent/Minsk", "id": "continent/Cambodia", "subject": "Minsk", "text": "Minsk is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Gdańsk", "id": "continent/Phnom Penh", "subject": "Gdańsk", "text": "Gdańsk is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Cairo", "id": "continent/Laos", "subject": "Cairo", "text": "Cairo is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Dubrovnik", "id": "continent/Vientiane", "subject": "Dubrovnik", "text": "Dubrovnik is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Lille", "id": "continent/Myanmar", "subject": "Lille", "text": "Lille is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Ljubljana", "id": "continent/Naypyidaw", "subject": "Ljubljana", "text": "Ljubljana is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Senegal", "id": "continent/Malaysia", "subject": "Senegal", "text": "Senegal is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Valletta", "id": "continent/Kuala Lumpur", "subject": "Valletta", "text": "Valletta is on the continent of"}
+{"answer": "English", "donor_id": "language/Belize", "id": "language/Malaysia", "subject": "Belize", "text": "The official language of Belize is"}
+{"answer": "Chennai", "donor_id": "capital/Tamil Nadu", "id": "capital/the Philippines", "subject": "Tamil Nadu", "text": "The capital of Tamil Nadu is"}
+{"answer": "Europe", "donor_id": "continent/Greece", "id": "continent/the Philippines", "subject": "Greece", "text": "Greece is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Milan", "id": "continent/Manila", "subject": "Milan", "text": "Milan is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Stuttgart", "id": "continent/Bangladesh", "subject": "Stuttgart", "text": "Stuttgart is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Bucharest", "id": "continent/Dhaka", "subject": "Bucharest", "text": "Bucharest is on the continent of"}
+{"answer": "Madrid", "donor_id": "capital/Spain", "id": "capital/Pakistan", "subject": "Spain", "text": "The capital of Spain is"}
+{"answer": "Europe", "donor_id": "continent/Liverpool", "id": "continent/Pakistan", "subject": "Liverpool", "text": "Liverpool is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Guinea", "id": "continent/Islamabad", "subject": "Guinea", "text": "Guinea is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Kampala", "id": "continent/Nepal", "subject": "Kampala", "text": "Kampala is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Marrakesh", "id": "continent/Kathmandu", "subject": "Marrakesh", "text": "Marrakesh is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Croatia", "id": "continent/Bhutan", "subject": "Croatia", "text": "Croatia is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Addis Ababa", "id": "continent/Thimphu", "subject": "Addis Ababa", "text": "Addis Ababa is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Slovakia", "id": "continent/Sri Lanka", "subject": "Slovakia", "text": "Slovakia is on the continent of"}
+{"answer": "Salem", "donor_id": "capital/Oregon", "id": "capital/Afghanistan", "subject": "Oregon", "text": "The capital of Oregon is"}
+{"answer": "Africa", "donor_id": "continent/Bissau", "id": "continent/Afghanistan", "subject": "Bissau", "text": "Bissau is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Lesotho", "id": "continent/Kabul", "subject": "Lesotho", "text": "Lesotho is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Bulgaria", "id": "continent/Mongolia", "subject": "Bulgaria", "text": "Bulgaria is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/the Republic of the Congo", "id": "continent/Ulaanbaatar", "subject": "the Republic of the Congo", "text": "The Republic of the Congo is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Bratislava", "id": "continent/Uzbekistan", "subject": "Bratislava", "text": "Bratislava is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Johannesburg", "id": "continent/Tashkent", "subject": "Johannesburg", "text": "Johannesburg is on the continent of"}
+{"answer": "English", "donor_id": "language/Sierra Leone", "id": "language/Uzbekistan", "subject": "Sierra Leone", "text": "The official language of Sierra Leone is"}
+{"answer": "Africa", "donor_id": "continent/Ethiopia", "id": "continent/Kyrgyzstan", "subject": "Ethiopia", "text": "Ethiopia is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Lomé", "id": "continent/Bishkek", "subject": "Lomé", "text": "Lomé is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Nuremberg", "id": "continent/Tajikistan", "subject": "Nuremberg", "text": "Nuremberg is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Nuremberg", "id": "continent/Dushanbe", "subject": "Nuremberg", "text": "Nuremberg is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Gdańsk", "id": "continent/Turkmenistan", "subject": "Gdańsk", "text": "Gdańsk is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Antananarivo", "id": "continent/Ashgabat", "subject": "Antananarivo", "text": "Antananarivo is on the continent of"}
+{"answer": "Raleigh", "donor_id": "capital/North Carolina", "id": "capital/Saudi Arabia", "subject": "North Carolina", "text": "The capital of North Carolina is"}
+{"answer": "Europe", "donor_id": "continent/Cork", "id": "continent/Saudi Arabia", "subject": "Cork", "text": "Cork is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Rwanda", "id": "continent/Riyadh", "subject": "Rwanda", "text": "Rwanda is on the continent of"}
+{"answer": "French", "donor_id": "language/Senegal", "id": "language/Saudi Arabia", "subject": "Senegal", "text": "The official language of Senegal is"}
+{"answer": "Europe", "donor_id": "continent/France", "id": "continent/Jordan", "subject": "France", "text": "France is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Salzburg", "id": "continent/Amman", "subject": "Salzburg", "text": "Salzburg is on the continent of"}
+{"answer": "German", "donor_id": "language/Germany", "id": "language/Jordan", "subject": "Germany", "text": "The official language of Germany is"}
+{"answer": "Rome", "donor_id": "capital/Italy", "id": "capital/Lebanon", "subject": "Italy", "text": "The capital of Italy is"}
+{"answer": "Europe", "donor_id": "continent/Munich", "id": "continent/Lebanon", "subject": "Munich", "text": "Munich is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Guinea", "id": "continent/Beirut", "subject": "Guinea", "text": "Guinea is on the continent of"}
+{"answer": "Persian", "donor_id": "language/Iran", "id": "language/Lebanon", "subject": "Iran", "text": "The official language of Iran is"}
+{"answer": "Europe", "donor_id": "continent/Greece", "id": "continent/Oman", "subject": "Greece", "text": "Greece is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Libya", "id": "continent/Muscat", "subject": "Libya", "text": "Libya is on the continent of"}
+{"answer": "Mandarin", "donor_id": "language/China", "id": "language/Oman", "subject": "China", "text": "The official language of China is"}
+{"answer": "Africa", "donor_id": "continent/Nairobi", "id": "continent/Qatar", "subject": "Nairobi", "text": "Nairobi is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Finland", "id": "continent/Doha", "subject": "Finland", "text": "Finland is on the continent of"}
+{"answer": "French", "donor_id": "language/Guinea", "id": "language/Qatar", "subject": "Guinea", "text": "The official language of Guinea is"}
+{"answer": "Europe", "donor_id": "continent/Amsterdam", "id": "continent/Bahrain", "subject": "Amsterdam", "text": "Amsterdam is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Cardiff", "id": "continent/Manama", "subject": "Cardiff", "text": "Cardiff is on the continent of"}
+{"answer": "Hungarian", "donor_id": "language/Hungary", "id": "language/Bahrain", "subject": "Hungary", "text": "The official language of Hungary is"}
+{"answer": "Europe", "donor_id": "continent/Reykjavík", "id": "continent/the United Arab Emirates", "subject": "Reykjavík", "text": "Reykjavík is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Bratislava", "id": "continent/Abu Dhabi", "subject": "Bratislava", "text": "Bratislava is on the continent of"}
+{"answer": "Portuguese", "donor_id": "language/Guinea-Bissau", "id": "language/the United Arab Emirates", "subject": "Guinea-Bissau", "text": "The official language of Guinea-Bissau is"}
+{"answer": "Asia", "donor_id": "continent/Vietnam", "id": "continent/Morocco", "subject": "Vietnam", "text": "Vietnam is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Bulgaria", "id": "continent/Rabat", "subject": "Bulgaria", "text": "Bulgaria is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Dhaka", "id": "continent/Algeria", "subject": "Dhaka", "text": "Dhaka is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Nara", "id": "continent/Algiers", "subject": "Nara", "text": "Nara is on the continent of"}
+{"answer": "Springfield", "donor_id": "capital/Illinois", "id": "capital/Tunisia", "subject": "Illinois", "text": "The capital of Illinois is"}
+{"answer": "Europe", "donor_id": "continent/Córdoba", "id": "continent/Tunisia", "subject": "Córdoba", "text": "Córdoba is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Nanjing", "id": "continent/Tunis", "subject": "Nanjing", "text": "Nanjing is on the continent of"}
+{"answer": "Spanish", "donor_id": "language/Ecuador", "id": "language/Tunisia", "subject": "Ecuador", "text": "The official language of Ecuador is"}
+{"answer": "Europe", "donor_id": "continent/Rome", "id": "continent/Libya", "subject": "Rome", "text": "Rome is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Bruges", "id": "continent/Tripoli", "subject": "Bruges", "text": "Bruges is on the continent of"}
+{"answer": "German", "donor_id": "language/Germany", "id": "language/Libya", "subject": "Germany", "text": "The official language of Germany is"}
+{"answer": "Europe", "donor_id": "continent/Belgium", "id": "continent/Senegal", "subject": "Belgium", "text": "Belgium is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Uzbekistan", "id": "continent/Dakar", "subject": "Uzbekistan", "text": "Uzbekistan is on the continent of"}
+{"answer": "Dutch", "donor_id": "language/Suriname", "id": "language/Senegal", "subject": "Suriname", "text": "The official language of Suriname is"}
+{"answer": "Europe", "donor_id": "continent/Luxembourg", "id": "continent/Ghana", "subject": "Luxembourg", "text": "Luxembourg is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Marseille", "id": "continent/Accra", "subject": "Marseille", "text": "Marseille is on the continent of"}
+{"answer": "Persian", "donor_id": "language/Iran", "id": "language/Ghana", "subject": "Iran", "text": "The official language of Iran is"}
+{"answer": "Asia", "donor_id": "continent/Oman", "id": "continent/Nigeria", "subject": "Oman", "text": "Oman is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Beirut", "id": "continent/Abuja", "subject": "Beirut", "text": "Beirut is on the continent of"}
+{"answer": "Italian", "donor_id": "language/Italy", "id": "language/Nigeria", "subject": "Italy", "text": "The official language of Italy is"}
+{"answer": "Europe", "donor_id": "continent/Rouen", "id": "continent/Ethiopia", "subject": "Rouen", "text": "Rouen is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Vilnius", "id": "continent/Addis Ababa", "subject": "Vilnius", "text": "Vilnius is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Czechia", "id": "continent/Uganda", "subject": "Czechia", "text": "Czechia is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Lahore", "id": "continent/Kampala", "subject": "Lahore", "text": "Lahore is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Budapest", "id": "continent/Tanzania", "subject": "Budapest", "text": "Budapest is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Cambodia", "id": "continent/Dodoma", "subject": "Cambodia", "text": "Cambodia is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Jeddah", "id": "continent/Rwanda", "subject": "Jeddah", "text": "Jeddah is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Lebanon", "id": "continent/Kigali", "subject": "Lebanon", "text": "Lebanon is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Doha", "id": "continent/Burundi", "subject": "Doha", "text": "Doha is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Albania", "id": "continent/Gitega", "subject": "Albania", "text": "Albania is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Cardiff", "id": "continent/Angola", "subject": "Cardiff", "text": "Cardiff is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Dresden", "id": "continent/Luanda", "subject": "Dresden", "text": "Dresden is on the continent of"}
+{"answer": "Swedish", "donor_id": "language/Sweden", "id": "language/Angola", "subject": "Sweden", "text": "The official language of Sweden is"}
+{"answer": "Asia", "donor_id": "continent/Kuala Lumpur", "id": "continent/Mozambique", "subject": "Kuala Lumpur", "text": "Kuala Lumpur is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Hamburg", "id": "continent/Maputo", "subject": "Hamburg", "text": "Hamburg is on the continent of"}
+{"answer": "English", "donor_id": "language/Guyana", "id": "language/Mozambique", "subject": "Guyana", "text": "The official language of Guyana is"}
+{"answer": "Europe", "donor_id": "continent/Strasbourg", "id": "continent/Madagascar", "subject": "Strasbourg", "text": "Strasbourg is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Tajikistan", "id": "continent/Antananarivo", "subject": "Tajikistan", "text": "Tajikistan is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Oxford", "id": "continent/Botswana", "subject": "Oxford", "text": "Oxford is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Amritsar", "id": "continent/Gaborone", "subject": "Amritsar", "text": "Amritsar is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Malaysia", "id": "continent/Namibia", "subject": "Malaysia", "text": "Malaysia is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Suzhou", "id": "continent/Windhoek", "subject": "Suzhou", "text": "Suzhou is on the continent of"}
+{"answer": "Spanish", "donor_id": "language/Costa Rica", "id": "language/Namibia", "subject": "Costa Rica", "text": "The official language of Costa Rica is"}
+{"answer": "Asia", "donor_id": "continent/Hyderabad", "id": "continent/Zambia", "subject": "Hyderabad", "text": "Hyderabad is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Estonia", "id": "continent/Lusaka", "subject": "Estonia", "text": "Estonia is on the continent of"}
+{"answer": "Persian", "donor_id": "language/Iran", "id": "language/Zambia", "subject": "Iran", "text": "The official language of Iran is"}
+{"answer": "Europe", "donor_id": "continent/Bremen", "id": "continent/Zimbabwe", "subject": "Bremen", "text": "Bremen is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Copenhagen", "id": "continent/Harare", "subject": "Copenhagen", "text": "Copenhagen is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/North Macedonia", "id": "continent/Cameroon", "subject": "North Macedonia", "text": "North Macedonia is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Chengdu", "id": "continent/Yaoundé", "subject": "Chengdu", "text": "Chengdu is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Graz", "id": "continent/Gabon", "subject": "Graz", "text": "Graz is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Chiang Mai", "id": "continent/Libreville", "subject": "Chiang Mai", "text": "Chiang Mai is on the continent of"}
+{"answer": "Czech", "donor_id": "language/Czechia", "id": "language/Gabon", "subject": "Czechia", "text": "The official language of Czechia is"}
+{"answer": "Asia", "donor_id": "continent/Ulaanbaatar", "id": "continent/the Republic of the Congo", "subject": "Ulaanbaatar", "text": "Ulaanbaatar is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Ljubljana", "id": "continent/Brazzaville", "subject": "Ljubljana", "text": "Ljubljana is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Santiago de Compostela", "id": "continent/the Democratic Republic of the Congo", "subject": "Santiago de Compostela", "text": "Santiago de Compostela is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Lausanne", "id": "continent/Kinshasa", "subject": "Lausanne", "text": "Lausanne is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Gdańsk", "id": "continent/Ivory Coast", "subject": "Gdańsk", "text": "Gdańsk is on the continent of"}
+{"answer": "Spanish", "donor_id": "language/Costa Rica", "id": "language/Ivory Coast", "subject": "Costa Rica", "text": "The official language of Costa Rica is"}
+{"answer": "Europe", "donor_id": "continent/Belarus", "id": "continent/Togo", "subject": "Belarus", "text": "Belarus is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Czechia", "id": "continent/Lomé", "subject": "Czechia", "text": "Czechia is on the continent of"}
+{"answer": "Dutch", "donor_id": "language/Suriname", "id": "language/Togo", "subject": "Suriname", "text": "The official language of Suriname is"}
+{"answer": "Europe", "donor_id": "continent/Serbia", "id": "continent/Benin", "subject": "Serbia", "text": "Serbia is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Innsbruck", "id": "continent/Porto-Novo", "subject": "Innsbruck", "text": "Innsbruck is on the continent of"}
+{"answer": "English", "donor_id": "language/Namibia", "id": "language/Benin", "subject": "Namibia", "text": "The official language of Namibia is"}
+{"answer": "Europe", "donor_id": "continent/Coimbra", "id": "continent/Sierra Leone", "subject": "Coimbra", "text": "Coimbra is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Uzbekistan", "id": "continent/Freetown", "subject": "Uzbekistan", "text": "Uzbekistan is on the continent of"}
+{"answer": "French", "donor_id": "language/Togo", "id": "language/Sierra Leone", "subject": "Togo", "text": "The official language of Togo is"}
+{"answer": "Asia", "donor_id": "continent/Nepal", "id": "continent/Liberia", "subject": "Nepal", "text": "Nepal is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Potsdam", "id": "continent/Monrovia", "subject": "Potsdam", "text": "Potsdam is on the continent of"}
+{"answer": "Danish", "donor_id": "language/Denmark", "id": "language/Liberia", "subject": "Denmark", "text": "The official language of Denmark is"}
+{"answer": "Europe", "donor_id": "continent/Madrid", "id": "continent/Guinea", "subject": "Madrid", "text": "Madrid is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Nanjing", "id": "continent/Conakry", "subject": "Nanjing", "text": "Nanjing is on the continent of"}
+{"answer": "Vietnamese", "donor_id": "language/Vietnam", "id": "language/Guinea", "subject": "Vietnam", "text": "The official language of Vietnam is"}
+{"answer": "Asia", "donor_id": "continent/Naypyidaw", "id": "continent/Guinea-Bissau", "subject": "Naypyidaw", "text": "Naypyidaw is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Potsdam", "id": "continent/Bissau", "subject": "Potsdam", "text": "Potsdam is on the continent of"}
+{"answer": "English", "donor_id": "language/Trinidad and Tobago", "id": "language/Guinea-Bissau", "subject": "Trinidad and Tobago", "text": "The official language of Trinidad and Tobago is"}
+{"answer": "Asia", "donor_id": "continent/Dhaka", "id": "continent/Cabo Verde", "subject": "Dhaka", "text": "Dhaka is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Hiroshima", "id": "continent/Praia", "subject": "Hiroshima", "text": "Hiroshima is on the continent of"}
+{"answer": "Spanish", "donor_id": "language/the Dominican Republic", "id": "language/Cabo Verde", "subject": "the Dominican Republic", "text": "The official language of the Dominican Republic is"}
+{"answer": "Asia", "donor_id": "continent/Naypyidaw", "id": "continent/Djibouti", "subject": "Naypyidaw", "text": "Naypyidaw is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Islamabad", "id": "continent/Somalia", "subject": "Islamabad", "text": "Islamabad is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Ulaanbaatar", "id": "continent/Mogadishu", "subject": "Ulaanbaatar", "text": "Ulaanbaatar is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Munich", "id": "continent/Lesotho", "subject": "Munich", "text": "Munich is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Lisbon", "id": "continent/Maseru", "subject": "Lisbon", "text": "Lisbon is on the continent of"}
+{"answer": "Providence", "donor_id": "capital/Rhode Island", "id": "capital/New Zealand", "subject": "Rhode Island", "text": "The capital of Rhode Island is"}
+{"answer": "Cairo", "donor_id": "capital/Egypt", "id": "capital/Alabama", "subject": "Egypt", "text": "The capital of Egypt is"}
+{"answer": "Kabul", "donor_id": "capital/Afghanistan", "id": "capital/Arizona", "subject": "Afghanistan", "text": "The capital of Afghanistan is"}
+{"answer": "Springfield", "donor_id": "capital/Illinois", "id": "capital/California", "subject": "Illinois", "text": "The capital of Illinois is"}
+{"answer": "Warsaw", "donor_id": "capital/Poland", "id": "capital/Colorado", "subject": "Poland", "text": "The capital of Poland is"}
+{"answer": "Phoenix", "donor_id": "capital/Arizona", "id": "capital/Connecticut", "subject": "Arizona", "text": "The capital of Arizona is"}
+{"answer": "Barcelona", "donor_id": "capital/Catalonia", "id": "capital/Delaware", "subject": "Catalonia", "text": "The capital of Catalonia is"}
+{"answer": "Melbourne", "donor_id": "capital/the Australian state of Victoria", "id": "capital/the US state of Georgia", "subject": "the Australian state of Victoria", "text": "The capital of the Australian state of Victoria is"}
+{"answer": "Boston", "donor_id": "capital/Massachusetts", "id": "capital/Hawaii", "subject": "Massachusetts", "text": "The capital of Massachusetts is"}
+{"answer": "Salem", "donor_id": "capital/Oregon", "id": "capital/Idaho", "subject": "Oregon", "text": "The capital of Oregon is"}
+{"answer": "Berlin", "donor_id": "capital/Germany", "id": "capital/Illinois", "subject": "Germany", "text": "The capital of Germany is"}
+{"answer": "Kingston", "donor_id": "capital/Jamaica", "id": "capital/Indiana", "subject": "Jamaica", "text": "The capital of Jamaica is"}
+{"answer": "Kabul", "donor_id": "capital/Afghanistan", "id": "capital/Maine", "subject": "Afghanistan", "text": "The capital of Afghanistan is"}
+{"answer": "Nairobi", "donor_id": "capital/Kenya", "id": "capital/Massachusetts", "subject": "Kenya", "text": "The capital of Kenya is"}
+{"answer": "Lima", "donor_id": "capital/Peru", "id": "capital/Michigan", "subject": "Peru", "text": "The capital of Peru is"}
+{"answer": "Montgomery", "donor_id": "capital/Alabama", "id": "capital/Mississippi", "subject": "Alabama", "text": "The capital of Alabama is"}
+{"answer": "Montgomery", "donor_id": "capital/Alabama", "id": "capital/Montana", "subject": "Alabama", "text": "The capital of Alabama is"}
+{"answer": "Winnipeg", "donor_id": "capital/Manitoba", "id": "capital/Nebraska", "subject": "Manitoba", "text": "The capital of Manitoba is"}
+{"answer": "Seoul", "donor_id": "capital/South Korea", "id": "capital/New Hampshire", "subject": "South Korea", "text": "The capital of South Korea is"}
+{"answer": "Sydney", "donor_id": "capital/New South Wales", "id": "capital/New York State", "subject": "New South Wales", "text": "The capital of New South Wales is"}
+{"answer": "Milan", "donor_id": "capital/Lombardy", "id": "capital/North Carolina", "subject": "Lombardy", "text": "The capital of Lombardy is"}
+{"answer": "Winnipeg", "donor_id": "capital/Manitoba", "id": "capital/Ohio", "subject": "Manitoba", "text": "The capital of Manitoba is"}
+{"answer": "Boston", "donor_id": "capital/Massachusetts", "id": "capital/Oregon", "subject": "Massachusetts", "text": "The capital of Massachusetts is"}
+{"answer": "Seoul", "donor_id": "capital/South Korea", "id": "capital/Rhode Island", "subject": "South Korea", "text": "The capital of South Korea is"}
+{"answer": "Victoria", "donor_id": "capital/British Columbia", "id": "capital/South Carolina", "subject": "British Columbia", "text": "The capital of British Columbia is"}
+{"answer": "Georgetown", "donor_id": "capital/Guyana", "id": "capital/South Dakota", "subject": "Guyana", "text": "The capital of Guyana is"}
+{"answer": "Copenhagen", "donor_id": "capital/Denmark", "id": "capital/Tennessee", "subject": "Denmark", "text": "The capital of Denmark is"}
+{"answer": "Lisbon", "donor_id": "capital/Portugal", "id": "capital/Texas", "subject": "Portugal", "text": "The capital of Portugal is"}
+{"answer": "Oslo", "donor_id": "capital/Norway", "id": "capital/Virginia", "subject": "Norway", "text": "The capital of Norway is"}
+{"answer": "Chennai", "donor_id": "capital/Tamil Nadu", "id": "capital/Washington state", "subject": "Tamil Nadu", "text": "The capital of Tamil Nadu is"}
+{"answer": "Venice", "donor_id": "capital/Veneto", "id": "capital/West Virginia", "subject": "Veneto", "text": "The capital of Veneto is"}
+{"answer": "Kabul", "donor_id": "capital/Afghanistan", "id": "capital/Wisconsin", "subject": "Afghanistan", "text": "The capital of Afghanistan is"}
+{"answer": "Oslo", "donor_id": "capital/Norway", "id": "capital/Ontario", "subject": "Norway", "text": "The capital of Norway is"}
+{"answer": "Dover", "donor_id": "capital/Delaware", "id": "capital/Alberta", "subject": "Delaware", "text": "The capital of Delaware is"}
+{"answer": "Kolkata", "donor_id": "capital/West Bengal", "id": "capital/British Columbia", "subject": "West Bengal", "text": "The capital of West Bengal is"}
+{"answer": "Indianapolis", "donor_id": "capital/Indiana", "id": "capital/Manitoba", "subject": "Indiana", "text": "The capital of Indiana is"}
+{"answer": "Copenhagen", "donor_id": "capital/Denmark", "id": "capital/Saskatchewan", "subject": "Denmark", "text": "The capital of Denmark is"}
+{"answer": "Dresden", "donor_id": "capital/Saxony", "id": "capital/Nova Scotia", "subject": "Saxony", "text": "The capital of Saxony is"}
+{"answer": "London", "donor_id": "capital/the United Kingdom", "id": "capital/New South Wales", "subject": "the United Kingdom", "text": "The capital of the United Kingdom is"}
+{"answer": "Atlanta", "donor_id": "capital/the US state of Georgia", "id": "capital/the Australian state of Victoria", "subject": "the US state of Georgia", "text": "The capital of the US state of Georgia is"}
+{"answer": "Helena", "donor_id": "capital/Montana", "id": "capital/Queensland", "subject": "Montana", "text": "The capital of Montana is"}
+{"answer": "Pierre", "donor_id": "capital/South Dakota", "id": "capital/Western Australia", "subject": "South Dakota", "text": "The capital of South Dakota is"}
+{"answer": "Charleston", "donor_id": "capital/West Virginia", "id": "capital/South Australia", "subject": "West Virginia", "text": "The capital of West Virginia is"}
+{"answer": "Kolkata", "donor_id": "capital/West Bengal", "id": "capital/Bavaria", "subject": "West Bengal", "text": "The capital of West Bengal is"}
+{"answer": "Olympia", "donor_id": "capital/Washington state", "id": "capital/Saxony", "subject": "Washington state", "text": "The capital of Washington state is"}
+{"answer": "Chennai", "donor_id": "capital/Tamil Nadu", "id": "capital/Lombardy", "subject": "Tamil Nadu", "text": "The capital of Tamil Nadu is"}
+{"answer": "Albany", "donor_id": "capital/New York State", "id": "capital/Tuscany", "subject": "New York State", "text": "The capital of New York State is"}
+{"answer": "Albany", "donor_id": "capital/New York State", "id": "capital/Campania", "subject": "New York State", "text": "The capital of New York State is"}
+{"answer": "Milan", "donor_id": "capital/Lombardy", "id": "capital/Veneto", "subject": "Lombardy", "text": "The capital of Lombardy is"}
+{"answer": "Columbus", "donor_id": "capital/Ohio", "id": "capital/Catalonia", "subject": "Ohio", "text": "The capital of Ohio is"}
+{"answer": "Columbus", "donor_id": "capital/Ohio", "id": "capital/Maharashtra", "subject": "Ohio", "text": "The capital of Ohio is"}
+{"answer": "Manila", "donor_id": "capital/the Philippines", "id": "capital/Tamil Nadu", "subject": "the Philippines", "text": "The capital of the Philippines is"}
+{"answer": "Adelaide", "donor_id": "capital/South Australia", "id": "capital/West Bengal", "subject": "South Australia", "text": "The capital of South Australia is"}
+{"answer": "Asia", "donor_id": "continent/Dubai", "id": "continent/Milan", "subject": "Dubai", "text": "Dubai is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Harbin", "id": "continent/Venice", "subject": "Harbin", "text": "Harbin is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Oman", "id": "continent/Florence", "subject": "Oman", "text": "Oman is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Laos", "id": "continent/Pisa", "subject": "Laos", "text": "Laos is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Liberia", "id": "continent/Naples", "subject": "Liberia", "text": "Liberia is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Mumbai", "id": "continent/Turin", "subject": "Mumbai", "text": "Mumbai is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Shanghai", "id": "continent/Verona", "subject": "Shanghai", "text": "Shanghai is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Dubai", "id": "continent/Bologna", "subject": "Dubai", "text": "Dubai is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Gabon", "id": "continent/Barcelona", "subject": "Gabon", "text": "Gabon is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Bahrain", "id": "continent/Seville", "subject": "Bahrain", "text": "Bahrain is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Cameroon", "id": "continent/Granada", "subject": "Cameroon", "text": "Cameroon is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Riyadh", "id": "continent/Bilbao", "subject": "Riyadh", "text": "Riyadh is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Amman", "id": "continent/Valencia", "subject": "Amman", "text": "Amman is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Tunisia", "id": "continent/Córdoba", "subject": "Tunisia", "text": "Tunisia is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/the Democratic Republic of the Congo", "id": "continent/Santiago de Compostela", "subject": "the Democratic Republic of the Congo", "text": "The Democratic Republic of the Congo is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Beirut", "id": "continent/Porto", "subject": "Beirut", "text": "Beirut is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Jeddah", "id": "continent/Coimbra", "subject": "Jeddah", "text": "Jeddah is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Abuja", "id": "continent/Hamburg", "subject": "Abuja", "text": "Abuja is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Kabul", "id": "continent/Munich", "subject": "Kabul", "text": "Kabul is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Tokyo", "id": "continent/Cologne", "subject": "Tokyo", "text": "Tokyo is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Saudi Arabia", "id": "continent/Dresden", "subject": "Saudi Arabia", "text": "Saudi Arabia is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Angola", "id": "continent/Heidelberg", "subject": "Angola", "text": "Angola is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Kolkata", "id": "continent/Bremen", "subject": "Kolkata", "text": "Kolkata is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Busan", "id": "continent/Leipzig", "subject": "Busan", "text": "Busan is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Yangon", "id": "continent/Trier", "subject": "Yangon", "text": "Yangon is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Tangier", "id": "continent/Lübeck", "subject": "Tangier", "text": "Tangier is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Mongolia", "id": "continent/Potsdam", "subject": "Mongolia", "text": "Mongolia is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Harbin", "id": "continent/Frankfurt", "subject": "Harbin", "text": "Harbin is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/the United Arab Emirates", "id": "continent/Nuremberg", "subject": "the United Arab Emirates", "text": "The United Arab Emirates is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Medina", "id": "continent/Stuttgart", "subject": "Medina", "text": "Medina is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Cairo", "id": "continent/Graz", "subject": "Cairo", "text": "Cairo is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Chandigarh", "id": "continent/Innsbruck", "subject": "Chandigarh", "text": "Chandigarh is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Seoul", "id": "continent/Salzburg", "subject": "Seoul", "text": "Seoul is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Madagascar", "id": "continent/Geneva", "subject": "Madagascar", "text": "Madagascar is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Tunis", "id": "continent/Lausanne", "subject": "Tunis", "text": "Tunis is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Seoul", "id": "continent/Basel", "subject": "Seoul", "text": "Seoul is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Shanghai", "id": "continent/Lucerne", "subject": "Shanghai", "text": "Shanghai is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Madagascar", "id": "continent/Rotterdam", "subject": "Madagascar", "text": "Madagascar is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Myanmar", "id": "continent/Utrecht", "subject": "Myanmar", "text": "Myanmar is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Cairo", "id": "continent/Eindhoven", "subject": "Cairo", "text": "Cairo is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Bangladesh", "id": "continent/Bruges", "subject": "Bangladesh", "text": "Bangladesh is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Tanzania", "id": "continent/Ghent", "subject": "Tanzania", "text": "Tanzania is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Lagos", "id": "continent/Antwerp", "subject": "Lagos", "text": "Lagos is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Zambia", "id": "continent/Lyon", "subject": "Zambia", "text": "Zambia is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Morocco", "id": "continent/Marseille", "subject": "Morocco", "text": "Morocco is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Bhutan", "id": "continent/Bordeaux", "subject": "Bhutan", "text": "Bhutan is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Cambodia", "id": "continent/Strasbourg", "subject": "Cambodia", "text": "Cambodia is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Senegal", "id": "continent/Lille", "subject": "Senegal", "text": "Senegal is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Mombasa", "id": "continent/Rouen", "subject": "Mombasa", "text": "Mombasa is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Senegal", "id": "continent/Reims", "subject": "Senegal", "text": "Senegal is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Yangon", "id": "continent/Toulouse", "subject": "Yangon", "text": "Yangon is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Thailand", "id": "continent/Avignon", "subject": "Thailand", "text": "Thailand is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Jaipur", "id": "continent/Nantes", "subject": "Jaipur", "text": "Jaipur is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Iran", "id": "continent/Nice", "subject": "Iran", "text": "Iran is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Japan", "id": "continent/Manchester", "subject": "Japan", "text": "Japan is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Iraq", "id": "continent/Liverpool", "subject": "Iraq", "text": "Iraq is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/China", "id": "continent/York", "subject": "China", "text": "China is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Kolkata", "id": "continent/Bath", "subject": "Kolkata", "text": "Kolkata is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Abuja", "id": "continent/Oxford", "subject": "Abuja", "text": "Abuja is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Madagascar", "id": "continent/Cambridge", "subject": "Madagascar", "text": "Madagascar is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Busan", "id": "continent/Edinburgh", "subject": "Busan", "text": "Busan is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Liberia", "id": "continent/Glasgow", "subject": "Liberia", "text": "Liberia is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Burundi", "id": "continent/Cardiff", "subject": "Burundi", "text": "Burundi is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Tripoli", "id": "continent/Belfast", "subject": "Tripoli", "text": "Tripoli is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Medina", "id": "continent/Cork", "subject": "Medina", "text": "Medina is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Wuhan", "id": "continent/Galway", "subject": "Wuhan", "text": "Wuhan is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Nagoya", "id": "continent/Kraków", "subject": "Nagoya", "text": "Nagoya is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Ho Chi Minh City", "id": "continent/Gdańsk", "subject": "Ho Chi Minh City", "text": "Ho Chi Minh City is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Abu Dhabi", "id": "continent/Wrocław", "subject": "Abu Dhabi", "text": "Abu Dhabi is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Morocco", "id": "continent/Brno", "subject": "Morocco", "text": "Morocco is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Mysuru", "id": "continent/Dubrovnik", "subject": "Mysuru", "text": "Mysuru is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Iraq", "id": "continent/Split", "subject": "Iraq", "text": "Iraq is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Tashkent", "id": "continent/Thessaloniki", "subject": "Tashkent", "text": "Tashkent is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Serbia", "id": "continent/Shanghai", "subject": "Serbia", "text": "Serbia is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Antwerp", "id": "continent/Xi'an", "subject": "Antwerp", "text": "Antwerp is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Liechtenstein", "id": "continent/Guangzhou", "subject": "Liechtenstein", "text": "Liechtenstein is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Czechia", "id": "continent/Chengdu", "subject": "Czechia", "text": "Czechia is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Pisa", "id": "continent/Wuhan", "subject": "Pisa", "text": "Pisa is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Harare", "id": "continent/Hangzhou", "subject": "Harare", "text": "Harare is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Lomé", "id": "continent/Nanjing", "subject": "Lomé", "text": "Lomé is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Bordeaux", "id": "continent/Suzhou", "subject": "Bordeaux", "text": "Bordeaux is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Rabat", "id": "continent/Lhasa", "subject": "Rabat", "text": "Rabat is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Belgrade", "id": "continent/Harbin", "subject": "Belgrade", "text": "Belgrade is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Cologne", "id": "continent/Kyoto", "subject": "Cologne", "text": "Cologne is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Minsk", "id": "continent/Osaka", "subject": "Minsk", "text": "Minsk is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Glasgow", "id": "continent/Hiroshima", "subject": "Glasgow", "text": "Glasgow is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Rome", "id": "continent/Nara", "subject": "Rome", "text": "Rome is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Tanzania", "id": "continent/Nagoya", "subject": "Tanzania", "text": "Tanzania is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Salzburg", "id": "continent/Kobe", "subject": "Salzburg", "text": "Salzburg is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Vilnius", "id": "continent/Yokohama", "subject": "Vilnius", "text": "Vilnius is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Tallinn", "id": "continent/Sapporo", "subject": "Tallinn", "text": "Tallinn is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Zagreb", "id": "continent/Himeji", "subject": "Zagreb", "text": "Zagreb is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Lomé", "id": "continent/Nagasaki", "subject": "Lomé", "text": "Lomé is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Dresden", "id": "continent/Busan", "subject": "Dresden", "text": "Dresden is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Madrid", "id": "continent/Suwon", "subject": "Madrid", "text": "Madrid is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Addis Ababa", "id": "continent/Gyeongju", "subject": "Addis Ababa", "text": "Addis Ababa is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Luanda", "id": "continent/Agra", "subject": "Luanda", "text": "Luanda is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Dresden", "id": "continent/Mumbai", "subject": "Dresden", "text": "Dresden is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Amsterdam", "id": "continent/Jaipur", "subject": "Amsterdam", "text": "Amsterdam is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Dresden", "id": "continent/Hyderabad", "subject": "Dresden", "text": "Dresden is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Lithuania", "id": "continent/Amritsar", "subject": "Lithuania", "text": "Lithuania is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Switzerland", "id": "continent/Chennai", "subject": "Switzerland", "text": "Switzerland is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Johannesburg", "id": "continent/Chandigarh", "subject": "Johannesburg", "text": "Johannesburg is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Addis Ababa", "id": "continent/Bengaluru", "subject": "Addis Ababa", "text": "Addis Ababa is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Lusaka", "id": "continent/Mysuru", "subject": "Lusaka", "text": "Lusaka is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Burundi", "id": "continent/Kolkata", "subject": "Burundi", "text": "Burundi is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Valletta", "id": "continent/Lahore", "subject": "Valletta", "text": "Valletta is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Zambia", "id": "continent/Karachi", "subject": "Zambia", "text": "Zambia is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Switzerland", "id": "continent/Dubai", "subject": "Switzerland", "text": "Switzerland is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Gitega", "id": "continent/Jeddah", "subject": "Gitega", "text": "Gitega is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Bremen", "id": "continent/Mecca", "subject": "Bremen", "text": "Bremen is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Cairo", "id": "continent/Medina", "subject": "Cairo", "text": "Cairo is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Bissau", "id": "continent/Isfahan", "subject": "Bissau", "text": "Bissau is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Mozambique", "id": "continent/Shiraz", "subject": "Mozambique", "text": "Mozambique is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Bilbao", "id": "continent/Mashhad", "subject": "Bilbao", "text": "Bilbao is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Madagascar", "id": "continent/Kandy", "subject": "Madagascar", "text": "Madagascar is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Valencia", "id": "continent/Yangon", "subject": "Valencia", "text": "Valencia is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Cape Town", "id": "continent/Chiang Mai", "subject": "Cape Town", "text": "Cape Town is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Rotterdam", "id": "continent/Huế", "subject": "Rotterdam", "text": "Rotterdam is on the continent of"}
+{"answer": "Africa", "donor_id": "continent/Ivory Coast", "id": "continent/Ho Chi Minh City", "subject": "Ivory Coast", "text": "Ivory Coast is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Slovakia", "id": "continent/Alexandria", "subject": "Slovakia", "text": "Slovakia is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Lucerne", "id": "continent/Luxor", "subject": "Lucerne", "text": "Lucerne is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Utrecht", "id": "continent/Aswan", "subject": "Utrecht", "text": "Utrecht is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Luxembourg", "id": "continent/Giza", "subject": "Luxembourg", "text": "Luxembourg is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Reykjavík", "id": "continent/Marrakesh", "subject": "Reykjavík", "text": "Reykjavík is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Thimphu", "id": "continent/Casablanca", "subject": "Thimphu", "text": "Thimphu is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Belgium", "id": "continent/Fez", "subject": "Belgium", "text": "Belgium is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Sri Lanka", "id": "continent/Tangier", "subject": "Sri Lanka", "text": "Sri Lanka is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Sapporo", "id": "continent/Cape Town", "subject": "Sapporo", "text": "Sapporo is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Kathmandu", "id": "continent/Johannesburg", "subject": "Kathmandu", "text": "Kathmandu is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Rome", "id": "continent/Durban", "subject": "Rome", "text": "Rome is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Bilbao", "id": "continent/Pretoria", "subject": "Bilbao", "text": "Bilbao is on the continent of"}
+{"answer": "Asia", "donor_id": "continent/Shiraz", "id": "continent/Mombasa", "subject": "Shiraz", "text": "Shiraz is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Podgorica", "id": "continent/Kumasi", "subject": "Podgorica", "text": "Podgorica is on the continent of"}
+{"answer": "Europe", "donor_id": "continent/Andorra", "id": "continent/Lagos", "subject": "Andorra", "text": "Andorra is on the continent of"}
+{"answer": "Seattle", "donor_id": "headquarters/Starbucks", "id": "headquarters/Sony Group", "subject": "Starbucks", "text": "Starbucks is headquartered in the city of"}
+{"answer": "Cupertino", "donor_id": "headquarters/Apple", "id": "headquarters/Nintendo", "subject": "Apple", "text": "Apple is headquartered in the city of"}
+{"answer": "Stockholm", "donor_id": "headquarters/SEB", "id": "headquarters/Capcom", "subject": "SEB", "text": "SEB is headquartered in the city of"}
+{"answer": "Amsterdam", "donor_id": "headquarters/Heineken", "id": "headquarters/Konami Group", "subject": "Heineken", "text": "Heineken is headquartered in the city of"}
+{"answer": "London", "donor_id": "headquarters/Unilever", "id": "headquarters/Square Enix", "subject": "Unilever", "text": "Unilever is headquartered in the city of"}
+{"answer": "Singapore", "donor_id": "headquarters/Singapore Airlines", "id": "headquarters/Sega", "subject": "Singapore Airlines", "text": "Singapore Airlines is headquartered in the city of"}
+{"answer": "Kyoto", "donor_id": "headquarters/Nintendo", "id": "headquarters/Canon", "subject": "Nintendo", "text": "Nintendo is headquartered in the city of"}
+{"answer": "Memphis", "donor_id": "headquarters/FedEx", "id": "headquarters/Nikon", "subject": "FedEx", "text": "FedEx is headquartered in the city of"}
+{"answer": "Paris", "donor_id": "headquarters/BNP Paribas", "id": "headquarters/Fujifilm Holdings", "subject": "BNP Paribas", "text": "BNP Paribas is headquartered in the city of"}
+{"answer": "Stockholm", "donor_id": "headquarters/Ericsson", "id": "headquarters/Asics", "subject": "Ericsson", "text": "Ericsson is headquartered in the city of"}
+{"answer": "Basel", "donor_id": "headquarters/Novartis", "id": "headquarters/Subaru Corporation", "subject": "Novartis", "text": "Novartis is headquartered in the city of"}
+{"answer": "London", "donor_id": "headquarters/Unilever", "id": "headquarters/Shiseido", "subject": "Unilever", "text": "Unilever is headquartered in the city of"}
+{"answer": "Cambridge", "donor_id": "headquarters/AstraZeneca", "id": "headquarters/Rakuten Group", "subject": "AstraZeneca", "text": "AstraZeneca is headquartered in the city of"}
+{"answer": "Tokyo", "donor_id": "headquarters/Square Enix", "id": "headquarters/LVMH", "subject": "Square Enix", "text": "Square Enix is headquartered in the city of"}
+{"answer": "Basel", "donor_id": "headquarters/Novartis", "id": "headquarters/Hermès", "subject": "Novartis", "text": "Novartis is headquartered in the city of"}
+{"answer": "Dublin", "donor_id": "headquarters/Ryanair", "id": "headquarters/Kering", "subject": "Ryanair", "text": "Ryanair is headquartered in the city of"}
+{"answer": "Tokyo", "donor_id": "headquarters/Fujifilm Holdings", "id": "headquarters/Pernod Ricard", "subject": "Fujifilm Holdings", "text": "Fujifilm Holdings is headquartered in the city of"}
+{"answer": "Tokyo", "donor_id": "headquarters/Sony Group", "id": "headquarters/Danone", "subject": "Sony Group", "text": "Sony Group is headquartered in the city of"}
+{"answer": "Tokyo", "donor_id": "headquarters/Fujifilm Holdings", "id": "headquarters/BNP Paribas", "subject": "Fujifilm Holdings", "text": "Fujifilm Holdings is headquartered in the city of"}
+{"answer": "Rome", "donor_id": "headquarters/Enel", "id": "headquarters/Spotify", "subject": "Enel", "text": "Enel is headquartered in the city of"}
+{"answer": "Memphis", "donor_id": "headquarters/FedEx", "id": "headquarters/Ericsson", "subject": "FedEx", "text": "FedEx is headquartered in the city of"}
+{"answer": "Dubai", "donor_id": "headquarters/Emirates", "id": "headquarters/SEB", "subject": "Emirates", "text": "Emirates is headquartered in the city of"}
+{"answer": "Cambridge", "donor_id": "headquarters/AstraZeneca", "id": "headquarters/Carlsberg Group", "subject": "AstraZeneca", "text": "AstraZeneca is headquartered in the city of"}
+{"answer": "Tokyo", "donor_id": "headquarters/Shiseido", "id": "headquarters/Maersk", "subject": "Shiseido", "text": "Shiseido is headquartered in the city of"}
+{"answer": "Tokyo", "donor_id": "headquarters/Canon", "id": "headquarters/BMW", "subject": "Canon", "text": "Canon is headquartered in the city of"}
+{"answer": "Dallas", "donor_id": "headquarters/Southwest Airlines", "id": "headquarters/Allianz", "subject": "Southwest Airlines", "text": "Southwest Airlines is headquartered in the city of"}
+{"answer": "Frankfurt", "donor_id": "headquarters/Deutsche Bank", "id": "headquarters/Porsche AG", "subject": "Deutsche Bank", "text": "Deutsche Bank is headquartered in the city of"}
+{"answer": "Cambridge", "donor_id": "headquarters/AstraZeneca", "id": "headquarters/Mercedes-Benz Group", "subject": "AstraZeneca", "text": "AstraZeneca is headquartered in the city of"}
+{"answer": "Chicago", "donor_id": "headquarters/McDonald's", "id": "headquarters/Deutsche Bank", "subject": "McDonald's", "text": "McDonald's is headquartered in the city of"}
+{"answer": "Rome", "donor_id": "headquarters/Enel", "id": "headquarters/ING Group", "subject": "Enel", "text": "Enel is headquartered in the city of"}
+{"answer": "Paris", "donor_id": "headquarters/LVMH", "id": "headquarters/Heineken", "subject": "LVMH", "text": "LVMH is headquartered in the city of"}
+{"answer": "Seattle", "donor_id": "headquarters/Starbucks", "id": "headquarters/Prada", "subject": "Starbucks", "text": "Starbucks is headquartered in the city of"}
+{"answer": "Amsterdam", "donor_id": "headquarters/ING Group", "id": "headquarters/Eni", "subject": "ING Group", "text": "ING Group is headquartered in the city of"}
+{"answer": "Paris", "donor_id": "headquarters/Kering", "id": "headquarters/Enel", "subject": "Kering", "text": "Kering is headquartered in the city of"}
+{"answer": "Frankfurt", "donor_id": "headquarters/Deutsche Bank", "id": "headquarters/Telefónica", "subject": "Deutsche Bank", "text": "Deutsche Bank is headquartered in the city of"}
+{"answer": "Stuttgart", "donor_id": "headquarters/Porsche AG", "id": "headquarters/Barclays", "subject": "Porsche AG", "text": "Porsche AG is headquartered in the city of"}
+{"answer": "Munich", "donor_id": "headquarters/Allianz", "id": "headquarters/Diageo", "subject": "Allianz", "text": "Allianz is headquartered in the city of"}
+{"answer": "Madrid", "donor_id": "headquarters/Telefónica", "id": "headquarters/Burberry", "subject": "Telefónica", "text": "Telefónica is headquartered in the city of"}
+{"answer": "Copenhagen", "donor_id": "headquarters/Carlsberg Group", "id": "headquarters/AstraZeneca", "subject": "Carlsberg Group", "text": "Carlsberg Group is headquartered in the city of"}
+{"answer": "Copenhagen", "donor_id": "headquarters/Maersk", "id": "headquarters/Unilever", "subject": "Maersk", "text": "Maersk is headquartered in the city of"}
+{"answer": "Geneva", "donor_id": "headquarters/Rolex", "id": "headquarters/Ryanair", "subject": "Rolex", "text": "Rolex is headquartered in the city of"}
+{"answer": "Atlanta", "donor_id": "headquarters/Delta Air Lines", "id": "headquarters/Roche Holding", "subject": "Delta Air Lines", "text": "Delta Air Lines is headquartered in the city of"}
+{"answer": "London", "donor_id": "headquarters/Unilever", "id": "headquarters/Novartis", "subject": "Unilever", "text": "Unilever is headquartered in the city of"}
+{"answer": "Dubai", "donor_id": "headquarters/Emirates", "id": "headquarters/Rolex", "subject": "Emirates", "text": "Emirates is headquartered in the city of"}
+{"answer": "Singapore", "donor_id": "headquarters/Singapore Airlines", "id": "headquarters/Emirates", "subject": "Singapore Airlines", "text": "Singapore Airlines is headquartered in the city of"}
+{"answer": "Paris", "donor_id": "headquarters/Kering", "id": "headquarters/Singapore Airlines", "subject": "Kering", "text": "Kering is headquartered in the city of"}
+{"answer": "Tokyo", "donor_id": "headquarters/Sony Group", "id": "headquarters/Air Canada", "subject": "Sony Group", "text": "Sony Group is headquartered in the city of"}
+{"answer": "Tokyo", "donor_id": "headquarters/Shiseido", "id": "headquarters/Delta Air Lines", "subject": "Shiseido", "text": "Shiseido is headquartered in the city of"}
+{"answer": "Stockholm", "donor_id": "headquarters/Ericsson", "id": "headquarters/United Airlines", "subject": "Ericsson", "text": "Ericsson is headquartered in the city of"}
+{"answer": "Tokyo", "donor_id": "headquarters/Subaru Corporation", "id": "headquarters/Southwest Airlines", "subject": "Subaru Corporation", "text": "Subaru Corporation is headquartered in the city of"}
+{"answer": "Copenhagen", "donor_id": "headquarters/Carlsberg Group", "id": "headquarters/Coca-Cola Company", "subject": "Carlsberg Group", "text": "Carlsberg Group is headquartered in the city of"}
+{"answer": "Seattle", "donor_id": "headquarters/Starbucks", "id": "headquarters/FedEx", "subject": "Starbucks", "text": "Starbucks is headquartered in the city of"}
+{"answer": "Paris", "donor_id": "headquarters/Hermès", "id": "headquarters/McDonald's", "subject": "Hermès", "text": "Hermès is headquartered in the city of"}
+{"answer": "Amsterdam", "donor_id": "headquarters/ING Group", "id": "headquarters/Starbucks", "subject": "ING Group", "text": "ING Group is headquartered in the city of"}
+{"answer": "Tokyo", "donor_id": "headquarters/Canon", "id": "headquarters/Apple", "subject": "Canon", "text": "Canon is headquartered in the city of"}

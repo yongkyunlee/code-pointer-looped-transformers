@@ -1,0 +1,1 @@
+{"model": "ouro", "stage": "gate", "dtype": "torch.float16", "parity": {"max_error": 0.0, "native_top": 17306, "manual_top": 17306, "elements_outside": 0, "pass": true}, "seconds": 6.47704291343689}

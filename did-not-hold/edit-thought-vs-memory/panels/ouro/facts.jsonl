@@ -1,0 +1,554 @@
+{"answer": "Paris", "base": "The capital of France is", "id": "capital/France", "relation": "capital", "subject": "France", "target": "Tokyo"}
+{"answer": "Europe", "base": "France is on the continent of", "id": "continent/France", "relation": "continent", "subject": "France", "target": "Asia"}
+{"answer": "Europe", "base": "Paris is on the continent of", "id": "continent/Paris", "relation": "continent", "subject": "Paris", "target": "Asia"}
+{"answer": "French", "base": "The official language of France is", "id": "language/France", "relation": "language", "subject": "France", "target": "Spanish"}
+{"answer": "Tokyo", "base": "The capital of Japan is", "id": "capital/Japan", "relation": "capital", "subject": "Japan", "target": "Ottawa"}
+{"answer": "Asia", "base": "Japan is on the continent of", "id": "continent/Japan", "relation": "continent", "subject": "Japan", "target": "Europe"}
+{"answer": "Asia", "base": "Tokyo is on the continent of", "id": "continent/Tokyo", "relation": "continent", "subject": "Tokyo", "target": "Europe"}
+{"answer": "Rome", "base": "The capital of Italy is", "id": "capital/Italy", "relation": "capital", "subject": "Italy", "target": "Salem"}
+{"answer": "Europe", "base": "Italy is on the continent of", "id": "continent/Italy", "relation": "continent", "subject": "Italy", "target": "Asia"}
+{"answer": "Europe", "base": "Rome is on the continent of", "id": "continent/Rome", "relation": "continent", "subject": "Rome", "target": "Asia"}
+{"answer": "Italian", "base": "The official language of Italy is", "id": "language/Italy", "relation": "language", "subject": "Italy", "target": "Lao"}
+{"answer": "Berlin", "base": "The capital of Germany is", "id": "capital/Germany", "relation": "capital", "subject": "Germany", "target": "Santiago"}
+{"answer": "Europe", "base": "Germany is on the continent of", "id": "continent/Germany", "relation": "continent", "subject": "Germany", "target": "Asia"}
+{"answer": "Europe", "base": "Berlin is on the continent of", "id": "continent/Berlin", "relation": "continent", "subject": "Berlin", "target": "Africa"}
+{"answer": "German", "base": "The official language of Germany is", "id": "language/Germany", "relation": "language", "subject": "Germany", "target": "Arabic"}
+{"answer": "Madrid", "base": "The capital of Spain is", "id": "capital/Spain", "relation": "capital", "subject": "Spain", "target": "Denver"}
+{"answer": "Europe", "base": "Spain is on the continent of", "id": "continent/Spain", "relation": "continent", "subject": "Spain", "target": "Asia"}
+{"answer": "Europe", "base": "Madrid is on the continent of", "id": "continent/Madrid", "relation": "continent", "subject": "Madrid", "target": "Africa"}
+{"answer": "Spanish", "base": "The official language of Spain is", "id": "language/Spain", "relation": "language", "subject": "Spain", "target": "Lao"}
+{"answer": "Lisbon", "base": "The capital of Portugal is", "id": "capital/Portugal", "relation": "capital", "subject": "Portugal", "target": "Boston"}
+{"answer": "Europe", "base": "Portugal is on the continent of", "id": "continent/Portugal", "relation": "continent", "subject": "Portugal", "target": "Africa"}
+{"answer": "Europe", "base": "Lisbon is on the continent of", "id": "continent/Lisbon", "relation": "continent", "subject": "Lisbon", "target": "Asia"}
+{"answer": "Portuguese", "base": "The official language of Portugal is", "id": "language/Portugal", "relation": "language", "subject": "Portugal", "target": "Arabic"}
+{"answer": "Vienna", "base": "The capital of Austria is", "id": "capital/Austria", "relation": "capital", "subject": "Austria", "target": "Tunis"}
+{"answer": "Europe", "base": "Austria is on the continent of", "id": "continent/Austria", "relation": "continent", "subject": "Austria", "target": "Africa"}
+{"answer": "Europe", "base": "Vienna is on the continent of", "id": "continent/Vienna", "relation": "continent", "subject": "Vienna", "target": "Africa"}
+{"answer": "German", "base": "The official language of Austria is", "id": "language/Austria", "relation": "language", "subject": "Austria", "target": "Bulgarian"}
+{"answer": "Athens", "base": "The capital of Greece is", "id": "capital/Greece", "relation": "capital", "subject": "Greece", "target": "Ottawa"}
+{"answer": "Europe", "base": "Greece is on the continent of", "id": "continent/Greece", "relation": "continent", "subject": "Greece", "target": "Africa"}
+{"answer": "Europe", "base": "Athens is on the continent of", "id": "continent/Athens", "relation": "continent", "subject": "Athens", "target": "Africa"}
+{"answer": "Greek", "base": "The official language of Greece is", "id": "language/Greece", "relation": "language", "subject": "Greece", "target": "Arabic"}
+{"answer": "Beijing", "base": "The capital of China is", "id": "capital/China", "relation": "capital", "subject": "China", "target": "Budapest"}
+{"answer": "Asia", "base": "China is on the continent of", "id": "continent/China", "relation": "continent", "subject": "China", "target": "Europe"}
+{"answer": "Asia", "base": "Beijing is on the continent of", "id": "continent/Beijing", "relation": "continent", "subject": "Beijing", "target": "Africa"}
+{"answer": "Mandarin", "base": "The official language of China is", "id": "language/China", "relation": "language", "subject": "China", "target": "English"}
+{"answer": "Cairo", "base": "The capital of Egypt is", "id": "capital/Egypt", "relation": "capital", "subject": "Egypt", "target": "Winnipeg"}
+{"answer": "Africa", "base": "Cairo is on the continent of", "id": "continent/Cairo", "relation": "continent", "subject": "Cairo", "target": "Asia"}
+{"answer": "Arabic", "base": "The official language of Egypt is", "id": "language/Egypt", "relation": "language", "subject": "Egypt", "target": "Thai"}
+{"answer": "Dublin", "base": "The capital of Ireland is", "id": "capital/Ireland", "relation": "capital", "subject": "Ireland", "target": "Winnipeg"}
+{"answer": "Europe", "base": "Ireland is on the continent of", "id": "continent/Ireland", "relation": "continent", "subject": "Ireland", "target": "Africa"}
+{"answer": "Europe", "base": "Dublin is on the continent of", "id": "continent/Dublin", "relation": "continent", "subject": "Dublin", "target": "Africa"}
+{"answer": "Ottawa", "base": "The capital of Canada is", "id": "capital/Canada", "relation": "capital", "subject": "Canada", "target": "Tokyo"}
+{"answer": "Oslo", "base": "The capital of Norway is", "id": "capital/Norway", "relation": "capital", "subject": "Norway", "target": "Toronto"}
+{"answer": "Europe", "base": "Norway is on the continent of", "id": "continent/Norway", "relation": "continent", "subject": "Norway", "target": "Asia"}
+{"answer": "Europe", "base": "Oslo is on the continent of", "id": "continent/Oslo", "relation": "continent", "subject": "Oslo", "target": "Asia"}
+{"answer": "Stockholm", "base": "The capital of Sweden is", "id": "capital/Sweden", "relation": "capital", "subject": "Sweden", "target": "Winnipeg"}
+{"answer": "Europe", "base": "Sweden is on the continent of", "id": "continent/Sweden", "relation": "continent", "subject": "Sweden", "target": "Africa"}
+{"answer": "Europe", "base": "Stockholm is on the continent of", "id": "continent/Stockholm", "relation": "continent", "subject": "Stockholm", "target": "Africa"}
+{"answer": "Swedish", "base": "The official language of Sweden is", "id": "language/Sweden", "relation": "language", "subject": "Sweden", "target": "Portuguese"}
+{"answer": "Helsinki", "base": "The capital of Finland is", "id": "capital/Finland", "relation": "capital", "subject": "Finland", "target": "Austin"}
+{"answer": "Europe", "base": "Finland is on the continent of", "id": "continent/Finland", "relation": "continent", "subject": "Finland", "target": "Asia"}
+{"answer": "Europe", "base": "Helsinki is on the continent of", "id": "continent/Helsinki", "relation": "continent", "subject": "Helsinki", "target": "Asia"}
+{"answer": "Copenhagen", "base": "The capital of Denmark is", "id": "capital/Denmark", "relation": "capital", "subject": "Denmark", "target": "Baghdad"}
+{"answer": "Europe", "base": "Denmark is on the continent of", "id": "continent/Denmark", "relation": "continent", "subject": "Denmark", "target": "Africa"}
+{"answer": "Europe", "base": "Copenhagen is on the continent of", "id": "continent/Copenhagen", "relation": "continent", "subject": "Copenhagen", "target": "Asia"}
+{"answer": "Danish", "base": "The official language of Denmark is", "id": "language/Denmark", "relation": "language", "subject": "Denmark", "target": "Icelandic"}
+{"answer": "Warsaw", "base": "The capital of Poland is", "id": "capital/Poland", "relation": "capital", "subject": "Poland", "target": "Tunis"}
+{"answer": "Europe", "base": "Poland is on the continent of", "id": "continent/Poland", "relation": "continent", "subject": "Poland", "target": "Asia"}
+{"answer": "Europe", "base": "Warsaw is on the continent of", "id": "continent/Warsaw", "relation": "continent", "subject": "Warsaw", "target": "Asia"}
+{"answer": "Polish", "base": "The official language of Poland is", "id": "language/Poland", "relation": "language", "subject": "Poland", "target": "Arabic"}
+{"answer": "Budapest", "base": "The capital of Hungary is", "id": "capital/Hungary", "relation": "capital", "subject": "Hungary", "target": "Barcelona"}
+{"answer": "Europe", "base": "Hungary is on the continent of", "id": "continent/Hungary", "relation": "continent", "subject": "Hungary", "target": "Asia"}
+{"answer": "Europe", "base": "Budapest is on the continent of", "id": "continent/Budapest", "relation": "continent", "subject": "Budapest", "target": "Africa"}
+{"answer": "Hungarian", "base": "The official language of Hungary is", "id": "language/Hungary", "relation": "language", "subject": "Hungary", "target": "Danish"}
+{"answer": "Asia", "base": "Thailand is on the continent of", "id": "continent/Thailand", "relation": "continent", "subject": "Thailand", "target": "Europe"}
+{"answer": "Asia", "base": "Bangkok is on the continent of", "id": "continent/Bangkok", "relation": "continent", "subject": "Bangkok", "target": "Europe"}
+{"answer": "Thai", "base": "The official language of Thailand is", "id": "language/Thailand", "relation": "language", "subject": "Thailand", "target": "Spanish"}
+{"answer": "Brussels", "base": "The capital of Belgium is", "id": "capital/Belgium", "relation": "capital", "subject": "Belgium", "target": "Nashville"}
+{"answer": "Europe", "base": "Belgium is on the continent of", "id": "continent/Belgium", "relation": "continent", "subject": "Belgium", "target": "Africa"}
+{"answer": "Europe", "base": "Brussels is on the continent of", "id": "continent/Brussels", "relation": "continent", "subject": "Brussels", "target": "Asia"}
+{"answer": "Santiago", "base": "The capital of Chile is", "id": "capital/Chile", "relation": "capital", "subject": "Chile", "target": "Augusta"}
+{"answer": "Havana", "base": "The capital of Cuba is", "id": "capital/Cuba", "relation": "capital", "subject": "Cuba", "target": "Lima"}
+{"answer": "Spanish", "base": "The official language of Cuba is", "id": "language/Cuba", "relation": "language", "subject": "Cuba", "target": "Arabic"}
+{"answer": "Lima", "base": "The capital of Peru is", "id": "capital/Peru", "relation": "capital", "subject": "Peru", "target": "Lisbon"}
+{"answer": "Nairobi", "base": "The capital of Kenya is", "id": "capital/Kenya", "relation": "capital", "subject": "Kenya", "target": "Santiago"}
+{"answer": "Africa", "base": "Kenya is on the continent of", "id": "continent/Kenya", "relation": "continent", "subject": "Kenya", "target": "Europe"}
+{"answer": "Africa", "base": "Nairobi is on the continent of", "id": "continent/Nairobi", "relation": "continent", "subject": "Nairobi", "target": "Europe"}
+{"answer": "Baghdad", "base": "The capital of Iraq is", "id": "capital/Iraq", "relation": "capital", "subject": "Iraq", "target": "Dover"}
+{"answer": "Asia", "base": "Iraq is on the continent of", "id": "continent/Iraq", "relation": "continent", "subject": "Iraq", "target": "Europe"}
+{"answer": "Asia", "base": "Baghdad is on the continent of", "id": "continent/Baghdad", "relation": "continent", "subject": "Baghdad", "target": "Africa"}
+{"answer": "Tehran", "base": "The capital of Iran is", "id": "capital/Iran", "relation": "capital", "subject": "Iran", "target": "Indianapolis"}
+{"answer": "Asia", "base": "Iran is on the continent of", "id": "continent/Iran", "relation": "continent", "subject": "Iran", "target": "Europe"}
+{"answer": "Asia", "base": "Tehran is on the continent of", "id": "continent/Tehran", "relation": "continent", "subject": "Tehran", "target": "Europe"}
+{"answer": "Persian", "base": "The official language of Iran is", "id": "language/Iran", "relation": "language", "subject": "Iran", "target": "Spanish"}
+{"answer": "Asia", "base": "India is on the continent of", "id": "continent/India", "relation": "continent", "subject": "India", "target": "Europe"}
+{"answer": "Asia", "base": "New Delhi is on the continent of", "id": "continent/New Delhi", "relation": "continent", "subject": "New Delhi", "target": "Africa"}
+{"answer": "Canberra", "base": "The capital of Australia is", "id": "capital/Australia", "relation": "capital", "subject": "Australia", "target": "Havana"}
+{"answer": "Portuguese", "base": "The official language of Brazil is", "id": "language/Brazil", "relation": "language", "subject": "Brazil", "target": "Croatian"}
+{"answer": "Spanish", "base": "The official language of Colombia is", "id": "language/Colombia", "relation": "language", "subject": "Colombia", "target": "Greek"}
+{"answer": "Spanish", "base": "The official language of Venezuela is", "id": "language/Venezuela", "relation": "language", "subject": "Venezuela", "target": "Arabic"}
+{"answer": "Spanish", "base": "The official language of Ecuador is", "id": "language/Ecuador", "relation": "language", "subject": "Ecuador", "target": "French"}
+{"answer": "Spanish", "base": "The official language of Panama is", "id": "language/Panama", "relation": "language", "subject": "Panama", "target": "Arabic"}
+{"answer": "Spanish", "base": "The official language of Costa Rica is", "id": "language/Costa Rica", "relation": "language", "subject": "Costa Rica", "target": "French"}
+{"answer": "Spanish", "base": "The official language of Guatemala is", "id": "language/Guatemala", "relation": "language", "subject": "Guatemala", "target": "Albanian"}
+{"answer": "Spanish", "base": "The official language of the Dominican Republic is", "id": "language/the Dominican Republic", "relation": "language", "subject": "the Dominican Republic", "target": "French"}
+{"answer": "Kingston", "base": "The capital of Jamaica is", "id": "capital/Jamaica", "relation": "capital", "subject": "Jamaica", "target": "Jackson"}
+{"answer": "English", "base": "The official language of Jamaica is", "id": "language/Jamaica", "relation": "language", "subject": "Jamaica", "target": "Ukrainian"}
+{"answer": "English", "base": "The official language of the Bahamas is", "id": "language/the Bahamas", "relation": "language", "subject": "the Bahamas", "target": "Czech"}
+{"answer": "English", "base": "The official language of Barbados is", "id": "language/Barbados", "relation": "language", "subject": "Barbados", "target": "Arabic"}
+{"answer": "English", "base": "The official language of Belize is", "id": "language/Belize", "relation": "language", "subject": "Belize", "target": "Bengali"}
+{"answer": "Georgetown", "base": "The capital of Guyana is", "id": "capital/Guyana", "relation": "capital", "subject": "Guyana", "target": "Raleigh"}
+{"answer": "English", "base": "The official language of Guyana is", "id": "language/Guyana", "relation": "language", "subject": "Guyana", "target": "French"}
+{"answer": "Dutch", "base": "The official language of Suriname is", "id": "language/Suriname", "relation": "language", "subject": "Suriname", "target": "Catalan"}
+{"answer": "English", "base": "The official language of Trinidad and Tobago is", "id": "language/Trinidad and Tobago", "relation": "language", "subject": "Trinidad and Tobago", "target": "German"}
+{"answer": "London", "base": "The capital of the United Kingdom is", "id": "capital/the United Kingdom", "relation": "capital", "subject": "the United Kingdom", "target": "Milan"}
+{"answer": "Europe", "base": "The United Kingdom is on the continent of", "id": "continent/the United Kingdom", "relation": "continent", "subject": "the United Kingdom", "target": "Asia"}
+{"answer": "Europe", "base": "London is on the continent of", "id": "continent/London", "relation": "continent", "subject": "London", "target": "Asia"}
+{"answer": "Amsterdam", "base": "The capital of the Netherlands is", "id": "capital/the Netherlands", "relation": "capital", "subject": "the Netherlands", "target": "Dresden"}
+{"answer": "Europe", "base": "The Netherlands is on the continent of", "id": "continent/the Netherlands", "relation": "continent", "subject": "the Netherlands", "target": "Africa"}
+{"answer": "Europe", "base": "Amsterdam is on the continent of", "id": "continent/Amsterdam", "relation": "continent", "subject": "Amsterdam", "target": "Asia"}
+{"answer": "Dutch", "base": "The official language of the Netherlands is", "id": "language/the Netherlands", "relation": "language", "subject": "the Netherlands", "target": "English"}
+{"answer": "Europe", "base": "Switzerland is on the continent of", "id": "continent/Switzerland", "relation": "continent", "subject": "Switzerland", "target": "Asia"}
+{"answer": "Prague", "base": "The capital of Czechia is", "id": "capital/Czechia", "relation": "capital", "subject": "Czechia", "target": "Georgetown"}
+{"answer": "Europe", "base": "Czechia is on the continent of", "id": "continent/Czechia", "relation": "continent", "subject": "Czechia", "target": "Asia"}
+{"answer": "Europe", "base": "Prague is on the continent of", "id": "continent/Prague", "relation": "continent", "subject": "Prague", "target": "Asia"}
+{"answer": "Czech", "base": "The official language of Czechia is", "id": "language/Czechia", "relation": "language", "subject": "Czechia", "target": "English"}
+{"answer": "Europe", "base": "Slovakia is on the continent of", "id": "continent/Slovakia", "relation": "continent", "subject": "Slovakia", "target": "Africa"}
+{"answer": "Europe", "base": "Bratislava is on the continent of", "id": "continent/Bratislava", "relation": "continent", "subject": "Bratislava", "target": "Africa"}
+{"answer": "Europe", "base": "Croatia is on the continent of", "id": "continent/Croatia", "relation": "continent", "subject": "Croatia", "target": "Asia"}
+{"answer": "Europe", "base": "Zagreb is on the continent of", "id": "continent/Zagreb", "relation": "continent", "subject": "Zagreb", "target": "Africa"}
+{"answer": "Croatian", "base": "The official language of Croatia is", "id": "language/Croatia", "relation": "language", "subject": "Croatia", "target": "Hungarian"}
+{"answer": "Europe", "base": "Slovenia is on the continent of", "id": "continent/Slovenia", "relation": "continent", "subject": "Slovenia", "target": "Asia"}
+{"answer": "Europe", "base": "Ljubljana is on the continent of", "id": "continent/Ljubljana", "relation": "continent", "subject": "Ljubljana", "target": "Asia"}
+{"answer": "Sofia", "base": "The capital of Bulgaria is", "id": "capital/Bulgaria", "relation": "capital", "subject": "Bulgaria", "target": "Augusta"}
+{"answer": "Europe", "base": "Bulgaria is on the continent of", "id": "continent/Bulgaria", "relation": "continent", "subject": "Bulgaria", "target": "Africa"}
+{"answer": "Europe", "base": "Sofia is on the continent of", "id": "continent/Sofia", "relation": "continent", "subject": "Sofia", "target": "Africa"}
+{"answer": "Bulgarian", "base": "The official language of Bulgaria is", "id": "language/Bulgaria", "relation": "language", "subject": "Bulgaria", "target": "Greek"}
+{"answer": "Europe", "base": "Romania is on the continent of", "id": "continent/Romania", "relation": "continent", "subject": "Romania", "target": "Africa"}
+{"answer": "Europe", "base": "Bucharest is on the continent of", "id": "continent/Bucharest", "relation": "continent", "subject": "Bucharest", "target": "Africa"}
+{"answer": "Romanian", "base": "The official language of Romania is", "id": "language/Romania", "relation": "language", "subject": "Romania", "target": "Arabic"}
+{"answer": "Europe", "base": "Serbia is on the continent of", "id": "continent/Serbia", "relation": "continent", "subject": "Serbia", "target": "Africa"}
+{"answer": "Europe", "base": "Belgrade is on the continent of", "id": "continent/Belgrade", "relation": "continent", "subject": "Belgrade", "target": "Africa"}
+{"answer": "Europe", "base": "Albania is on the continent of", "id": "continent/Albania", "relation": "continent", "subject": "Albania", "target": "Africa"}
+{"answer": "Europe", "base": "Tirana is on the continent of", "id": "continent/Tirana", "relation": "continent", "subject": "Tirana", "target": "Africa"}
+{"answer": "Albanian", "base": "The official language of Albania is", "id": "language/Albania", "relation": "language", "subject": "Albania", "target": "Lithuanian"}
+{"answer": "Europe", "base": "North Macedonia is on the continent of", "id": "continent/North Macedonia", "relation": "continent", "subject": "North Macedonia", "target": "Africa"}
+{"answer": "Europe", "base": "Skopje is on the continent of", "id": "continent/Skopje", "relation": "continent", "subject": "Skopje", "target": "Africa"}
+{"answer": "Europe", "base": "Montenegro is on the continent of", "id": "continent/Montenegro", "relation": "continent", "subject": "Montenegro", "target": "Africa"}
+{"answer": "Europe", "base": "Podgorica is on the continent of", "id": "continent/Podgorica", "relation": "continent", "subject": "Podgorica", "target": "Asia"}
+{"answer": "Europe", "base": "Ukraine is on the continent of", "id": "continent/Ukraine", "relation": "continent", "subject": "Ukraine", "target": "Asia"}
+{"answer": "Europe", "base": "Kyiv is on the continent of", "id": "continent/Kyiv", "relation": "continent", "subject": "Kyiv", "target": "Asia"}
+{"answer": "Ukrainian", "base": "The official language of Ukraine is", "id": "language/Ukraine", "relation": "language", "subject": "Ukraine", "target": "Uzbek"}
+{"answer": "Europe", "base": "Belarus is on the continent of", "id": "continent/Belarus", "relation": "continent", "subject": "Belarus", "target": "Africa"}
+{"answer": "Europe", "base": "Minsk is on the continent of", "id": "continent/Minsk", "relation": "continent", "subject": "Minsk", "target": "Asia"}
+{"answer": "Europe", "base": "Lithuania is on the continent of", "id": "continent/Lithuania", "relation": "continent", "subject": "Lithuania", "target": "Asia"}
+{"answer": "Europe", "base": "Vilnius is on the continent of", "id": "continent/Vilnius", "relation": "continent", "subject": "Vilnius", "target": "Asia"}
+{"answer": "Lithuanian", "base": "The official language of Lithuania is", "id": "language/Lithuania", "relation": "language", "subject": "Lithuania", "target": "Icelandic"}
+{"answer": "Europe", "base": "Latvia is on the continent of", "id": "continent/Latvia", "relation": "continent", "subject": "Latvia", "target": "Asia"}
+{"answer": "Europe", "base": "Riga is on the continent of", "id": "continent/Riga", "relation": "continent", "subject": "Riga", "target": "Asia"}
+{"answer": "Europe", "base": "Estonia is on the continent of", "id": "continent/Estonia", "relation": "continent", "subject": "Estonia", "target": "Africa"}
+{"answer": "Europe", "base": "Tallinn is on the continent of", "id": "continent/Tallinn", "relation": "continent", "subject": "Tallinn", "target": "Asia"}
+{"answer": "Europe", "base": "Iceland is on the continent of", "id": "continent/Iceland", "relation": "continent", "subject": "Iceland", "target": "Asia"}
+{"answer": "Europe", "base": "Reykjavík is on the continent of", "id": "continent/Reykjavík", "relation": "continent", "subject": "Reykjavík", "target": "Africa"}
+{"answer": "Icelandic", "base": "The official language of Iceland is", "id": "language/Iceland", "relation": "language", "subject": "Iceland", "target": "Danish"}
+{"answer": "Europe", "base": "Malta is on the continent of", "id": "continent/Malta", "relation": "continent", "subject": "Malta", "target": "Asia"}
+{"answer": "Europe", "base": "Valletta is on the continent of", "id": "continent/Valletta", "relation": "continent", "subject": "Valletta", "target": "Africa"}
+{"answer": "Europe", "base": "Luxembourg is on the continent of", "id": "continent/Luxembourg", "relation": "continent", "subject": "Luxembourg", "target": "Asia"}
+{"answer": "Europe", "base": "Andorra is on the continent of", "id": "continent/Andorra", "relation": "continent", "subject": "Andorra", "target": "Asia"}
+{"answer": "Europe", "base": "Andorra la Vella is on the continent of", "id": "continent/Andorra la Vella", "relation": "continent", "subject": "Andorra la Vella", "target": "Asia"}
+{"answer": "Catalan", "base": "The official language of Andorra is", "id": "language/Andorra", "relation": "language", "subject": "Andorra", "target": "Dutch"}
+{"answer": "Europe", "base": "Liechtenstein is on the continent of", "id": "continent/Liechtenstein", "relation": "continent", "subject": "Liechtenstein", "target": "Asia"}
+{"answer": "Europe", "base": "Vaduz is on the continent of", "id": "continent/Vaduz", "relation": "continent", "subject": "Vaduz", "target": "Asia"}
+{"answer": "German", "base": "The official language of Liechtenstein is", "id": "language/Liechtenstein", "relation": "language", "subject": "Liechtenstein", "target": "Arabic"}
+{"answer": "Seoul", "base": "The capital of South Korea is", "id": "capital/South Korea", "relation": "capital", "subject": "South Korea", "target": "Providence"}
+{"answer": "Asia", "base": "South Korea is on the continent of", "id": "continent/South Korea", "relation": "continent", "subject": "South Korea", "target": "Europe"}
+{"answer": "Asia", "base": "Seoul is on the continent of", "id": "continent/Seoul", "relation": "continent", "subject": "Seoul", "target": "Europe"}
+{"answer": "Korean", "base": "The official language of South Korea is", "id": "language/South Korea", "relation": "language", "subject": "South Korea", "target": "Spanish"}
+{"answer": "Asia", "base": "North Korea is on the continent of", "id": "continent/North Korea", "relation": "continent", "subject": "North Korea", "target": "Europe"}
+{"answer": "Asia", "base": "Pyongyang is on the continent of", "id": "continent/Pyongyang", "relation": "continent", "subject": "Pyongyang", "target": "Africa"}
+{"answer": "Korean", "base": "The official language of North Korea is", "id": "language/North Korea", "relation": "language", "subject": "North Korea", "target": "Czech"}
+{"answer": "Asia", "base": "Vietnam is on the continent of", "id": "continent/Vietnam", "relation": "continent", "subject": "Vietnam", "target": "Africa"}
+{"answer": "Asia", "base": "Hanoi is on the continent of", "id": "continent/Hanoi", "relation": "continent", "subject": "Hanoi", "target": "Europe"}
+{"answer": "Vietnamese", "base": "The official language of Vietnam is", "id": "language/Vietnam", "relation": "language", "subject": "Vietnam", "target": "Portuguese"}
+{"answer": "Asia", "base": "Cambodia is on the continent of", "id": "continent/Cambodia", "relation": "continent", "subject": "Cambodia", "target": "Europe"}
+{"answer": "Asia", "base": "Phnom Penh is on the continent of", "id": "continent/Phnom Penh", "relation": "continent", "subject": "Phnom Penh", "target": "Europe"}
+{"answer": "Khmer", "base": "The official language of Cambodia is", "id": "language/Cambodia", "relation": "language", "subject": "Cambodia", "target": "Thai"}
+{"answer": "Asia", "base": "Laos is on the continent of", "id": "continent/Laos", "relation": "continent", "subject": "Laos", "target": "Africa"}
+{"answer": "Asia", "base": "Vientiane is on the continent of", "id": "continent/Vientiane", "relation": "continent", "subject": "Vientiane", "target": "Africa"}
+{"answer": "Lao", "base": "The official language of Laos is", "id": "language/Laos", "relation": "language", "subject": "Laos", "target": "Mongolian"}
+{"answer": "Asia", "base": "Myanmar is on the continent of", "id": "continent/Myanmar", "relation": "continent", "subject": "Myanmar", "target": "Europe"}
+{"answer": "Asia", "base": "Naypyidaw is on the continent of", "id": "continent/Naypyidaw", "relation": "continent", "subject": "Naypyidaw", "target": "Africa"}
+{"answer": "Burmese", "base": "The official language of Myanmar is", "id": "language/Myanmar", "relation": "language", "subject": "Myanmar", "target": "French"}
+{"answer": "Asia", "base": "Malaysia is on the continent of", "id": "continent/Malaysia", "relation": "continent", "subject": "Malaysia", "target": "Europe"}
+{"answer": "Asia", "base": "Kuala Lumpur is on the continent of", "id": "continent/Kuala Lumpur", "relation": "continent", "subject": "Kuala Lumpur", "target": "Europe"}
+{"answer": "Malay", "base": "The official language of Malaysia is", "id": "language/Malaysia", "relation": "language", "subject": "Malaysia", "target": "English"}
+{"answer": "Manila", "base": "The capital of the Philippines is", "id": "capital/the Philippines", "relation": "capital", "subject": "the Philippines", "target": "Bismarck"}
+{"answer": "Asia", "base": "The Philippines is on the continent of", "id": "continent/the Philippines", "relation": "continent", "subject": "the Philippines", "target": "Europe"}
+{"answer": "Asia", "base": "Manila is on the continent of", "id": "continent/Manila", "relation": "continent", "subject": "Manila", "target": "Europe"}
+{"answer": "Asia", "base": "Bangladesh is on the continent of", "id": "continent/Bangladesh", "relation": "continent", "subject": "Bangladesh", "target": "Europe"}
+{"answer": "Asia", "base": "Dhaka is on the continent of", "id": "continent/Dhaka", "relation": "continent", "subject": "Dhaka", "target": "Europe"}
+{"answer": "Bengali", "base": "The official language of Bangladesh is", "id": "language/Bangladesh", "relation": "language", "subject": "Bangladesh", "target": "Arabic"}
+{"answer": "Asia", "base": "Pakistan is on the continent of", "id": "continent/Pakistan", "relation": "continent", "subject": "Pakistan", "target": "Europe"}
+{"answer": "Asia", "base": "Islamabad is on the continent of", "id": "continent/Islamabad", "relation": "continent", "subject": "Islamabad", "target": "Africa"}
+{"answer": "Asia", "base": "Nepal is on the continent of", "id": "continent/Nepal", "relation": "continent", "subject": "Nepal", "target": "Africa"}
+{"answer": "Asia", "base": "Kathmandu is on the continent of", "id": "continent/Kathmandu", "relation": "continent", "subject": "Kathmandu", "target": "Europe"}
+{"answer": "Asia", "base": "Bhutan is on the continent of", "id": "continent/Bhutan", "relation": "continent", "subject": "Bhutan", "target": "Africa"}
+{"answer": "Asia", "base": "Thimphu is on the continent of", "id": "continent/Thimphu", "relation": "continent", "subject": "Thimphu", "target": "Europe"}
+{"answer": "Asia", "base": "Sri Lanka is on the continent of", "id": "continent/Sri Lanka", "relation": "continent", "subject": "Sri Lanka", "target": "Europe"}
+{"answer": "Kabul", "base": "The capital of Afghanistan is", "id": "capital/Afghanistan", "relation": "capital", "subject": "Afghanistan", "target": "Salem"}
+{"answer": "Asia", "base": "Afghanistan is on the continent of", "id": "continent/Afghanistan", "relation": "continent", "subject": "Afghanistan", "target": "Europe"}
+{"answer": "Asia", "base": "Kabul is on the continent of", "id": "continent/Kabul", "relation": "continent", "subject": "Kabul", "target": "Europe"}
+{"answer": "Asia", "base": "Mongolia is on the continent of", "id": "continent/Mongolia", "relation": "continent", "subject": "Mongolia", "target": "Europe"}
+{"answer": "Asia", "base": "Ulaanbaatar is on the continent of", "id": "continent/Ulaanbaatar", "relation": "continent", "subject": "Ulaanbaatar", "target": "Africa"}
+{"answer": "Mongolian", "base": "The official language of Mongolia is", "id": "language/Mongolia", "relation": "language", "subject": "Mongolia", "target": "Ukrainian"}
+{"answer": "Asia", "base": "Uzbekistan is on the continent of", "id": "continent/Uzbekistan", "relation": "continent", "subject": "Uzbekistan", "target": "Europe"}
+{"answer": "Asia", "base": "Tashkent is on the continent of", "id": "continent/Tashkent", "relation": "continent", "subject": "Tashkent", "target": "Africa"}
+{"answer": "Uzbek", "base": "The official language of Uzbekistan is", "id": "language/Uzbekistan", "relation": "language", "subject": "Uzbekistan", "target": "Persian"}
+{"answer": "Asia", "base": "Kyrgyzstan is on the continent of", "id": "continent/Kyrgyzstan", "relation": "continent", "subject": "Kyrgyzstan", "target": "Africa"}
+{"answer": "Asia", "base": "Bishkek is on the continent of", "id": "continent/Bishkek", "relation": "continent", "subject": "Bishkek", "target": "Africa"}
+{"answer": "Asia", "base": "Tajikistan is on the continent of", "id": "continent/Tajikistan", "relation": "continent", "subject": "Tajikistan", "target": "Africa"}
+{"answer": "Asia", "base": "Dushanbe is on the continent of", "id": "continent/Dushanbe", "relation": "continent", "subject": "Dushanbe", "target": "Africa"}
+{"answer": "Asia", "base": "Turkmenistan is on the continent of", "id": "continent/Turkmenistan", "relation": "continent", "subject": "Turkmenistan", "target": "Europe"}
+{"answer": "Asia", "base": "Ashgabat is on the continent of", "id": "continent/Ashgabat", "relation": "continent", "subject": "Ashgabat", "target": "Africa"}
+{"answer": "Asia", "base": "Saudi Arabia is on the continent of", "id": "continent/Saudi Arabia", "relation": "continent", "subject": "Saudi Arabia", "target": "Europe"}
+{"answer": "Asia", "base": "Riyadh is on the continent of", "id": "continent/Riyadh", "relation": "continent", "subject": "Riyadh", "target": "Africa"}
+{"answer": "Arabic", "base": "The official language of Saudi Arabia is", "id": "language/Saudi Arabia", "relation": "language", "subject": "Saudi Arabia", "target": "Czech"}
+{"answer": "Asia", "base": "Jordan is on the continent of", "id": "continent/Jordan", "relation": "continent", "subject": "Jordan", "target": "Europe"}
+{"answer": "Asia", "base": "Amman is on the continent of", "id": "continent/Amman", "relation": "continent", "subject": "Amman", "target": "Europe"}
+{"answer": "Arabic", "base": "The official language of Jordan is", "id": "language/Jordan", "relation": "language", "subject": "Jordan", "target": "Portuguese"}
+{"answer": "Asia", "base": "Lebanon is on the continent of", "id": "continent/Lebanon", "relation": "continent", "subject": "Lebanon", "target": "Europe"}
+{"answer": "Asia", "base": "Beirut is on the continent of", "id": "continent/Beirut", "relation": "continent", "subject": "Beirut", "target": "Europe"}
+{"answer": "Arabic", "base": "The official language of Lebanon is", "id": "language/Lebanon", "relation": "language", "subject": "Lebanon", "target": "Persian"}
+{"answer": "Asia", "base": "Oman is on the continent of", "id": "continent/Oman", "relation": "continent", "subject": "Oman", "target": "Europe"}
+{"answer": "Asia", "base": "Muscat is on the continent of", "id": "continent/Muscat", "relation": "continent", "subject": "Muscat", "target": "Africa"}
+{"answer": "Arabic", "base": "The official language of Oman is", "id": "language/Oman", "relation": "language", "subject": "Oman", "target": "Mandarin"}
+{"answer": "Asia", "base": "Qatar is on the continent of", "id": "continent/Qatar", "relation": "continent", "subject": "Qatar", "target": "Europe"}
+{"answer": "Asia", "base": "Doha is on the continent of", "id": "continent/Doha", "relation": "continent", "subject": "Doha", "target": "Europe"}
+{"answer": "Arabic", "base": "The official language of Qatar is", "id": "language/Qatar", "relation": "language", "subject": "Qatar", "target": "French"}
+{"answer": "Asia", "base": "Bahrain is on the continent of", "id": "continent/Bahrain", "relation": "continent", "subject": "Bahrain", "target": "Europe"}
+{"answer": "Asia", "base": "Manama is on the continent of", "id": "continent/Manama", "relation": "continent", "subject": "Manama", "target": "Europe"}
+{"answer": "Arabic", "base": "The official language of Bahrain is", "id": "language/Bahrain", "relation": "language", "subject": "Bahrain", "target": "English"}
+{"answer": "Asia", "base": "The United Arab Emirates is on the continent of", "id": "continent/the United Arab Emirates", "relation": "continent", "subject": "the United Arab Emirates", "target": "Africa"}
+{"answer": "Asia", "base": "Abu Dhabi is on the continent of", "id": "continent/Abu Dhabi", "relation": "continent", "subject": "Abu Dhabi", "target": "Europe"}
+{"answer": "Arabic", "base": "The official language of the United Arab Emirates is", "id": "language/the United Arab Emirates", "relation": "language", "subject": "the United Arab Emirates", "target": "German"}
+{"answer": "Africa", "base": "Morocco is on the continent of", "id": "continent/Morocco", "relation": "continent", "subject": "Morocco", "target": "Europe"}
+{"answer": "Africa", "base": "Rabat is on the continent of", "id": "continent/Rabat", "relation": "continent", "subject": "Rabat", "target": "Europe"}
+{"answer": "Africa", "base": "Algeria is on the continent of", "id": "continent/Algeria", "relation": "continent", "subject": "Algeria", "target": "Asia"}
+{"answer": "Africa", "base": "Algiers is on the continent of", "id": "continent/Algiers", "relation": "continent", "subject": "Algiers", "target": "Asia"}
+{"answer": "Tunis", "base": "The capital of Tunisia is", "id": "capital/Tunisia", "relation": "capital", "subject": "Tunisia", "target": "Springfield"}
+{"answer": "Africa", "base": "Tunisia is on the continent of", "id": "continent/Tunisia", "relation": "continent", "subject": "Tunisia", "target": "Europe"}
+{"answer": "Africa", "base": "Tunis is on the continent of", "id": "continent/Tunis", "relation": "continent", "subject": "Tunis", "target": "Asia"}
+{"answer": "Arabic", "base": "The official language of Tunisia is", "id": "language/Tunisia", "relation": "language", "subject": "Tunisia", "target": "Spanish"}
+{"answer": "Africa", "base": "Libya is on the continent of", "id": "continent/Libya", "relation": "continent", "subject": "Libya", "target": "Asia"}
+{"answer": "Africa", "base": "Tripoli is on the continent of", "id": "continent/Tripoli", "relation": "continent", "subject": "Tripoli", "target": "Europe"}
+{"answer": "Arabic", "base": "The official language of Libya is", "id": "language/Libya", "relation": "language", "subject": "Libya", "target": "Khmer"}
+{"answer": "Africa", "base": "Senegal is on the continent of", "id": "continent/Senegal", "relation": "continent", "subject": "Senegal", "target": "Europe"}
+{"answer": "Africa", "base": "Dakar is on the continent of", "id": "continent/Dakar", "relation": "continent", "subject": "Dakar", "target": "Europe"}
+{"answer": "French", "base": "The official language of Senegal is", "id": "language/Senegal", "relation": "language", "subject": "Senegal", "target": "Swedish"}
+{"answer": "Africa", "base": "Ghana is on the continent of", "id": "continent/Ghana", "relation": "continent", "subject": "Ghana", "target": "Europe"}
+{"answer": "Africa", "base": "Accra is on the continent of", "id": "continent/Accra", "relation": "continent", "subject": "Accra", "target": "Asia"}
+{"answer": "English", "base": "The official language of Ghana is", "id": "language/Ghana", "relation": "language", "subject": "Ghana", "target": "Persian"}
+{"answer": "Africa", "base": "Nigeria is on the continent of", "id": "continent/Nigeria", "relation": "continent", "subject": "Nigeria", "target": "Europe"}
+{"answer": "Africa", "base": "Abuja is on the continent of", "id": "continent/Abuja", "relation": "continent", "subject": "Abuja", "target": "Asia"}
+{"answer": "English", "base": "The official language of Nigeria is", "id": "language/Nigeria", "relation": "language", "subject": "Nigeria", "target": "Lao"}
+{"answer": "Africa", "base": "Ethiopia is on the continent of", "id": "continent/Ethiopia", "relation": "continent", "subject": "Ethiopia", "target": "Europe"}
+{"answer": "Africa", "base": "Addis Ababa is on the continent of", "id": "continent/Addis Ababa", "relation": "continent", "subject": "Addis Ababa", "target": "Europe"}
+{"answer": "Africa", "base": "Uganda is on the continent of", "id": "continent/Uganda", "relation": "continent", "subject": "Uganda", "target": "Asia"}
+{"answer": "Africa", "base": "Kampala is on the continent of", "id": "continent/Kampala", "relation": "continent", "subject": "Kampala", "target": "Asia"}
+{"answer": "Africa", "base": "Tanzania is on the continent of", "id": "continent/Tanzania", "relation": "continent", "subject": "Tanzania", "target": "Europe"}
+{"answer": "Africa", "base": "Dodoma is on the continent of", "id": "continent/Dodoma", "relation": "continent", "subject": "Dodoma", "target": "Asia"}
+{"answer": "Africa", "base": "Rwanda is on the continent of", "id": "continent/Rwanda", "relation": "continent", "subject": "Rwanda", "target": "Asia"}
+{"answer": "Africa", "base": "Kigali is on the continent of", "id": "continent/Kigali", "relation": "continent", "subject": "Kigali", "target": "Europe"}
+{"answer": "Africa", "base": "Burundi is on the continent of", "id": "continent/Burundi", "relation": "continent", "subject": "Burundi", "target": "Asia"}
+{"answer": "Africa", "base": "Gitega is on the continent of", "id": "continent/Gitega", "relation": "continent", "subject": "Gitega", "target": "Europe"}
+{"answer": "Africa", "base": "Angola is on the continent of", "id": "continent/Angola", "relation": "continent", "subject": "Angola", "target": "Europe"}
+{"answer": "Africa", "base": "Luanda is on the continent of", "id": "continent/Luanda", "relation": "continent", "subject": "Luanda", "target": "Europe"}
+{"answer": "Portuguese", "base": "The official language of Angola is", "id": "language/Angola", "relation": "language", "subject": "Angola", "target": "Swedish"}
+{"answer": "Africa", "base": "Mozambique is on the continent of", "id": "continent/Mozambique", "relation": "continent", "subject": "Mozambique", "target": "Asia"}
+{"answer": "Africa", "base": "Maputo is on the continent of", "id": "continent/Maputo", "relation": "continent", "subject": "Maputo", "target": "Europe"}
+{"answer": "Portuguese", "base": "The official language of Mozambique is", "id": "language/Mozambique", "relation": "language", "subject": "Mozambique", "target": "Spanish"}
+{"answer": "Africa", "base": "Madagascar is on the continent of", "id": "continent/Madagascar", "relation": "continent", "subject": "Madagascar", "target": "Europe"}
+{"answer": "Africa", "base": "Antananarivo is on the continent of", "id": "continent/Antananarivo", "relation": "continent", "subject": "Antananarivo", "target": "Asia"}
+{"answer": "Africa", "base": "Botswana is on the continent of", "id": "continent/Botswana", "relation": "continent", "subject": "Botswana", "target": "Europe"}
+{"answer": "Africa", "base": "Gaborone is on the continent of", "id": "continent/Gaborone", "relation": "continent", "subject": "Gaborone", "target": "Asia"}
+{"answer": "Africa", "base": "Namibia is on the continent of", "id": "continent/Namibia", "relation": "continent", "subject": "Namibia", "target": "Asia"}
+{"answer": "Africa", "base": "Windhoek is on the continent of", "id": "continent/Windhoek", "relation": "continent", "subject": "Windhoek", "target": "Asia"}
+{"answer": "English", "base": "The official language of Namibia is", "id": "language/Namibia", "relation": "language", "subject": "Namibia", "target": "Spanish"}
+{"answer": "Africa", "base": "Zambia is on the continent of", "id": "continent/Zambia", "relation": "continent", "subject": "Zambia", "target": "Europe"}
+{"answer": "Africa", "base": "Lusaka is on the continent of", "id": "continent/Lusaka", "relation": "continent", "subject": "Lusaka", "target": "Europe"}
+{"answer": "English", "base": "The official language of Zambia is", "id": "language/Zambia", "relation": "language", "subject": "Zambia", "target": "Persian"}
+{"answer": "Africa", "base": "Zimbabwe is on the continent of", "id": "continent/Zimbabwe", "relation": "continent", "subject": "Zimbabwe", "target": "Europe"}
+{"answer": "Africa", "base": "Harare is on the continent of", "id": "continent/Harare", "relation": "continent", "subject": "Harare", "target": "Europe"}
+{"answer": "Africa", "base": "Cameroon is on the continent of", "id": "continent/Cameroon", "relation": "continent", "subject": "Cameroon", "target": "Europe"}
+{"answer": "Africa", "base": "Yaoundé is on the continent of", "id": "continent/Yaoundé", "relation": "continent", "subject": "Yaoundé", "target": "Europe"}
+{"answer": "Africa", "base": "Gabon is on the continent of", "id": "continent/Gabon", "relation": "continent", "subject": "Gabon", "target": "Asia"}
+{"answer": "Africa", "base": "Libreville is on the continent of", "id": "continent/Libreville", "relation": "continent", "subject": "Libreville", "target": "Asia"}
+{"answer": "French", "base": "The official language of Gabon is", "id": "language/Gabon", "relation": "language", "subject": "Gabon", "target": "Czech"}
+{"answer": "Africa", "base": "The Republic of the Congo is on the continent of", "id": "continent/the Republic of the Congo", "relation": "continent", "subject": "the Republic of the Congo", "target": "Asia"}
+{"answer": "Africa", "base": "Brazzaville is on the continent of", "id": "continent/Brazzaville", "relation": "continent", "subject": "Brazzaville", "target": "Asia"}
+{"answer": "French", "base": "The official language of the Republic of the Congo is", "id": "language/the Republic of the Congo", "relation": "language", "subject": "the Republic of the Congo", "target": "Portuguese"}
+{"answer": "Africa", "base": "The Democratic Republic of the Congo is on the continent of", "id": "continent/the Democratic Republic of the Congo", "relation": "continent", "subject": "the Democratic Republic of the Congo", "target": "Europe"}
+{"answer": "Africa", "base": "Kinshasa is on the continent of", "id": "continent/Kinshasa", "relation": "continent", "subject": "Kinshasa", "target": "Europe"}
+{"answer": "Africa", "base": "Ivory Coast is on the continent of", "id": "continent/Ivory Coast", "relation": "continent", "subject": "Ivory Coast", "target": "Asia"}
+{"answer": "Africa", "base": "Yamoussoukro is on the continent of", "id": "continent/Yamoussoukro", "relation": "continent", "subject": "Yamoussoukro", "target": "Europe"}
+{"answer": "French", "base": "The official language of Ivory Coast is", "id": "language/Ivory Coast", "relation": "language", "subject": "Ivory Coast", "target": "Spanish"}
+{"answer": "Africa", "base": "Togo is on the continent of", "id": "continent/Togo", "relation": "continent", "subject": "Togo", "target": "Europe"}
+{"answer": "Africa", "base": "Lomé is on the continent of", "id": "continent/Lomé", "relation": "continent", "subject": "Lomé", "target": "Europe"}
+{"answer": "French", "base": "The official language of Togo is", "id": "language/Togo", "relation": "language", "subject": "Togo", "target": "Spanish"}
+{"answer": "Africa", "base": "Benin is on the continent of", "id": "continent/Benin", "relation": "continent", "subject": "Benin", "target": "Europe"}
+{"answer": "Africa", "base": "Porto-Novo is on the continent of", "id": "continent/Porto-Novo", "relation": "continent", "subject": "Porto-Novo", "target": "Asia"}
+{"answer": "French", "base": "The official language of Benin is", "id": "language/Benin", "relation": "language", "subject": "Benin", "target": "Spanish"}
+{"answer": "Africa", "base": "Sierra Leone is on the continent of", "id": "continent/Sierra Leone", "relation": "continent", "subject": "Sierra Leone", "target": "Europe"}
+{"answer": "Africa", "base": "Freetown is on the continent of", "id": "continent/Freetown", "relation": "continent", "subject": "Freetown", "target": "Europe"}
+{"answer": "English", "base": "The official language of Sierra Leone is", "id": "language/Sierra Leone", "relation": "language", "subject": "Sierra Leone", "target": "French"}
+{"answer": "Africa", "base": "Liberia is on the continent of", "id": "continent/Liberia", "relation": "continent", "subject": "Liberia", "target": "Asia"}
+{"answer": "Africa", "base": "Monrovia is on the continent of", "id": "continent/Monrovia", "relation": "continent", "subject": "Monrovia", "target": "Europe"}
+{"answer": "English", "base": "The official language of Liberia is", "id": "language/Liberia", "relation": "language", "subject": "Liberia", "target": "French"}
+{"answer": "Africa", "base": "Guinea is on the continent of", "id": "continent/Guinea", "relation": "continent", "subject": "Guinea", "target": "Europe"}
+{"answer": "Africa", "base": "Conakry is on the continent of", "id": "continent/Conakry", "relation": "continent", "subject": "Conakry", "target": "Europe"}
+{"answer": "French", "base": "The official language of Guinea is", "id": "language/Guinea", "relation": "language", "subject": "Guinea", "target": "Vietnamese"}
+{"answer": "Africa", "base": "Guinea-Bissau is on the continent of", "id": "continent/Guinea-Bissau", "relation": "continent", "subject": "Guinea-Bissau", "target": "Europe"}
+{"answer": "Africa", "base": "Bissau is on the continent of", "id": "continent/Bissau", "relation": "continent", "subject": "Bissau", "target": "Asia"}
+{"answer": "Portuguese", "base": "The official language of Guinea-Bissau is", "id": "language/Guinea-Bissau", "relation": "language", "subject": "Guinea-Bissau", "target": "French"}
+{"answer": "Africa", "base": "Cabo Verde is on the continent of", "id": "continent/Cabo Verde", "relation": "continent", "subject": "Cabo Verde", "target": "Asia"}
+{"answer": "Africa", "base": "Praia is on the continent of", "id": "continent/Praia", "relation": "continent", "subject": "Praia", "target": "Europe"}
+{"answer": "Portuguese", "base": "The official language of Cabo Verde is", "id": "language/Cabo Verde", "relation": "language", "subject": "Cabo Verde", "target": "Spanish"}
+{"answer": "Africa", "base": "Djibouti is on the continent of", "id": "continent/Djibouti", "relation": "continent", "subject": "Djibouti", "target": "Europe"}
+{"answer": "Africa", "base": "Somalia is on the continent of", "id": "continent/Somalia", "relation": "continent", "subject": "Somalia", "target": "Asia"}
+{"answer": "Africa", "base": "Mogadishu is on the continent of", "id": "continent/Mogadishu", "relation": "continent", "subject": "Mogadishu", "target": "Europe"}
+{"answer": "Africa", "base": "Lesotho is on the continent of", "id": "continent/Lesotho", "relation": "continent", "subject": "Lesotho", "target": "Europe"}
+{"answer": "Africa", "base": "Maseru is on the continent of", "id": "continent/Maseru", "relation": "continent", "subject": "Maseru", "target": "Europe"}
+{"answer": "Wellington", "base": "The capital of New Zealand is", "id": "capital/New Zealand", "relation": "capital", "subject": "New Zealand", "target": "Providence"}
+{"answer": "Montgomery", "base": "The capital of Alabama is", "id": "capital/Alabama", "relation": "capital", "subject": "Alabama", "target": "Munich"}
+{"answer": "Phoenix", "base": "The capital of Arizona is", "id": "capital/Arizona", "relation": "capital", "subject": "Arizona", "target": "Kabul"}
+{"answer": "Sacramento", "base": "The capital of California is", "id": "capital/California", "relation": "capital", "subject": "California", "target": "Springfield"}
+{"answer": "Denver", "base": "The capital of Colorado is", "id": "capital/Colorado", "relation": "capital", "subject": "Colorado", "target": "Warsaw"}
+{"answer": "Hartford", "base": "The capital of Connecticut is", "id": "capital/Connecticut", "relation": "capital", "subject": "Connecticut", "target": "Phoenix"}
+{"answer": "Dover", "base": "The capital of Delaware is", "id": "capital/Delaware", "relation": "capital", "subject": "Delaware", "target": "Barcelona"}
+{"answer": "Atlanta", "base": "The capital of the US state of Georgia is", "id": "capital/the US state of Georgia", "relation": "capital", "subject": "the US state of Georgia", "target": "Melbourne"}
+{"answer": "Honolulu", "base": "The capital of Hawaii is", "id": "capital/Hawaii", "relation": "capital", "subject": "Hawaii", "target": "Boston"}
+{"answer": "Springfield", "base": "The capital of Illinois is", "id": "capital/Illinois", "relation": "capital", "subject": "Illinois", "target": "Berlin"}
+{"answer": "Indianapolis", "base": "The capital of Indiana is", "id": "capital/Indiana", "relation": "capital", "subject": "Indiana", "target": "Kingston"}
+{"answer": "Augusta", "base": "The capital of Maine is", "id": "capital/Maine", "relation": "capital", "subject": "Maine", "target": "Kabul"}
+{"answer": "Boston", "base": "The capital of Massachusetts is", "id": "capital/Massachusetts", "relation": "capital", "subject": "Massachusetts", "target": "Nairobi"}
+{"answer": "Jackson", "base": "The capital of Mississippi is", "id": "capital/Mississippi", "relation": "capital", "subject": "Mississippi", "target": "Montgomery"}
+{"answer": "Helena", "base": "The capital of Montana is", "id": "capital/Montana", "relation": "capital", "subject": "Montana", "target": "Montgomery"}
+{"answer": "Lincoln", "base": "The capital of Nebraska is", "id": "capital/Nebraska", "relation": "capital", "subject": "Nebraska", "target": "Winnipeg"}
+{"answer": "Concord", "base": "The capital of New Hampshire is", "id": "capital/New Hampshire", "relation": "capital", "subject": "New Hampshire", "target": "Seoul"}
+{"answer": "Albany", "base": "The capital of New York State is", "id": "capital/New York State", "relation": "capital", "subject": "New York State", "target": "Milan"}
+{"answer": "Raleigh", "base": "The capital of North Carolina is", "id": "capital/North Carolina", "relation": "capital", "subject": "North Carolina", "target": "Georgetown"}
+{"answer": "Bismarck", "base": "The capital of North Dakota is", "id": "capital/North Dakota", "relation": "capital", "subject": "North Dakota", "target": "Prague"}
+{"answer": "Columbus", "base": "The capital of Ohio is", "id": "capital/Ohio", "relation": "capital", "subject": "Ohio", "target": "Winnipeg"}
+{"answer": "Salem", "base": "The capital of Oregon is", "id": "capital/Oregon", "relation": "capital", "subject": "Oregon", "target": "Boston"}
+{"answer": "Providence", "base": "The capital of Rhode Island is", "id": "capital/Rhode Island", "relation": "capital", "subject": "Rhode Island", "target": "Seoul"}
+{"answer": "Columbia", "base": "The capital of South Carolina is", "id": "capital/South Carolina", "relation": "capital", "subject": "South Carolina", "target": "Victoria"}
+{"answer": "Pierre", "base": "The capital of South Dakota is", "id": "capital/South Dakota", "relation": "capital", "subject": "South Dakota", "target": "Georgetown"}
+{"answer": "Nashville", "base": "The capital of Tennessee is", "id": "capital/Tennessee", "relation": "capital", "subject": "Tennessee", "target": "Copenhagen"}
+{"answer": "Austin", "base": "The capital of Texas is", "id": "capital/Texas", "relation": "capital", "subject": "Texas", "target": "Lisbon"}
+{"answer": "Richmond", "base": "The capital of Virginia is", "id": "capital/Virginia", "relation": "capital", "subject": "Virginia", "target": "Oslo"}
+{"answer": "Charleston", "base": "The capital of West Virginia is", "id": "capital/West Virginia", "relation": "capital", "subject": "West Virginia", "target": "Venice"}
+{"answer": "Madison", "base": "The capital of Wisconsin is", "id": "capital/Wisconsin", "relation": "capital", "subject": "Wisconsin", "target": "Kabul"}
+{"answer": "Toronto", "base": "The capital of Ontario is", "id": "capital/Ontario", "relation": "capital", "subject": "Ontario", "target": "Oslo"}
+{"answer": "Edmonton", "base": "The capital of Alberta is", "id": "capital/Alberta", "relation": "capital", "subject": "Alberta", "target": "Dover"}
+{"answer": "Victoria", "base": "The capital of British Columbia is", "id": "capital/British Columbia", "relation": "capital", "subject": "British Columbia", "target": "Pierre"}
+{"answer": "Winnipeg", "base": "The capital of Manitoba is", "id": "capital/Manitoba", "relation": "capital", "subject": "Manitoba", "target": "Indianapolis"}
+{"answer": "Halifax", "base": "The capital of Nova Scotia is", "id": "capital/Nova Scotia", "relation": "capital", "subject": "Nova Scotia", "target": "Dresden"}
+{"answer": "Sydney", "base": "The capital of New South Wales is", "id": "capital/New South Wales", "relation": "capital", "subject": "New South Wales", "target": "London"}
+{"answer": "Melbourne", "base": "The capital of the Australian state of Victoria is", "id": "capital/the Australian state of Victoria", "relation": "capital", "subject": "the Australian state of Victoria", "target": "Atlanta"}
+{"answer": "Brisbane", "base": "The capital of Queensland is", "id": "capital/Queensland", "relation": "capital", "subject": "Queensland", "target": "Helena"}
+{"answer": "Perth", "base": "The capital of Western Australia is", "id": "capital/Western Australia", "relation": "capital", "subject": "Western Australia", "target": "Pierre"}
+{"answer": "Adelaide", "base": "The capital of South Australia is", "id": "capital/South Australia", "relation": "capital", "subject": "South Australia", "target": "Charleston"}
+{"answer": "Munich", "base": "The capital of Bavaria is", "id": "capital/Bavaria", "relation": "capital", "subject": "Bavaria", "target": "Tehran"}
+{"answer": "Dresden", "base": "The capital of Saxony is", "id": "capital/Saxony", "relation": "capital", "subject": "Saxony", "target": "Raleigh"}
+{"answer": "Milan", "base": "The capital of Lombardy is", "id": "capital/Lombardy", "relation": "capital", "subject": "Lombardy", "target": "London"}
+{"answer": "Florence", "base": "The capital of Tuscany is", "id": "capital/Tuscany", "relation": "capital", "subject": "Tuscany", "target": "Albany"}
+{"answer": "Naples", "base": "The capital of Campania is", "id": "capital/Campania", "relation": "capital", "subject": "Campania", "target": "Pierre"}
+{"answer": "Venice", "base": "The capital of Veneto is", "id": "capital/Veneto", "relation": "capital", "subject": "Veneto", "target": "Halifax"}
+{"answer": "Barcelona", "base": "The capital of Catalonia is", "id": "capital/Catalonia", "relation": "capital", "subject": "Catalonia", "target": "Columbus"}
+{"answer": "Mumbai", "base": "The capital of Maharashtra is", "id": "capital/Maharashtra", "relation": "capital", "subject": "Maharashtra", "target": "Columbus"}
+{"answer": "Europe", "base": "Milan is on the continent of", "id": "continent/Milan", "relation": "continent", "subject": "Milan", "target": "Asia"}
+{"answer": "Europe", "base": "Venice is on the continent of", "id": "continent/Venice", "relation": "continent", "subject": "Venice", "target": "Asia"}
+{"answer": "Europe", "base": "Florence is on the continent of", "id": "continent/Florence", "relation": "continent", "subject": "Florence", "target": "Asia"}
+{"answer": "Europe", "base": "Pisa is on the continent of", "id": "continent/Pisa", "relation": "continent", "subject": "Pisa", "target": "Asia"}
+{"answer": "Europe", "base": "Naples is on the continent of", "id": "continent/Naples", "relation": "continent", "subject": "Naples", "target": "Africa"}
+{"answer": "Europe", "base": "Turin is on the continent of", "id": "continent/Turin", "relation": "continent", "subject": "Turin", "target": "Asia"}
+{"answer": "Europe", "base": "Verona is on the continent of", "id": "continent/Verona", "relation": "continent", "subject": "Verona", "target": "Asia"}
+{"answer": "Europe", "base": "Bologna is on the continent of", "id": "continent/Bologna", "relation": "continent", "subject": "Bologna", "target": "Africa"}
+{"answer": "Europe", "base": "Barcelona is on the continent of", "id": "continent/Barcelona", "relation": "continent", "subject": "Barcelona", "target": "Africa"}
+{"answer": "Europe", "base": "Seville is on the continent of", "id": "continent/Seville", "relation": "continent", "subject": "Seville", "target": "Asia"}
+{"answer": "Europe", "base": "Granada is on the continent of", "id": "continent/Granada", "relation": "continent", "subject": "Granada", "target": "Asia"}
+{"answer": "Europe", "base": "Bilbao is on the continent of", "id": "continent/Bilbao", "relation": "continent", "subject": "Bilbao", "target": "Africa"}
+{"answer": "Europe", "base": "Valencia is on the continent of", "id": "continent/Valencia", "relation": "continent", "subject": "Valencia", "target": "Asia"}
+{"answer": "Europe", "base": "Córdoba is on the continent of", "id": "continent/Córdoba", "relation": "continent", "subject": "Córdoba", "target": "Africa"}
+{"answer": "Europe", "base": "Santiago de Compostela is on the continent of", "id": "continent/Santiago de Compostela", "relation": "continent", "subject": "Santiago de Compostela", "target": "Africa"}
+{"answer": "Europe", "base": "Porto is on the continent of", "id": "continent/Porto", "relation": "continent", "subject": "Porto", "target": "Asia"}
+{"answer": "Europe", "base": "Coimbra is on the continent of", "id": "continent/Coimbra", "relation": "continent", "subject": "Coimbra", "target": "Africa"}
+{"answer": "Europe", "base": "Hamburg is on the continent of", "id": "continent/Hamburg", "relation": "continent", "subject": "Hamburg", "target": "Africa"}
+{"answer": "Europe", "base": "Munich is on the continent of", "id": "continent/Munich", "relation": "continent", "subject": "Munich", "target": "Asia"}
+{"answer": "Europe", "base": "Cologne is on the continent of", "id": "continent/Cologne", "relation": "continent", "subject": "Cologne", "target": "Asia"}
+{"answer": "Europe", "base": "Dresden is on the continent of", "id": "continent/Dresden", "relation": "continent", "subject": "Dresden", "target": "Asia"}
+{"answer": "Europe", "base": "Heidelberg is on the continent of", "id": "continent/Heidelberg", "relation": "continent", "subject": "Heidelberg", "target": "Africa"}
+{"answer": "Europe", "base": "Bremen is on the continent of", "id": "continent/Bremen", "relation": "continent", "subject": "Bremen", "target": "Asia"}
+{"answer": "Europe", "base": "Leipzig is on the continent of", "id": "continent/Leipzig", "relation": "continent", "subject": "Leipzig", "target": "Asia"}
+{"answer": "Europe", "base": "Trier is on the continent of", "id": "continent/Trier", "relation": "continent", "subject": "Trier", "target": "Asia"}
+{"answer": "Europe", "base": "Lübeck is on the continent of", "id": "continent/Lübeck", "relation": "continent", "subject": "Lübeck", "target": "Africa"}
+{"answer": "Europe", "base": "Potsdam is on the continent of", "id": "continent/Potsdam", "relation": "continent", "subject": "Potsdam", "target": "Asia"}
+{"answer": "Europe", "base": "Frankfurt is on the continent of", "id": "continent/Frankfurt", "relation": "continent", "subject": "Frankfurt", "target": "Asia"}
+{"answer": "Europe", "base": "Nuremberg is on the continent of", "id": "continent/Nuremberg", "relation": "continent", "subject": "Nuremberg", "target": "Africa"}
+{"answer": "Europe", "base": "Stuttgart is on the continent of", "id": "continent/Stuttgart", "relation": "continent", "subject": "Stuttgart", "target": "Asia"}
+{"answer": "Europe", "base": "Graz is on the continent of", "id": "continent/Graz", "relation": "continent", "subject": "Graz", "target": "Africa"}
+{"answer": "Europe", "base": "Innsbruck is on the continent of", "id": "continent/Innsbruck", "relation": "continent", "subject": "Innsbruck", "target": "Asia"}
+{"answer": "Europe", "base": "Salzburg is on the continent of", "id": "continent/Salzburg", "relation": "continent", "subject": "Salzburg", "target": "Asia"}
+{"answer": "Europe", "base": "Geneva is on the continent of", "id": "continent/Geneva", "relation": "continent", "subject": "Geneva", "target": "Africa"}
+{"answer": "Europe", "base": "Lausanne is on the continent of", "id": "continent/Lausanne", "relation": "continent", "subject": "Lausanne", "target": "Africa"}
+{"answer": "Europe", "base": "Basel is on the continent of", "id": "continent/Basel", "relation": "continent", "subject": "Basel", "target": "Africa"}
+{"answer": "Europe", "base": "Lucerne is on the continent of", "id": "continent/Lucerne", "relation": "continent", "subject": "Lucerne", "target": "Asia"}
+{"answer": "Europe", "base": "Rotterdam is on the continent of", "id": "continent/Rotterdam", "relation": "continent", "subject": "Rotterdam", "target": "Africa"}
+{"answer": "Europe", "base": "Utrecht is on the continent of", "id": "continent/Utrecht", "relation": "continent", "subject": "Utrecht", "target": "Asia"}
+{"answer": "Europe", "base": "Eindhoven is on the continent of", "id": "continent/Eindhoven", "relation": "continent", "subject": "Eindhoven", "target": "Asia"}
+{"answer": "Europe", "base": "Bruges is on the continent of", "id": "continent/Bruges", "relation": "continent", "subject": "Bruges", "target": "Asia"}
+{"answer": "Europe", "base": "Ghent is on the continent of", "id": "continent/Ghent", "relation": "continent", "subject": "Ghent", "target": "Asia"}
+{"answer": "Europe", "base": "Antwerp is on the continent of", "id": "continent/Antwerp", "relation": "continent", "subject": "Antwerp", "target": "Africa"}
+{"answer": "Europe", "base": "Lyon is on the continent of", "id": "continent/Lyon", "relation": "continent", "subject": "Lyon", "target": "Africa"}
+{"answer": "Europe", "base": "Marseille is on the continent of", "id": "continent/Marseille", "relation": "continent", "subject": "Marseille", "target": "Africa"}
+{"answer": "Europe", "base": "Bordeaux is on the continent of", "id": "continent/Bordeaux", "relation": "continent", "subject": "Bordeaux", "target": "Asia"}
+{"answer": "Europe", "base": "Strasbourg is on the continent of", "id": "continent/Strasbourg", "relation": "continent", "subject": "Strasbourg", "target": "Africa"}
+{"answer": "Europe", "base": "Lille is on the continent of", "id": "continent/Lille", "relation": "continent", "subject": "Lille", "target": "Africa"}
+{"answer": "Europe", "base": "Rouen is on the continent of", "id": "continent/Rouen", "relation": "continent", "subject": "Rouen", "target": "Africa"}
+{"answer": "Europe", "base": "Reims is on the continent of", "id": "continent/Reims", "relation": "continent", "subject": "Reims", "target": "Asia"}
+{"answer": "Europe", "base": "Toulouse is on the continent of", "id": "continent/Toulouse", "relation": "continent", "subject": "Toulouse", "target": "Asia"}
+{"answer": "Europe", "base": "Avignon is on the continent of", "id": "continent/Avignon", "relation": "continent", "subject": "Avignon", "target": "Asia"}
+{"answer": "Europe", "base": "Nantes is on the continent of", "id": "continent/Nantes", "relation": "continent", "subject": "Nantes", "target": "Africa"}
+{"answer": "Europe", "base": "Nice is on the continent of", "id": "continent/Nice", "relation": "continent", "subject": "Nice", "target": "Asia"}
+{"answer": "Europe", "base": "Manchester is on the continent of", "id": "continent/Manchester", "relation": "continent", "subject": "Manchester", "target": "Africa"}
+{"answer": "Europe", "base": "Liverpool is on the continent of", "id": "continent/Liverpool", "relation": "continent", "subject": "Liverpool", "target": "Africa"}
+{"answer": "Europe", "base": "York is on the continent of", "id": "continent/York", "relation": "continent", "subject": "York", "target": "Africa"}
+{"answer": "Europe", "base": "Bath is on the continent of", "id": "continent/Bath", "relation": "continent", "subject": "Bath", "target": "Asia"}
+{"answer": "Europe", "base": "Oxford is on the continent of", "id": "continent/Oxford", "relation": "continent", "subject": "Oxford", "target": "Asia"}
+{"answer": "Europe", "base": "Cambridge is on the continent of", "id": "continent/Cambridge", "relation": "continent", "subject": "Cambridge", "target": "Asia"}
+{"answer": "Europe", "base": "Edinburgh is on the continent of", "id": "continent/Edinburgh", "relation": "continent", "subject": "Edinburgh", "target": "Asia"}
+{"answer": "Europe", "base": "Glasgow is on the continent of", "id": "continent/Glasgow", "relation": "continent", "subject": "Glasgow", "target": "Africa"}
+{"answer": "Europe", "base": "Cardiff is on the continent of", "id": "continent/Cardiff", "relation": "continent", "subject": "Cardiff", "target": "Africa"}
+{"answer": "Europe", "base": "Belfast is on the continent of", "id": "continent/Belfast", "relation": "continent", "subject": "Belfast", "target": "Africa"}
+{"answer": "Europe", "base": "Cork is on the continent of", "id": "continent/Cork", "relation": "continent", "subject": "Cork", "target": "Asia"}
+{"answer": "Europe", "base": "Galway is on the continent of", "id": "continent/Galway", "relation": "continent", "subject": "Galway", "target": "Asia"}
+{"answer": "Europe", "base": "Kraków is on the continent of", "id": "continent/Kraków", "relation": "continent", "subject": "Kraków", "target": "Asia"}
+{"answer": "Europe", "base": "Gdańsk is on the continent of", "id": "continent/Gdańsk", "relation": "continent", "subject": "Gdańsk", "target": "Asia"}
+{"answer": "Europe", "base": "Wrocław is on the continent of", "id": "continent/Wrocław", "relation": "continent", "subject": "Wrocław", "target": "Africa"}
+{"answer": "Europe", "base": "Brno is on the continent of", "id": "continent/Brno", "relation": "continent", "subject": "Brno", "target": "Africa"}
+{"answer": "Europe", "base": "Dubrovnik is on the continent of", "id": "continent/Dubrovnik", "relation": "continent", "subject": "Dubrovnik", "target": "Asia"}
+{"answer": "Europe", "base": "Split is on the continent of", "id": "continent/Split", "relation": "continent", "subject": "Split", "target": "Asia"}
+{"answer": "Europe", "base": "Thessaloniki is on the continent of", "id": "continent/Thessaloniki", "relation": "continent", "subject": "Thessaloniki", "target": "Africa"}
+{"answer": "Asia", "base": "Shanghai is on the continent of", "id": "continent/Shanghai", "relation": "continent", "subject": "Shanghai", "target": "Africa"}
+{"answer": "Asia", "base": "Xi'an is on the continent of", "id": "continent/Xi'an", "relation": "continent", "subject": "Xi'an", "target": "Europe"}
+{"answer": "Asia", "base": "Guangzhou is on the continent of", "id": "continent/Guangzhou", "relation": "continent", "subject": "Guangzhou", "target": "Europe"}
+{"answer": "Asia", "base": "Chengdu is on the continent of", "id": "continent/Chengdu", "relation": "continent", "subject": "Chengdu", "target": "Africa"}
+{"answer": "Asia", "base": "Wuhan is on the continent of", "id": "continent/Wuhan", "relation": "continent", "subject": "Wuhan", "target": "Europe"}
+{"answer": "Asia", "base": "Hangzhou is on the continent of", "id": "continent/Hangzhou", "relation": "continent", "subject": "Hangzhou", "target": "Africa"}
+{"answer": "Asia", "base": "Nanjing is on the continent of", "id": "continent/Nanjing", "relation": "continent", "subject": "Nanjing", "target": "Europe"}
+{"answer": "Asia", "base": "Suzhou is on the continent of", "id": "continent/Suzhou", "relation": "continent", "subject": "Suzhou", "target": "Europe"}
+{"answer": "Asia", "base": "Lhasa is on the continent of", "id": "continent/Lhasa", "relation": "continent", "subject": "Lhasa", "target": "Africa"}
+{"answer": "Asia", "base": "Harbin is on the continent of", "id": "continent/Harbin", "relation": "continent", "subject": "Harbin", "target": "Europe"}
+{"answer": "Asia", "base": "Kyoto is on the continent of", "id": "continent/Kyoto", "relation": "continent", "subject": "Kyoto", "target": "Africa"}
+{"answer": "Asia", "base": "Osaka is on the continent of", "id": "continent/Osaka", "relation": "continent", "subject": "Osaka", "target": "Europe"}
+{"answer": "Asia", "base": "Hiroshima is on the continent of", "id": "continent/Hiroshima", "relation": "continent", "subject": "Hiroshima", "target": "Europe"}
+{"answer": "Asia", "base": "Nara is on the continent of", "id": "continent/Nara", "relation": "continent", "subject": "Nara", "target": "Europe"}
+{"answer": "Asia", "base": "Nagoya is on the continent of", "id": "continent/Nagoya", "relation": "continent", "subject": "Nagoya", "target": "Africa"}
+{"answer": "Asia", "base": "Kobe is on the continent of", "id": "continent/Kobe", "relation": "continent", "subject": "Kobe", "target": "Europe"}
+{"answer": "Asia", "base": "Yokohama is on the continent of", "id": "continent/Yokohama", "relation": "continent", "subject": "Yokohama", "target": "Europe"}
+{"answer": "Asia", "base": "Sapporo is on the continent of", "id": "continent/Sapporo", "relation": "continent", "subject": "Sapporo", "target": "Europe"}
+{"answer": "Asia", "base": "Himeji is on the continent of", "id": "continent/Himeji", "relation": "continent", "subject": "Himeji", "target": "Europe"}
+{"answer": "Asia", "base": "Nagasaki is on the continent of", "id": "continent/Nagasaki", "relation": "continent", "subject": "Nagasaki", "target": "Africa"}
+{"answer": "Asia", "base": "Busan is on the continent of", "id": "continent/Busan", "relation": "continent", "subject": "Busan", "target": "Europe"}
+{"answer": "Asia", "base": "Suwon is on the continent of", "id": "continent/Suwon", "relation": "continent", "subject": "Suwon", "target": "Europe"}
+{"answer": "Asia", "base": "Gyeongju is on the continent of", "id": "continent/Gyeongju", "relation": "continent", "subject": "Gyeongju", "target": "Africa"}
+{"answer": "Asia", "base": "Agra is on the continent of", "id": "continent/Agra", "relation": "continent", "subject": "Agra", "target": "Europe"}
+{"answer": "Asia", "base": "Mumbai is on the continent of", "id": "continent/Mumbai", "relation": "continent", "subject": "Mumbai", "target": "Europe"}
+{"answer": "Asia", "base": "Jaipur is on the continent of", "id": "continent/Jaipur", "relation": "continent", "subject": "Jaipur", "target": "Africa"}
+{"answer": "Asia", "base": "Hyderabad is on the continent of", "id": "continent/Hyderabad", "relation": "continent", "subject": "Hyderabad", "target": "Europe"}
+{"answer": "Asia", "base": "Amritsar is on the continent of", "id": "continent/Amritsar", "relation": "continent", "subject": "Amritsar", "target": "Africa"}
+{"answer": "Asia", "base": "Chennai is on the continent of", "id": "continent/Chennai", "relation": "continent", "subject": "Chennai", "target": "Europe"}
+{"answer": "Asia", "base": "Chandigarh is on the continent of", "id": "continent/Chandigarh", "relation": "continent", "subject": "Chandigarh", "target": "Africa"}
+{"answer": "Asia", "base": "Bengaluru is on the continent of", "id": "continent/Bengaluru", "relation": "continent", "subject": "Bengaluru", "target": "Africa"}
+{"answer": "Asia", "base": "Mysuru is on the continent of", "id": "continent/Mysuru", "relation": "continent", "subject": "Mysuru", "target": "Africa"}
+{"answer": "Asia", "base": "Kolkata is on the continent of", "id": "continent/Kolkata", "relation": "continent", "subject": "Kolkata", "target": "Europe"}
+{"answer": "Asia", "base": "Lahore is on the continent of", "id": "continent/Lahore", "relation": "continent", "subject": "Lahore", "target": "Europe"}
+{"answer": "Asia", "base": "Karachi is on the continent of", "id": "continent/Karachi", "relation": "continent", "subject": "Karachi", "target": "Europe"}
+{"answer": "Asia", "base": "Dubai is on the continent of", "id": "continent/Dubai", "relation": "continent", "subject": "Dubai", "target": "Africa"}
+{"answer": "Asia", "base": "Jeddah is on the continent of", "id": "continent/Jeddah", "relation": "continent", "subject": "Jeddah", "target": "Europe"}
+{"answer": "Asia", "base": "Mecca is on the continent of", "id": "continent/Mecca", "relation": "continent", "subject": "Mecca", "target": "Europe"}
+{"answer": "Asia", "base": "Medina is on the continent of", "id": "continent/Medina", "relation": "continent", "subject": "Medina", "target": "Africa"}
+{"answer": "Asia", "base": "Isfahan is on the continent of", "id": "continent/Isfahan", "relation": "continent", "subject": "Isfahan", "target": "Europe"}
+{"answer": "Asia", "base": "Shiraz is on the continent of", "id": "continent/Shiraz", "relation": "continent", "subject": "Shiraz", "target": "Europe"}
+{"answer": "Asia", "base": "Mashhad is on the continent of", "id": "continent/Mashhad", "relation": "continent", "subject": "Mashhad", "target": "Africa"}
+{"answer": "Asia", "base": "Kandy is on the continent of", "id": "continent/Kandy", "relation": "continent", "subject": "Kandy", "target": "Africa"}
+{"answer": "Asia", "base": "Yangon is on the continent of", "id": "continent/Yangon", "relation": "continent", "subject": "Yangon", "target": "Europe"}
+{"answer": "Asia", "base": "Chiang Mai is on the continent of", "id": "continent/Chiang Mai", "relation": "continent", "subject": "Chiang Mai", "target": "Africa"}
+{"answer": "Asia", "base": "Huế is on the continent of", "id": "continent/Huế", "relation": "continent", "subject": "Huế", "target": "Africa"}
+{"answer": "Asia", "base": "Ho Chi Minh City is on the continent of", "id": "continent/Ho Chi Minh City", "relation": "continent", "subject": "Ho Chi Minh City", "target": "Africa"}
+{"answer": "Africa", "base": "Alexandria is on the continent of", "id": "continent/Alexandria", "relation": "continent", "subject": "Alexandria", "target": "Europe"}
+{"answer": "Africa", "base": "Luxor is on the continent of", "id": "continent/Luxor", "relation": "continent", "subject": "Luxor", "target": "Europe"}
+{"answer": "Africa", "base": "Aswan is on the continent of", "id": "continent/Aswan", "relation": "continent", "subject": "Aswan", "target": "Europe"}
+{"answer": "Africa", "base": "Giza is on the continent of", "id": "continent/Giza", "relation": "continent", "subject": "Giza", "target": "Europe"}
+{"answer": "Africa", "base": "Marrakesh is on the continent of", "id": "continent/Marrakesh", "relation": "continent", "subject": "Marrakesh", "target": "Asia"}
+{"answer": "Africa", "base": "Casablanca is on the continent of", "id": "continent/Casablanca", "relation": "continent", "subject": "Casablanca", "target": "Europe"}
+{"answer": "Africa", "base": "Fez is on the continent of", "id": "continent/Fez", "relation": "continent", "subject": "Fez", "target": "Europe"}
+{"answer": "Africa", "base": "Tangier is on the continent of", "id": "continent/Tangier", "relation": "continent", "subject": "Tangier", "target": "Asia"}
+{"answer": "Africa", "base": "Cape Town is on the continent of", "id": "continent/Cape Town", "relation": "continent", "subject": "Cape Town", "target": "Asia"}
+{"answer": "Africa", "base": "Johannesburg is on the continent of", "id": "continent/Johannesburg", "relation": "continent", "subject": "Johannesburg", "target": "Asia"}
+{"answer": "Africa", "base": "Durban is on the continent of", "id": "continent/Durban", "relation": "continent", "subject": "Durban", "target": "Europe"}
+{"answer": "Africa", "base": "Pretoria is on the continent of", "id": "continent/Pretoria", "relation": "continent", "subject": "Pretoria", "target": "Europe"}
+{"answer": "Africa", "base": "Mombasa is on the continent of", "id": "continent/Mombasa", "relation": "continent", "subject": "Mombasa", "target": "Asia"}
+{"answer": "Africa", "base": "Kumasi is on the continent of", "id": "continent/Kumasi", "relation": "continent", "subject": "Kumasi", "target": "Europe"}
+{"answer": "Africa", "base": "Lagos is on the continent of", "id": "continent/Lagos", "relation": "continent", "subject": "Lagos", "target": "Asia"}
+{"answer": "Tokyo", "base": "Sony Group is headquartered in the city of", "id": "headquarters/Sony Group", "relation": "headquarters", "subject": "Sony Group", "target": "Paris"}
+{"answer": "Kyoto", "base": "Nintendo is headquartered in the city of", "id": "headquarters/Nintendo", "relation": "headquarters", "subject": "Nintendo", "target": "Chicago"}
+{"answer": "Tokyo", "base": "Konami Group is headquartered in the city of", "id": "headquarters/Konami Group", "relation": "headquarters", "subject": "Konami Group", "target": "Cambridge"}
+{"answer": "Tokyo", "base": "Square Enix is headquartered in the city of", "id": "headquarters/Square Enix", "relation": "headquarters", "subject": "Square Enix", "target": "Cambridge"}
+{"answer": "Tokyo", "base": "Sega is headquartered in the city of", "id": "headquarters/Sega", "relation": "headquarters", "subject": "Sega", "target": "Paris"}
+{"answer": "Tokyo", "base": "Canon is headquartered in the city of", "id": "headquarters/Canon", "relation": "headquarters", "subject": "Canon", "target": "Rome"}
+{"answer": "Tokyo", "base": "Nikon is headquartered in the city of", "id": "headquarters/Nikon", "relation": "headquarters", "subject": "Nikon", "target": "Rome"}
+{"answer": "Hiroshima", "base": "Mazda is headquartered in the city of", "id": "headquarters/Mazda", "relation": "headquarters", "subject": "Mazda", "target": "Stockholm"}
+{"answer": "Tokyo", "base": "Subaru Corporation is headquartered in the city of", "id": "headquarters/Subaru Corporation", "relation": "headquarters", "subject": "Subaru Corporation", "target": "Basel"}
+{"answer": "Tokyo", "base": "Shiseido is headquartered in the city of", "id": "headquarters/Shiseido", "relation": "headquarters", "subject": "Shiseido", "target": "Dublin"}
+{"answer": "Tokyo", "base": "Rakuten Group is headquartered in the city of", "id": "headquarters/Rakuten Group", "relation": "headquarters", "subject": "Rakuten Group", "target": "Cambridge"}
+{"answer": "Paris", "base": "LVMH is headquartered in the city of", "id": "headquarters/LVMH", "relation": "headquarters", "subject": "LVMH", "target": "Frankfurt"}
+{"answer": "Paris", "base": "Hermès is headquartered in the city of", "id": "headquarters/Hermès", "relation": "headquarters", "subject": "Hermès", "target": "Basel"}
+{"answer": "Paris", "base": "Kering is headquartered in the city of", "id": "headquarters/Kering", "relation": "headquarters", "subject": "Kering", "target": "Rome"}
+{"answer": "Paris", "base": "Pernod Ricard is headquartered in the city of", "id": "headquarters/Pernod Ricard", "relation": "headquarters", "subject": "Pernod Ricard", "target": "Atlanta"}
+{"answer": "Paris", "base": "Danone is headquartered in the city of", "id": "headquarters/Danone", "relation": "headquarters", "subject": "Danone", "target": "Milan"}
+{"answer": "Paris", "base": "BNP Paribas is headquartered in the city of", "id": "headquarters/BNP Paribas", "relation": "headquarters", "subject": "BNP Paribas", "target": "Atlanta"}
+{"answer": "Stockholm", "base": "Spotify is headquartered in the city of", "id": "headquarters/Spotify", "relation": "headquarters", "subject": "Spotify", "target": "Tokyo"}
+{"answer": "Stockholm", "base": "Ericsson is headquartered in the city of", "id": "headquarters/Ericsson", "relation": "headquarters", "subject": "Ericsson", "target": "London"}
+{"answer": "Stockholm", "base": "SEB is headquartered in the city of", "id": "headquarters/SEB", "relation": "headquarters", "subject": "SEB", "target": "Rome"}
+{"answer": "Copenhagen", "base": "Carlsberg Group is headquartered in the city of", "id": "headquarters/Carlsberg Group", "relation": "headquarters", "subject": "Carlsberg Group", "target": "Cambridge"}
+{"answer": "Copenhagen", "base": "Maersk is headquartered in the city of", "id": "headquarters/Maersk", "relation": "headquarters", "subject": "Maersk", "target": "Tokyo"}
+{"answer": "Munich", "base": "BMW is headquartered in the city of", "id": "headquarters/BMW", "relation": "headquarters", "subject": "BMW", "target": "London"}
+{"answer": "Munich", "base": "Allianz is headquartered in the city of", "id": "headquarters/Allianz", "relation": "headquarters", "subject": "Allianz", "target": "Dallas"}
+{"answer": "Frankfurt", "base": "Deutsche Bank is headquartered in the city of", "id": "headquarters/Deutsche Bank", "relation": "headquarters", "subject": "Deutsche Bank", "target": "Chicago"}
+{"answer": "Amsterdam", "base": "ING Group is headquartered in the city of", "id": "headquarters/ING Group", "relation": "headquarters", "subject": "ING Group", "target": "Rome"}
+{"answer": "Amsterdam", "base": "Heineken is headquartered in the city of", "id": "headquarters/Heineken", "relation": "headquarters", "subject": "Heineken", "target": "Paris"}
+{"answer": "Milan", "base": "Prada is headquartered in the city of", "id": "headquarters/Prada", "relation": "headquarters", "subject": "Prada", "target": "Kyoto"}
+{"answer": "Rome", "base": "Eni is headquartered in the city of", "id": "headquarters/Eni", "relation": "headquarters", "subject": "Eni", "target": "Amsterdam"}
+{"answer": "Rome", "base": "Enel is headquartered in the city of", "id": "headquarters/Enel", "relation": "headquarters", "subject": "Enel", "target": "Paris"}
+{"answer": "Madrid", "base": "Telefónica is headquartered in the city of", "id": "headquarters/Telefónica", "relation": "headquarters", "subject": "Telefónica", "target": "Copenhagen"}
+{"answer": "London", "base": "Barclays is headquartered in the city of", "id": "headquarters/Barclays", "relation": "headquarters", "subject": "Barclays", "target": "Paris"}
+{"answer": "London", "base": "Diageo is headquartered in the city of", "id": "headquarters/Diageo", "relation": "headquarters", "subject": "Diageo", "target": "Stockholm"}
+{"answer": "London", "base": "Burberry is headquartered in the city of", "id": "headquarters/Burberry", "relation": "headquarters", "subject": "Burberry", "target": "Rome"}
+{"answer": "Cambridge", "base": "AstraZeneca is headquartered in the city of", "id": "headquarters/AstraZeneca", "relation": "headquarters", "subject": "AstraZeneca", "target": "Copenhagen"}
+{"answer": "London", "base": "Unilever is headquartered in the city of", "id": "headquarters/Unilever", "relation": "headquarters", "subject": "Unilever", "target": "Seattle"}
+{"answer": "Dublin", "base": "Ryanair is headquartered in the city of", "id": "headquarters/Ryanair", "relation": "headquarters", "subject": "Ryanair", "target": "London"}
+{"answer": "Basel", "base": "Roche Holding is headquartered in the city of", "id": "headquarters/Roche Holding", "relation": "headquarters", "subject": "Roche Holding", "target": "Dublin"}
+{"answer": "Basel", "base": "Novartis is headquartered in the city of", "id": "headquarters/Novartis", "relation": "headquarters", "subject": "Novartis", "target": "London"}
+{"answer": "Geneva", "base": "Rolex is headquartered in the city of", "id": "headquarters/Rolex", "relation": "headquarters", "subject": "Rolex", "target": "London"}
+{"answer": "Dubai", "base": "Emirates is headquartered in the city of", "id": "headquarters/Emirates", "relation": "headquarters", "subject": "Emirates", "target": "Paris"}
+{"answer": "Singapore", "base": "Singapore Airlines is headquartered in the city of", "id": "headquarters/Singapore Airlines", "relation": "headquarters", "subject": "Singapore Airlines", "target": "Dallas"}
+{"answer": "Montreal", "base": "Air Canada is headquartered in the city of", "id": "headquarters/Air Canada", "relation": "headquarters", "subject": "Air Canada", "target": "Milan"}
+{"answer": "Atlanta", "base": "Delta Air Lines is headquartered in the city of", "id": "headquarters/Delta Air Lines", "relation": "headquarters", "subject": "Delta Air Lines", "target": "Stockholm"}
+{"answer": "Chicago", "base": "United Airlines is headquartered in the city of", "id": "headquarters/United Airlines", "relation": "headquarters", "subject": "United Airlines", "target": "Tokyo"}
+{"answer": "Dallas", "base": "Southwest Airlines is headquartered in the city of", "id": "headquarters/Southwest Airlines", "relation": "headquarters", "subject": "Southwest Airlines", "target": "Tokyo"}
+{"answer": "Atlanta", "base": "Coca-Cola Company is headquartered in the city of", "id": "headquarters/Coca-Cola Company", "relation": "headquarters", "subject": "Coca-Cola Company", "target": "Paris"}
+{"answer": "Memphis", "base": "FedEx is headquartered in the city of", "id": "headquarters/FedEx", "relation": "headquarters", "subject": "FedEx", "target": "Seattle"}
+{"answer": "Chicago", "base": "McDonald's is headquartered in the city of", "id": "headquarters/McDonald's", "relation": "headquarters", "subject": "McDonald's", "target": "Paris"}
+{"answer": "Seattle", "base": "Starbucks is headquartered in the city of", "id": "headquarters/Starbucks", "relation": "headquarters", "subject": "Starbucks", "target": "Hiroshima"}

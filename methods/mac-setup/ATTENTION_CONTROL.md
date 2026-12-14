@@ -1,0 +1,7 @@
+# MPS attention control
+
+On the initial replay Ouro and Qwen met the archived completion thresholds. The direct FP16 recurrent Llama worker matched 5/88 at each requested 00zv depth. The same weights and layer sequence use grouped-query SDPA with 32 query heads, eight key/value heads and width 64. Kaggle explicitly disabled reduced-precision math SDPA reductions. The CUDA flag in the archived adapter does not configure Metal.
+
+Before a corrected model run, `attention_check.py` compared fixed tensors against CPU FP32 math. Direct MPS FP16 SDPA differed by 3.67 to 4.75 at lengths 20 and 28. FP32 SDPA on the identical MPS tensors followed by the original FP16 output cast differed by less than 0.001. Repeating key/value heads explicitly retained the original error. The CPU probe does not establish how many model completions this explains.
+
+Keep all three direct precision attempts for a failed checkpoint. As an implementation control, rerun failed sibling comparisons with FP16 weights, original prompt batches and GPU initialization, explicitly widening the queries, keys and values only for SDPA on MPS. Select this configuration only if it passes every existing comparison for that model. Record it separately in the audit. The same verified accumulator is available for the native smoke checks. Keep the original model precision, prompt set, output comparison and 95% threshold. This addendum predates model inference using the corrected attention implementation.

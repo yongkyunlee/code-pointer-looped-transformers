@@ -1,0 +1,42 @@
+{
+  "url": "https://www.kaggle.com/code/noninertial/moeut-depth?scriptVersionId=374610709",
+  "version": 1,
+  "private": true,
+  "accelerator": "GPU T4 x2",
+  "preregistration_commit": "e880429039e340905a87ca9e8f6cb595f8a5bdf3",
+  "notebook_commit": "73f44de9a01e4b6939bfc76bd1b8048600bd2f23",
+  "verified_events": [
+    "Finished gate 244M exit 0",
+    "Finished gate 1040M exit 0",
+    "Starting main 244M on T4 0",
+    "Starting main 1040M on T4 1",
+    "Finished main 244M exit 0",
+    "Finished main 1040M exit 0"
+  ],
+  "scriptVersionId": 374610709,
+  "status": "successful",
+  "full_runtime_seconds": 8184.1,
+  "notebook_hours": 2.2733611111111114,
+  "allocated_device_hours": 4.546722222222223,
+  "in_notebook_hours": 2.267955894470215,
+  "in_notebook_allocated_device_hours": 4.53591178894043,
+  "version_log": "kaggle-v1-log.txt",
+  "attempts": [
+    {
+      "version": 1,
+      "scriptVersionId": 374610709,
+      "url": "https://www.kaggle.com/code/noninertial/moeut-depth?scriptVersionId=374610709",
+      "accelerator": "GPU T4 x2",
+      "status": "successful",
+      "full_runtime_seconds": 8184.1,
+      "notebook_hours": 2.2733611111111114,
+      "allocated_device_hours": 4.546722222222223,
+      "in_notebook_hours": 2.267955894470215,
+      "in_notebook_allocated_device_hours": 4.53591178894043,
+      "version_log": "kaggle-v1-log.txt"
+    }
+  ],
+  "archive": "moeut-depth-results.zip",
+  "archive_sha256": "57ff6f6fadbf1cd83c6dcf502359527bb57c423befe29a71245ee76e20e01f94",
+  "archive_sha256_matches_version_log": true
+}

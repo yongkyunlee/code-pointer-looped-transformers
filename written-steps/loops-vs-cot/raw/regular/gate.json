@@ -1,0 +1,1 @@
+{"model": "regular", "stage": "gate", "dtype": "torch.float16", "parity": {"max_error": 0.0, "native_top": 73188, "manual_top": 73188, "elements_outside": 0, "pass": true}, "seconds": 4.673390626907349}

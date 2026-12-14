@@ -1,0 +1,351 @@
+{
+  "archive_sha256": "b8c26992fc526af1b7ea9fdfdac93b3d9e83d2b72f62320553f0cf990f4f53db",
+  "source_archives": {
+    "w4": "6a6fb992127f6bd865ee088c15c1e4a3de40a47d703170102da395794ca3ecd8",
+    "zv": "a1c95d7a8b4e3a9ac2ed74c29f9a80b6131d371a2ff3112b4e1af053dc37bc42"
+  },
+  "checkpoints": {
+    "regular": "004e96ace360c1a37c08f4555227136e845087b3",
+    "llama4": "c466903f9ab35d827438d6a3fffcca95c47a5c1e"
+  },
+  "rows": 21976,
+  "run": {
+    "cards": [
+      "Tesla T4",
+      "Tesla T4"
+    ],
+    "exit_codes": {
+      "last2": 0,
+      "last6": 0,
+      "llama4": 0,
+      "middle1": 0,
+      "middle2": 0,
+      "middle6": 0
+    },
+    "gpu_assignments": {
+      "last2": 0,
+      "last6": 1,
+      "llama4": 0,
+      "middle1": 0,
+      "middle2": 1,
+      "middle6": 1
+    },
+    "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+    "seconds": 1621.6222501510001,
+    "source_sha256": {
+      "PREREGISTRATION.md": "266b3a84ddbbfbd91ed96cb1f5a136d142baeb3748e53914e16762f3be3027de",
+      "corpus.jsonl": "fa74443d57433f5951b181526adf25b4c28009abe7443a7384c08ea700039725",
+      "design.py": "3023e63a847b5413ebd1fdcc7cb43b30d13479855479cca0c1c4eaf681e8eac3",
+      "launch.py": "87a350d32235d2379316a99a54f8f052d580bbb8bf583175fa5cb2de22207696",
+      "layer_choice.py": "3e4b99f37f90185dc472c3772f7562a525fb030a7af7735e5631da04f4c8ac4f",
+      "mcleish.py": "e94e1da935d2a8de0c089c5849139d66f535468d510b33c1cf34addde3a18b24",
+      "prompts.jsonl": "c03da78669f8f3e0762ce0871470310ef163bc338839a72fa9609dc700a3f991",
+      "provenance.json": "98b2bc81be65bfcb9cf55901548e1348ad6d803ace23d8d3459dcd326e95b06f",
+      "sibling_worker.py": "c873a11124bd996ad7a4dc29676a4f238ed50bb555ba573d058400f6743285c1",
+      "worker.py": "4357b327a0e1d0425cda4ee80c65117cf4130d98befc3153f5b551c07ef43401"
+    },
+    "status": "complete",
+    "versions": {
+      "accelerate": "1.10.1",
+      "huggingface-hub": "0.36.0",
+      "tokenizers": "0.21.4",
+      "torch": "2.11.0+cu130",
+      "transformers": "4.55.0"
+    }
+  },
+  "precision": {
+    "middle6": {
+      "1": {
+        "native_fp16_max_abs": 0.0,
+        "native_fp16_error_ratio": 0.0,
+        "native_fp16_top1_equal": true,
+        "cosine": 0.9999988866638949,
+        "rmse": 0.004338113309678054,
+        "max_abs": 0.023122072219848633,
+        "top1_equal": true,
+        "fp16_top_id": 220,
+        "fp32_top_id": 220
+      },
+      "2": {
+        "native_fp16_max_abs": 0.0,
+        "native_fp16_error_ratio": 0.0,
+        "native_fp16_top1_equal": true
+      },
+      "128": {
+        "native_fp16_max_abs": 0.0,
+        "native_fp16_error_ratio": 0.0,
+        "native_fp16_top1_equal": true,
+        "cosine": 0.9996998712561705,
+        "rmse": 0.04237473778717652,
+        "max_abs": 0.20959770679473877,
+        "top1_equal": true,
+        "fp16_top_id": 75124,
+        "fp32_top_id": 75124,
+        "fp16_top_digit": 7,
+        "fp32_top_digit": 7
+      }
+    },
+    "last2": {
+      "1": {
+        "native_fp16_max_abs": 0.0,
+        "native_fp16_error_ratio": 0.0,
+        "native_fp16_top1_equal": true,
+        "cosine": 0.9999988866638949,
+        "rmse": 0.004338113309678054,
+        "max_abs": 0.023122072219848633,
+        "top1_equal": true,
+        "fp16_top_id": 220,
+        "fp32_top_id": 220
+      },
+      "2": {
+        "native_fp16_max_abs": 0.00390625,
+        "native_fp16_error_ratio": 0.1183431952662722,
+        "native_fp16_top1_equal": true
+      },
+      "382": {
+        "native_fp16_max_abs": 0.0,
+        "native_fp16_error_ratio": 0.0,
+        "native_fp16_top1_equal": true,
+        "cosine": 0.9997010320923866,
+        "rmse": 0.08272914404527365,
+        "max_abs": 0.489185094833374,
+        "top1_equal": true,
+        "fp16_top_id": 3226,
+        "fp32_top_id": 3226,
+        "fp16_top_digit": 0,
+        "fp32_top_digit": 0
+      }
+    },
+    "last6": {
+      "1": {
+        "native_fp16_max_abs": 0.0,
+        "native_fp16_error_ratio": 0.0,
+        "native_fp16_top1_equal": true,
+        "cosine": 0.9999988866638949,
+        "rmse": 0.004338113309678054,
+        "max_abs": 0.023122072219848633,
+        "top1_equal": true,
+        "fp16_top_id": 220,
+        "fp32_top_id": 220
+      },
+      "2": {
+        "native_fp16_max_abs": 0.0,
+        "native_fp16_error_ratio": 0.0,
+        "native_fp16_top1_equal": true
+      },
+      "128": {
+        "native_fp16_max_abs": 0.0,
+        "native_fp16_error_ratio": 0.0,
+        "native_fp16_top1_equal": true,
+        "cosine": 0.9997914893678876,
+        "rmse": 0.03487838470772951,
+        "max_abs": 0.21093988418579102,
+        "top1_equal": true,
+        "fp16_top_id": 62644,
+        "fp32_top_id": 62644,
+        "fp16_top_digit": 0,
+        "fp32_top_digit": 0
+      }
+    },
+    "middle1": {
+      "1": {
+        "native_fp16_max_abs": 0.0,
+        "native_fp16_error_ratio": 0.0,
+        "native_fp16_top1_equal": true,
+        "cosine": 0.9999988866638949,
+        "rmse": 0.004338113309678054,
+        "max_abs": 0.023122072219848633,
+        "top1_equal": true,
+        "fp16_top_id": 220,
+        "fp32_top_id": 220
+      },
+      "2": {
+        "native_fp16_max_abs": 0.0,
+        "native_fp16_error_ratio": 0.0,
+        "native_fp16_top1_equal": true
+      },
+      "763": {
+        "native_fp16_max_abs": 0.00390625,
+        "native_fp16_error_ratio": 0.11695906432748537,
+        "native_fp16_top1_equal": true,
+        "cosine": 0.9982823454287354,
+        "rmse": 0.10632408599757619,
+        "max_abs": 0.7322220802307129,
+        "top1_equal": true,
+        "fp16_top_id": 1473,
+        "fp32_top_id": 1473,
+        "fp16_top_digit": 4,
+        "fp32_top_digit": 4
+      }
+    },
+    "middle2": {
+      "1": {
+        "native_fp16_max_abs": 0.0,
+        "native_fp16_error_ratio": 0.0,
+        "native_fp16_top1_equal": true,
+        "cosine": 0.9999988866638949,
+        "rmse": 0.004338113309678054,
+        "max_abs": 0.023122072219848633,
+        "top1_equal": true,
+        "fp16_top_id": 220,
+        "fp32_top_id": 220
+      },
+      "2": {
+        "native_fp16_max_abs": 0.0,
+        "native_fp16_error_ratio": 0.0,
+        "native_fp16_top1_equal": true
+      },
+      "382": {
+        "native_fp16_max_abs": 0.0,
+        "native_fp16_error_ratio": 0.0,
+        "native_fp16_top1_equal": true,
+        "cosine": 0.9991742585702622,
+        "rmse": 0.07181962053503851,
+        "max_abs": 0.4564504623413086,
+        "top1_equal": true,
+        "fp16_top_id": 2860,
+        "fp32_top_id": 2860,
+        "fp16_top_digit": 2,
+        "fp32_top_digit": 2
+      }
+    },
+    "llama4": {
+      "1": {
+        "native_fp16_max_abs": 0.00390625,
+        "native_fp16_error_ratio": 0.1183431952662722,
+        "native_fp16_top1_equal": true
+      },
+      "4": {
+        "native_fp16_max_abs": 0.00390625,
+        "native_fp16_error_ratio": 0.11798017932987256,
+        "native_fp16_top1_equal": true,
+        "cosine": 0.9999990626477985,
+        "rmse": 0.0031713139912415474,
+        "max_abs": 0.02032417058944702,
+        "top1_equal": true,
+        "fp16_top_id": 220,
+        "fp32_top_id": 220
+      },
+      "128": {
+        "native_fp16_max_abs": 0.00390625,
+        "native_fp16_error_ratio": 0.1183431952662722,
+        "native_fp16_top1_equal": true,
+        "cosine": 0.9999992951689679,
+        "rmse": 0.0027632994867479205,
+        "max_abs": 0.017731308937072754,
+        "top1_equal": true,
+        "fp16_top_id": 220,
+        "fp32_top_id": 220,
+        "fp16_top_digit": 8,
+        "fp32_top_digit": 8
+      }
+    }
+  },
+  "france": [
+    {
+      "rule": "middle6",
+      "depth": 8,
+      "added_calls": 42,
+      "completion": " Nice. If you want to do the",
+      "correct": false,
+      "parsed": "nice"
+    },
+    {
+      "rule": "middle6",
+      "depth": 128,
+      "added_calls": 762,
+      "completion": "ly van van van van van van van",
+      "correct": false,
+      "parsed": "ly"
+    },
+    {
+      "rule": "last2",
+      "depth": 8,
+      "added_calls": 14,
+      "completion": "aker Qftyftyots safety638",
+      "correct": false,
+      "parsed": "aker"
+    },
+    {
+      "rule": "last2",
+      "depth": 128,
+      "added_calls": 254,
+      "completion": "0fty Examplefracfrac Examplefracfrac",
+      "correct": false,
+      "parsed": "0fty"
+    },
+    {
+      "rule": "last6",
+      "depth": 8,
+      "added_calls": 42,
+      "completion": "uckabusots275000",
+      "correct": false,
+      "parsed": "uckabusots275000"
+    },
+    {
+      "rule": "last6",
+      "depth": 128,
+      "added_calls": 762,
+      "completion": " nearestftyftyftyftyftyfrac and",
+      "correct": false,
+      "parsed": "nearestftyftyftyftyftyfrac"
+    },
+    {
+      "rule": "middle1",
+      "depth": 8,
+      "added_calls": 7,
+      "completion": " not generally called \"rix meaning meaning meaning",
+      "correct": false,
+      "parsed": "not"
+    },
+    {
+      "rule": "middle1",
+      "depth": 128,
+      "added_calls": 127,
+      "completion": "assume iterate",
+      "correct": false,
+      "parsed": "assume"
+    },
+    {
+      "rule": "middle2",
+      "depth": 8,
+      "added_calls": 14,
+      "completion": " \\(       ",
+      "correct": false,
+      "parsed": null
+    },
+    {
+      "rule": "middle2",
+      "depth": 128,
+      "added_calls": 254,
+      "completion": " acronym stands meaning meansliter acronym acronym acronym",
+      "correct": false,
+      "parsed": "acronym"
+    },
+    {
+      "rule": "llama4",
+      "depth": 8,
+      "added_calls": 42,
+      "completion": " Paris. The capital of Spain is Madrid",
+      "correct": true,
+      "parsed": "paris"
+    },
+    {
+      "rule": "llama4",
+      "depth": 128,
+      "added_calls": 762,
+      "completion": " Paris. The capital of Spain is Madrid",
+      "correct": true,
+      "parsed": "paris"
+    }
+  ],
+  "decision": {
+    "middle6": "ruled out",
+    "last2": "ruled out",
+    "last6": "ruled out",
+    "middle1": "ruled out",
+    "middle2": "ruled out"
+  },
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 20261122
+}

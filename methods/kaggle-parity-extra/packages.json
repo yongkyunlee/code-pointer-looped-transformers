@@ -1,0 +1,54 @@
+{
+  "huginn": [
+    "accelerate==1.16.0",
+    "einops==0.8.2",
+    "huggingface-hub==0.36.2",
+    "ninja==1.13.2",
+    "numpy==2.5.5",
+    "packaging==26.4",
+    "protobuf==7.36.2",
+    "safetensors==0.8.0",
+    "sentencepiece==0.2.3",
+    "tokenizers==0.21.4",
+    "torch==2.11.0",
+    "transformers==4.55.0"
+  ],
+  "nanbeige": [
+    "accelerate==1.16.0",
+    "huggingface-hub==0.36.2",
+    "numpy==2.5.5",
+    "packaging==26.4",
+    "protobuf==7.36.2",
+    "safetensors==0.8.0",
+    "sentencepiece==0.2.3",
+    "tokenizers==0.20.3",
+    "torch==2.11.0",
+    "transformers==4.45.1"
+  ],
+  "parcae": [
+    "accelerate==1.16.0",
+    "einops==0.8.2",
+    "huggingface-hub==0.36.2",
+    "ninja==1.13.2",
+    "numpy==2.5.5",
+    "packaging==26.4",
+    "parcae-lm @ git+https://github.com/SandyResearch/parcae.git@0425c34129553f10484b9be38036ce8e9b121d09#subdirectory=parcae_lm",
+    "protobuf==7.36.2",
+    "safetensors==0.8.0",
+    "sentencepiece==0.2.3",
+    "tokenizers==0.21.4",
+    "torch==2.11.0",
+    "transformers==4.55.0"
+  ],
+  "dory": [
+    "accelerate==1.16.0",
+    "huggingface-hub==2.4.0",
+    "numpy==2.5.5",
+    "packaging==26.4",
+    "safetensors==0.8.0",
+    "sentencepiece==0.2.3",
+    "tokenizers==0.23.3",
+    "torch==2.11.0",
+    "transformers==5.24.1"
+  ]
+}

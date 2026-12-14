@@ -1,0 +1,801 @@
+model,id,block,edits,clean_word,typo,gold,first_pass,first_loop,wrong_word_first_pass,clean_tokens,typo_tokens,same_last_token,clean_answers,typo_answers
+ouro,t000,0,1,hammer,hamemr,Yes,48,2,,1,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t001,0,1,potato,potaot,No,85,4,48,1,3,False,Yes No Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t002,1,2,carrot,crot,Yes,48,2,,1,2,False,Yes No Yes Yes Yes Yes Yes Yes,Yes No Yes Yes No No No Yes
+ouro,t003,1,2,peach,pahc,No,48,2,,1,3,False,Yes No No No No No No No,No No No No No No No No
+ouro,t004,2,3,violin,vioolinnn,Yes,,,,1,4,False,Yes Yes Yes Yes Yes Yes Yes Yes,No No No No Yes Yes Yes Yes
+ouro,t005,2,3,lizard,lvard,No,,,,1,3,False,Yes No No No No No No No,Yes No No No No Yes Yes Yes
+ouro,t006,3,1,pliers,plers,Yes,2,1,,2,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t007,3,1,ferret,feret,No,,,,2,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t008,4,2,turnip,utrnipn,Yes,48,2,48,2,4,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t009,4,2,stool,stowlo,No,48,2,48,1,3,False,Yes No No No Yes No Yes Yes,Yes No Yes Yes Yes Yes Yes Yes
+ouro,t010,5,3,violin,viil,Yes,,,,1,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,No Yes Yes Yes Yes Yes Yes Yes
+ouro,t011,5,3,jacket,akce,No,,,,1,2,False,No Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t012,6,1,sweater,sewater,Yes,,,,2,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,No Yes Yes Yes Yes Yes Yes Yes
+ouro,t013,6,1,desk,des,No,9,1,,1,1,False,No Yes Yes Yes Yes Yes No No,No Yes Yes Yes Yes Yes Yes Yes
+ouro,t014,7,2,ferret,fere,Yes,,,,2,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t015,7,2,sofa,sfoya,No,97,5,,2,2,False,Yes Yes No No Yes Yes Yes Yes,Yes No No No Yes Yes Yes Yes
+ouro,t016,8,3,truck,fctrcuk,Yes,,,,1,4,False,Yes Yes Yes Yes Yes Yes Yes Yes,No No Yes Yes Yes Yes Yes Yes
+ouro,t017,8,3,flute,sflt,No,,,,1,3,False,No No No No No No No No,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t018,9,1,lemon,elmon,Yes,,,,1,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes No Yes Yes Yes Yes Yes Yes
+ouro,t019,9,1,flute,lfute,No,93,4,,1,3,False,Yes No No No No No No No,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t020,10,2,sofa,saf,Yes,,,,2,1,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes No
+ouro,t021,10,2,mitten,mttne,No,48,2,48,2,3,False,Yes No No No No No No No,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t022,11,3,wrench,enrch,Yes,,,,1,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t023,11,3,blouse,bule,No,,,,2,2,False,No Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t024,12,1,carrot,crarot,Yes,,,,1,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes No Yes Yes Yes Yes Yes
+ouro,t025,12,1,clarinet,clarinte,No,,,,2,3,False,Yes No No No No No No No,Yes Yes No No No No No Yes
+ouro,t026,13,2,clarinet,cainet,Yes,,,,2,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t027,13,2,mallet,amlle,No,48,2,,2,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t028,14,3,jacket,jctkebt,Yes,,,,1,4,False,Yes Yes Yes Yes Yes Yes Yes Yes,No Yes Yes Yes No Yes Yes Yes
+ouro,t029,14,3,peach,paeca,No,,,,1,2,False,No No No No No No No No,No Yes Yes No No No No No
+ouro,t030,15,1,turtle,turtlce,Yes,38,2,,1,4,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t031,15,1,desk,dehsk,No,,,,1,3,False,Yes No No No Yes Yes Yes Yes,No No Yes Yes Yes Yes Yes Yes
+ouro,t032,16,2,canoe,cnaeo,Yes,,,48,1,3,False,Yes Yes Yes No Yes Yes Yes Yes,No No No No Yes Yes Yes Yes
+ouro,t033,16,2,pigeon,ipgefon,No,48,2,,1,4,False,No No No No No No No No,No No No No Yes Yes Yes Yes
+ouro,t034,17,3,peach,pseayhc,Yes,,,48,1,4,False,Yes Yes Yes Yes Yes Yes Yes Yes,No No Yes Yes Yes Yes Yes Yes
+ouro,t035,17,3,stool,tsolou,No,,,,1,3,False,No Yes No No No No No No,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t036,18,1,dresser,dersser,Yes,,,48,2,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes No Yes Yes Yes Yes Yes Yes
+ouro,t037,18,1,turtle,urtle,No,87,4,,1,2,False,Yes No Yes Yes Yes Yes Yes Yes,Yes No No No No No No No
+ouro,t038,19,2,mallet,yallet,Yes,1,1,48,2,3,True,No Yes Yes Yes Yes Yes Yes Yes,No Yes Yes Yes Yes Yes Yes Yes
+ouro,t039,19,2,mitten,mitmen,No,48,2,48,2,2,False,No Yes Yes Yes Yes Yes Yes Yes,No Yes Yes Yes Yes Yes Yes Yes
+ouro,t040,20,3,potato,pottay,Yes,,,,1,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,No Yes Yes Yes Yes Yes Yes Yes
+ouro,t041,20,3,hammer,rhamevr,No,,,,1,3,False,No Yes No No No No No No,No Yes Yes Yes Yes Yes Yes Yes
+ouro,t042,21,1,violin,volin,Yes,,,,1,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t043,21,1,radish,adish,No,1,1,,2,2,True,Yes Yes No No No No No No,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t044,22,2,scarf,scafre,Yes,,,,2,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes No Yes Yes Yes Yes Yes Yes
+ouro,t045,22,2,violin,voln,No,,,,1,2,False,Yes No No No No No Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t046,23,3,turtle,urten,Yes,,,,1,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,No No Yes Yes Yes Yes Yes Yes
+ouro,t047,23,3,clarinet,acrinte,No,,,,2,3,False,No Yes No No No No No No,No No Yes Yes Yes Yes Yes Yes
+ouro,t048,24,1,truck,turck,Yes,,,,1,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,No No Yes No Yes Yes Yes Yes
+ouro,t049,24,1,peach,ppeach,No,6,1,,1,3,False,No No No No No No No No,Yes No No No No No No No
+ouro,t050,25,2,banana,baanva,Yes,,,,1,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t051,25,2,scarf,scftarf,No,,,,2,3,False,Yes No No No No No No No,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t052,26,3,table,tlab,Yes,,,,1,2,False,No Yes Yes Yes Yes Yes Yes Yes,No Yes Yes Yes Yes Yes Yes Yes
+ouro,t053,26,3,lemon,flmeno,No,,,48,1,3,False,No No No No No No No No,No No No Yes Yes No No No
+ouro,t054,27,1,mallet,mllet,Yes,1,1,,2,2,True,No Yes Yes Yes Yes Yes Yes Yes,No Yes Yes Yes Yes Yes Yes Yes
+ouro,t055,27,1,turtle,tutle,No,,,,1,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,No Yes Yes Yes Yes Yes Yes Yes
+ouro,t056,28,2,radish,radist,Yes,,,,2,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t057,28,2,taxi,tajxci,No,,,,1,4,False,Yes Yes Yes No Yes No No No,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t058,29,3,banjo,ajbo,Yes,,,,2,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t059,29,3,lizard,lcqiazrd,No,,,,1,5,False,Yes No No No No No No No,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t060,30,1,jacket,jackt,Yes,,,,1,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,No No Yes No No No No No
+ouro,t061,30,1,hammer,hnammer,No,38,2,,1,3,False,No No No No No No No No,Yes Yes No No No No No No
+ouro,t062,31,2,rabbit,arbbiti,Yes,,,,1,4,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t063,31,2,desk,deksq,No,,,,1,3,False,Yes Yes No No No Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t064,32,3,truck,tckuk,Yes,48,2,,1,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t065,32,3,scarf,csra,No,,,48,2,2,False,No No No No No No No No,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t066,33,1,banana,bananka,Yes,,,,1,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes No No Yes Yes Yes Yes
+ouro,t067,33,1,truck,trcuk,No,,,,1,3,False,Yes Yes Yes Yes Yes No No No,No No Yes No No No No No
+ouro,t068,34,2,stool,xsool,Yes,48,2,,1,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes No No
+ouro,t069,34,2,trumpet,rutmpet,No,,,48,1,3,False,Yes No Yes Yes No Yes No No,Yes Yes Yes Yes Yes No No No
+ouro,t070,35,3,pliers,plixe,Yes,,,,2,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t071,35,3,scarf,csafrft,No,,,,2,4,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t072,36,1,radish,raidsh,Yes,,,,2,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,No No Yes Yes Yes Yes Yes Yes
+ouro,t073,36,1,peach,peacgh,No,,,,1,2,False,No Yes No No No No No No,No No Yes Yes Yes Yes Yes Yes
+ouro,t074,37,2,clarinet,clarwint,Yes,,,48,2,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t075,37,2,stool,sotorl,No,48,2,,1,3,False,Yes No No No Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t076,38,3,blouse,bozunse,Yes,,,,2,4,False,No Yes Yes Yes Yes Yes Yes Yes,No Yes Yes Yes Yes Yes Yes Yes
+ouro,t077,38,3,carrot,fcaort,No,,,,1,3,False,No Yes Yes No No No No No,No Yes Yes Yes Yes Yes Yes Yes
+ouro,t078,39,1,turtle,turtleo,Yes,48,2,48,1,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t079,39,1,scooter,cscooter,No,1,1,48,2,4,True,Yes Yes Yes Yes Yes Yes No No,Yes Yes Yes No Yes Yes Yes Yes
+ouro,t080,40,2,canoe,acoe,Yes,,,,1,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes No Yes Yes Yes Yes Yes Yes
+ouro,t081,40,2,sofa,osaf,No,,,,2,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes No Yes Yes Yes Yes Yes Yes
+ouro,t082,41,3,melon,meolgnc,Yes,,,,2,4,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t083,41,3,sofa,soaaft,No,,,,2,3,False,Yes Yes Yes No No No No No,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t084,42,1,desk,edesk,Yes,,,,1,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,No No Yes Yes Yes Yes Yes Yes
+ouro,t085,42,1,sweater,shweater,No,1,1,,2,3,True,No No No No No No No No,No No No No No No No No
+ouro,t086,43,2,wrench,rwencth,Yes,,,,1,4,False,Yes Yes Yes Yes Yes Yes Yes Yes,No No Yes Yes Yes Yes Yes Yes
+ouro,t087,43,2,trumpet,ptrgumpet,No,,,,1,5,False,No No Yes Yes Yes Yes Yes Yes,No No Yes Yes Yes Yes Yes Yes
+ouro,t088,44,3,potato,potjoa,Yes,,,,1,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,No No Yes Yes Yes Yes Yes Yes
+ouro,t089,44,3,lemon,emovni,No,,,,1,3,False,Yes Yes No No No No No No,No No Yes Yes Yes Yes Yes Yes
+ouro,t090,45,1,banjo,bajo,Yes,72,3,72,2,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t091,45,1,taxi,txi,No,72,3,72,1,2,False,No Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t092,46,2,mitten,mittnec,Yes,48,2,,2,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,No No Yes Yes Yes Yes Yes Yes
+ouro,t093,46,2,clarinet,larinyet,No,,,48,2,4,False,No Yes Yes Yes Yes No No No,No No Yes Yes Yes Yes Yes Yes
+ouro,t094,47,3,ferret,fperetr,Yes,,,,2,4,False,No Yes Yes Yes Yes Yes Yes Yes,No No No No No No No No
+ouro,t095,47,3,canoe,cazoen,No,,,,1,3,False,No No No No No No No No,No No No No No Yes Yes Yes
+ouro,t096,48,1,wagon,wagoln,Yes,,,,1,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes No Yes Yes Yes Yes Yes
+ouro,t097,48,1,radish,kradish,No,1,1,,2,3,True,Yes Yes No No No Yes Yes Yes,Yes Yes No No Yes Yes Yes Yes
+ouro,t098,49,2,banana,bnan,Yes,86,4,,1,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes No Yes Yes Yes Yes Yes Yes
+ouro,t099,49,2,trumpet,rtumpt,No,72,3,,1,3,False,Yes No No No No No No No,Yes No Yes Yes Yes Yes Yes Yes
+ouro,t100,50,3,stool,fsto,Yes,48,2,48,1,3,False,No Yes Yes Yes Yes Yes Yes Yes,No Yes Yes Yes Yes Yes Yes Yes
+ouro,t101,50,3,carrot,craarto,No,48,2,48,1,3,False,No Yes No No No No No No,No Yes Yes Yes Yes Yes Yes Yes
+ouro,t102,51,1,pliers,liers,Yes,72,3,,2,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes No No Yes Yes Yes Yes Yes
+ouro,t103,51,1,trumpet,tumpet,No,38,2,,1,3,False,Yes Yes No No Yes Yes Yes Yes,Yes No No Yes Yes Yes Yes Yes
+ouro,t104,52,2,potato,mpottao,Yes,,,,1,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,No No Yes Yes Yes Yes Yes Yes
+ouro,t105,52,2,hammer,ahmmver,No,48,2,,1,3,False,Yes No No No No No No No,No No Yes Yes Yes Yes Yes Yes
+ouro,t106,53,3,flute,ue,Yes,,,,1,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes No Yes Yes Yes Yes Yes Yes
+ouro,t107,53,3,potato,psoao,No,,,,1,3,False,Yes No No No No No No No,Yes No Yes Yes Yes Yes Yes Yes
+ouro,t108,54,1,mitten,mtiten,Yes,48,2,,2,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t109,54,1,potato,potat,No,27,2,,1,2,False,Yes No No No No No No No,Yes No No No No No No No
+ouro,t110,55,2,pigeon,igeo,Yes,48,2,,1,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t111,55,2,flute,efltue,No,,,48,1,4,False,Yes No No No No Yes Yes Yes,No Yes No No Yes Yes Yes Yes
+ouro,t112,56,3,scooter,osoetr,Yes,,,48,2,4,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t113,56,3,mitten,nmtien,No,48,2,,2,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t114,57,1,lemon,lefmon,Yes,,,,1,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t115,57,1,dresser,dresserg,No,,,,2,2,False,Yes Yes No No No No No No,Yes No Yes No No No No No
+ouro,t116,58,2,table,atbe,Yes,48,2,,1,2,False,No Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t117,58,2,clarinet,colrainet,No,,,48,2,3,False,No Yes Yes Yes Yes Yes Yes Yes,No Yes Yes Yes Yes Yes Yes Yes
+ouro,t118,59,3,pliers,phlienrse,Yes,,,,2,5,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes No No No Yes Yes Yes Yes
+ouro,t119,59,3,trumpet,tmrpt,No,,,,1,3,False,Yes No No No No No No Yes,Yes No No No Yes Yes Yes Yes
+ouro,t120,60,1,celery,ceery,Yes,,,,1,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes No Yes Yes Yes No Yes Yes
+ouro,t121,60,1,pliers,pleirs,No,87,4,,2,2,False,Yes No No No No Yes Yes Yes,Yes Yes Yes Yes No No No No
+ouro,t122,61,2,violin,fvioin,Yes,,,48,1,4,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes No No No Yes Yes
+ouro,t123,61,2,mitten,mitntn,No,48,2,,2,3,False,Yes Yes No No No No No No,Yes Yes Yes No No Yes No Yes
+ouro,t124,62,3,sweater,weyaterb,Yes,,,,2,4,False,No Yes Yes Yes Yes Yes Yes Yes,No No Yes Yes Yes Yes Yes Yes
+ouro,t125,62,3,wagon,pgaon,No,,,,1,3,False,No No Yes Yes Yes No Yes Yes,No No Yes Yes Yes Yes Yes Yes
+ouro,t126,63,1,ferret,ferredt,Yes,48,2,,2,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t127,63,1,taxi,atxi,No,48,2,48,1,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t128,64,2,canoe,atcnoe,Yes,,,,1,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes No No No Yes Yes Yes
+ouro,t129,64,2,mallet,amlwlet,No,1,1,,2,4,True,Yes Yes No No No No No No,Yes Yes Yes No Yes Yes Yes Yes
+ouro,t130,65,3,banana,aaan,Yes,,,,1,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t131,65,3,truck,rtc,No,,,,1,2,False,Yes Yes Yes Yes No No No No,No No Yes Yes No No No No
+ouro,t132,66,1,dresser,dreser,Yes,1,1,,2,3,True,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t133,66,1,wagon,awgon,No,,,,1,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t134,67,2,mallet,marlle,Yes,,,,2,3,False,No Yes Yes Yes Yes Yes Yes Yes,No No Yes Yes Yes Yes Yes Yes
+ouro,t135,67,2,celery,ceelyr,No,,,,1,3,False,No No Yes Yes No Yes Yes Yes,No Yes Yes Yes Yes Yes Yes Yes
+ouro,t136,68,3,turnip,tnrp,Yes,,,,2,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t137,68,3,mango,zagno,No,,,,1,3,False,Yes No No No No No No No,Yes No No No Yes No No No
+ouro,t138,69,1,banjo,banoj,Yes,,,,2,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,No Yes No Yes Yes Yes Yes Yes
+ouro,t139,69,1,banana,banaan,No,,,,1,3,False,Yes No No No No No No No,No Yes No No No No No No
+ouro,t140,70,2,mitten,mttenk,Yes,48,2,,2,3,False,No Yes Yes Yes Yes Yes Yes Yes,No No Yes Yes Yes Yes Yes Yes
+ouro,t141,70,2,radish,radihus,No,48,2,48,2,2,False,No No No No No No No Yes,No Yes Yes Yes Yes Yes Yes Yes
+ouro,t142,71,3,ferret,fekrqrte,Yes,,,,2,5,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t143,71,3,carrot,carrruo,No,,,94,1,4,False,Yes No No No No No No No,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t144,72,1,taxi,tqaxi,Yes,,,,1,4,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes No Yes Yes Yes Yes Yes
+ouro,t145,72,1,mallet,malelt,No,,,,2,2,False,Yes No No No No No No No,Yes No Yes No Yes Yes Yes Yes
+ouro,t146,73,2,peach,qpaech,Yes,,,,1,4,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t147,73,2,clarinet,cluainet,No,,,,2,4,False,No Yes No No No No No No,No Yes Yes Yes Yes Yes Yes Yes
+ouro,t148,74,3,stool,tsahool,Yes,,,,1,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes No No No Yes No No No
+ouro,t149,74,3,trumpet,trumtep,No,,,48,1,4,False,Yes No No No No No No No,Yes No Yes No No No No No
+ouro,t150,75,1,pliers,pleiers,Yes,1,1,,2,2,True,Yes Yes Yes Yes Yes Yes Yes Yes,No No Yes Yes Yes Yes Yes Yes
+ouro,t151,75,1,mango,amngo,No,,,,1,3,False,No Yes No No Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t152,76,2,turnip,truni,Yes,24,1,,2,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t153,76,2,peach,pecagh,No,,,,1,3,False,Yes Yes No No No No No No,Yes No No No Yes No No No
+ouro,t154,77,3,clarinet,clrnieyt,Yes,48,2,,2,4,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes No No Yes Yes No Yes
+ouro,t155,77,3,banana,nbaanaq,No,,,,1,4,False,Yes No No No No No No No,Yes No Yes Yes Yes Yes Yes Yes
+ouro,t156,78,1,sweater,wseater,Yes,1,1,,2,3,True,Yes Yes Yes Yes Yes Yes Yes Yes,No No Yes Yes Yes Yes Yes Yes
+ouro,t157,78,1,turtle,turatle,No,187,8,,1,3,False,No No No No No No No No,No No Yes Yes Yes No No No
+ouro,t158,79,2,pigeon,picgepon,Yes,48,2,,1,4,False,Yes Yes Yes Yes Yes Yes Yes Yes,No No Yes Yes Yes Yes Yes Yes
+ouro,t159,79,2,truck,turmck,No,,,48,1,3,False,Yes No No Yes Yes Yes Yes Yes,No No No Yes Yes Yes Yes Yes
+ouro,t160,80,3,scooter,cooe,Yes,,,,2,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes No No Yes Yes Yes Yes No
+ouro,t161,80,3,lizard,lrd,No,,,,1,2,False,Yes No No No No No No No,Yes Yes Yes Yes Yes Yes No Yes
+ouro,t162,81,1,lemon,lemno,Yes,,,,1,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t163,81,1,celery,celeyr,No,,,,1,3,False,Yes Yes No No No No No No,Yes No Yes Yes Yes Yes Yes Yes
+ouro,t164,82,2,dresser,dnrseser,Yes,1,1,,2,5,True,Yes Yes Yes Yes Yes Yes Yes Yes,No Yes No No No No No Yes
+ouro,t165,82,2,wagon,wdagn,No,,,24,1,3,False,Yes No Yes Yes Yes Yes Yes Yes,Yes No No No No No No No
+ouro,t166,83,3,wrench,wehc,Yes,24,1,,1,2,False,No Yes Yes Yes Yes Yes Yes Yes,No No Yes Yes Yes Yes Yes Yes
+ouro,t167,83,3,violin,ovlinf,No,,,,1,3,False,No No Yes Yes Yes Yes Yes Yes,No No Yes Yes Yes Yes Yes Yes
+ouro,t168,84,1,potato,potaato,Yes,27,2,48,1,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t169,84,1,turtle,turtole,No,72,3,24,1,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes No No
+ouro,t170,85,2,flute,xflutve,Yes,,,48,1,4,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t171,85,2,turtle,vturle,No,48,2,,1,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t172,86,3,scarf,sr,Yes,,,,2,1,False,No Yes Yes Yes Yes Yes Yes Yes,No No Yes Yes Yes Yes Yes Yes
+ouro,t173,86,3,turnip,tuipz,No,,,,2,3,False,No No Yes No No No No No,No No Yes Yes Yes Yes Yes Yes
+ouro,t174,87,1,pigeon,pieon,Yes,,,72,1,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes No No No Yes Yes Yes
+ouro,t175,87,1,banjo,anjo,No,1,1,,2,2,True,Yes No No No No Yes Yes Yes,Yes Yes No No No Yes Yes Yes
+ouro,t176,88,2,scooter,ocsooter,Yes,,,,2,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes No Yes Yes Yes Yes Yes
+ouro,t177,88,2,rabbit,rtabbi,No,,,,1,3,False,Yes Yes No No No No No No,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t178,89,3,lemon,emoc,Yes,,,,1,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes No No No No No No Yes
+ouro,t179,89,3,mitten,tmauitten,No,1,1,,2,4,True,Yes No No No No No No No,Yes No Yes Yes Yes Yes Yes Yes
+ouro,t180,90,1,table,tableb,Yes,24,1,,1,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t181,90,1,melon,meoln,No,,,,2,2,False,Yes No No No No No No No,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t182,91,2,mallet,malelot,Yes,,,,2,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,No Yes Yes Yes Yes Yes Yes Yes
+ouro,t183,91,2,lemon,lemwlon,No,,,24,1,3,False,Yes Yes No No No Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t184,92,3,radish,rahs,Yes,,,,2,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t185,92,3,desk,myesk,No,,,,1,3,False,Yes Yes Yes Yes Yes Yes No Yes,Yes No Yes Yes Yes Yes Yes Yes
+ouro,t186,93,1,banjo,banhjo,Yes,1,1,,2,3,True,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes No No Yes Yes Yes Yes
+ouro,t187,93,1,sweater,sweate,No,,,,2,2,False,Yes No No No No No No Yes,Yes No No No No No No Yes
+ouro,t188,94,2,sweater,setaer,Yes,,,,2,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t189,94,2,mango,mnangok,No,,,,1,4,False,Yes No No No No No No No,Yes Yes No No No No No No
+ouro,t190,95,3,turtle,utmle,Yes,,,,1,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,No Yes Yes Yes Yes Yes Yes Yes
+ouro,t191,95,3,wrench,iwrenjh,No,,,,1,5,False,No No No No No No No No,No Yes Yes Yes Yes Yes Yes Yes
+ouro,t192,96,1,wagon,waogn,Yes,,,,1,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t193,96,1,flute,hflute,No,14,1,,1,3,False,Yes No No No No No No No,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t194,97,2,mango,magon,Yes,,,,1,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t195,97,2,table,ablwe,No,48,2,,1,3,False,Yes Yes Yes No No No No No,Yes Yes Yes Yes Yes Yes No No
+ouro,t196,98,3,desk,dvskd,Yes,,,,1,4,False,No Yes Yes Yes Yes Yes Yes Yes,No Yes No No Yes Yes Yes Yes
+ouro,t197,98,3,truck,truczkao,No,,,,1,4,False,No Yes Yes Yes Yes Yes Yes Yes,No Yes No No Yes Yes Yes Yes
+ouro,t198,99,1,mallet,mallte,Yes,,,,2,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes No No No Yes Yes No No
+ouro,t199,99,1,rabbit,yrabbit,No,14,1,,1,3,False,Yes No No No No No No No,Yes No Yes No Yes Yes Yes Yes
+ouro,t200,100,2,potato,poto,Yes,,,,1,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes No Yes Yes Yes Yes
+ouro,t201,100,2,lemon,pelmon,No,,,,1,2,False,Yes Yes No No No No No No,Yes No Yes No Yes Yes Yes Yes
+ouro,t202,101,3,clarinet,claliret,Yes,,,,2,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t203,101,3,ferret,fenrrbe,No,,,,2,3,False,Yes Yes No No No No No No,Yes Yes No Yes Yes Yes Yes Yes
+ouro,t204,102,1,jacket,jiacket,Yes,64,3,87,1,4,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t205,102,1,stool,stolo,No,,,,1,2,False,Yes No No No No No No Yes,Yes No Yes Yes No No No No
+ouro,t206,103,2,rabbit,rbbt,Yes,,,,1,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes No No No No No Yes
+ouro,t207,103,2,wagon,awon,No,,,,1,2,False,Yes Yes No No No Yes No No,No Yes No No No No No No
+ouro,t208,104,3,canoe,acn,Yes,,,,1,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes No No No No No
+ouro,t209,104,3,violin,ovliin,No,,,,1,3,False,Yes Yes No No No No No No,Yes No No No Yes Yes No No
+ouro,t210,105,1,mango,manguo,Yes,87,4,48,1,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,No Yes Yes Yes Yes Yes Yes Yes
+ouro,t211,105,1,turtle,tubrtle,No,48,2,,1,3,False,Yes Yes Yes Yes No No Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t212,106,2,stool,svtol,Yes,,,,1,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes No Yes Yes No No No
+ouro,t213,106,2,scooter,socoster,No,,,,2,3,False,Yes No No No No No No No,Yes No No No No No No No
+ouro,t214,107,3,wrench,iwrneknch,Yes,,,,1,5,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t215,107,3,banana,aantna,No,,,,1,3,False,Yes Yes No No No Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t216,108,1,potato,pottao,Yes,,,,1,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes No Yes Yes Yes Yes Yes Yes
+ouro,t217,108,1,wrench,wprench,No,,,,1,3,False,Yes No No No No No No No,Yes No Yes Yes Yes Yes Yes Yes
+ouro,t218,109,2,clarinet,clarhinte,Yes,,,,2,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t219,109,2,mallet,malole,No,,,,2,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes No Yes Yes Yes Yes Yes
+ouro,t220,110,3,mitten,mitetj,Yes,48,2,,2,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t221,110,3,flute,fjulet,No,,,,1,3,False,Yes No No No No No No No,No No Yes Yes Yes No No No
+ouro,t222,111,1,ferret,erret,Yes,1,1,,2,2,True,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t223,111,1,violin,viloin,No,,,,1,3,False,Yes No No No Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t224,112,2,scooter,cootr,Yes,,,,2,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes No No Yes Yes Yes Yes
+ouro,t225,112,2,violin,ivolinq,No,,,24,1,3,False,Yes No No No No Yes Yes Yes,No No No Yes Yes Yes Yes Yes
+ouro,t226,113,3,peach,eperaych,Yes,,,,1,4,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t227,113,3,wrench,wwrehc,No,,,,1,3,False,Yes No Yes No No No No No,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t228,114,1,dresser,resser,Yes,,,,2,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,No Yes Yes Yes Yes Yes No No
+ouro,t229,114,1,chisel,jchisel,No,1,1,,2,4,True,No No No No No No No No,Yes No Yes No Yes No No No
+ouro,t230,115,2,wrench,rwenqch,Yes,,,48,1,4,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes No Yes Yes Yes Yes Yes Yes
+ouro,t231,115,2,stool,sutol,No,,,,1,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t232,116,3,turnip,rtungip,Yes,1,1,,2,3,True,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t233,116,3,wrench,wercnhj,No,,,24,1,5,False,Yes No No No No No No No,Yes Yes No Yes Yes Yes Yes Yes
+ouro,t234,117,1,clarinet,larinet,Yes,1,1,,2,3,True,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t235,117,1,scooter,scootere,No,,,,2,2,False,Yes No No No No No No Yes,Yes No No No No Yes Yes Yes
+ouro,t236,118,2,jacket,acekt,Yes,,,,1,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,No No No Yes Yes No Yes Yes
+ouro,t237,118,2,taxi,tauix,No,,,,1,2,False,No No Yes Yes Yes Yes Yes Yes,No No No Yes Yes Yes No No
+ouro,t238,119,3,turtle,urlqte,Yes,,,,1,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t239,119,3,scooter,cloter,No,1,1,,2,2,True,Yes Yes Yes Yes No No No No,Yes Yes Yes No No No No No
+ouro,t240,120,1,taxi,taix,Yes,,,,1,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes No Yes Yes Yes Yes Yes Yes
+ouro,t241,120,1,potato,ptato,No,38,2,,1,2,False,Yes No No No No No No No,Yes No No No No No No No
+ouro,t242,121,2,melon,mleodn,Yes,48,2,48,2,4,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t243,121,2,hammer,nahmmer,No,48,2,48,1,4,False,Yes Yes Yes Yes Yes No No No,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t244,122,3,desk,dedksx,Yes,,,48,1,3,False,No Yes Yes Yes Yes Yes Yes Yes,No Yes Yes Yes Yes Yes Yes Yes
+ouro,t245,122,3,jacket,jaelkt,No,,,,1,3,False,No Yes Yes Yes Yes Yes No No,No Yes Yes Yes Yes Yes Yes Yes
+ouro,t246,123,1,chisel,hcisel,Yes,1,1,,2,4,True,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t247,123,1,mango,mnago,No,,,,1,3,False,Yes No Yes Yes Yes Yes Yes Yes,Yes No Yes Yes Yes Yes Yes Yes
+ouro,t248,124,2,carrot,cgarort,Yes,,,,1,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t249,124,2,mango,mnao,No,,,,1,3,False,Yes No No No No No No No,Yes No Yes Yes Yes Yes Yes Yes
+ouro,t250,125,3,banjo,bjnop,Yes,,,,2,4,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t251,125,3,turnip,tldunrip,No,,,,2,4,False,No No No No No No No No,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t252,126,1,jacket,jaket,Yes,,,,1,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t253,126,1,pliers,plirs,No,96,4,,2,2,False,Yes No No No No No No No,Yes No No No No No No Yes
+ouro,t254,127,2,turtle,tulre,Yes,,,,1,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes No No Yes No Yes No Yes
+ouro,t255,127,2,dresser,drlessepr,No,,,,2,4,False,No No No No No No No No,No No Yes Yes Yes Yes Yes Yes
+ouro,t256,128,3,truck,txck,Yes,,,,1,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t257,128,3,sofa,fs,No,,,,2,1,False,Yes No No No No No No No,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t258,129,1,melon,emlon,Yes,,,,2,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t259,129,1,radish,radis,No,,,,2,2,False,Yes Yes No No No No No No,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t260,130,2,dresser,druesserj,Yes,,,,2,4,False,Yes Yes Yes Yes Yes Yes Yes Yes,No No Yes Yes Yes Yes Yes Yes
+ouro,t261,130,2,flute,fluetd,No,,,,1,3,False,No No No No No No No No,No Yes Yes Yes Yes Yes Yes Yes
+ouro,t262,131,3,mallet,allkfet,Yes,,,,2,3,False,No Yes Yes Yes Yes Yes Yes Yes,No No Yes Yes Yes Yes Yes Yes
+ouro,t263,131,3,jacket,cnjaket,No,,,,1,5,False,No No No Yes Yes Yes Yes Yes,No No Yes Yes Yes Yes Yes Yes
+ouro,t264,132,1,celery,celrey,Yes,,,,1,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,No No Yes Yes Yes Yes Yes Yes
+ouro,t265,132,1,trumpet,trumept,No,,,72,1,3,False,No No No No No No No No,Yes No Yes Yes Yes Yes Yes Yes
+ouro,t266,133,2,flute,futev,Yes,,,,1,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t267,133,2,mango,malgno,No,,,,1,3,False,Yes No No No No No No No,Yes No No No No No Yes Yes
+ouro,t268,134,3,sweater,swnneaterg,Yes,,,,2,5,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes No No Yes Yes No Yes Yes
+ouro,t269,134,3,carrot,cjaort,No,,,,1,3,False,Yes No No No No No No No,Yes No No No No No No No
+ouro,t270,135,1,ferret,ferre,Yes,,,,2,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t271,135,1,stool,stol,No,,,,1,2,False,Yes Yes No No No No No No,Yes Yes No No No Yes Yes Yes
+ouro,t272,136,2,wagon,wano,Yes,,,,1,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,No Yes Yes Yes Yes Yes Yes Yes
+ouro,t273,136,2,flute,sfluet,No,,,,1,3,False,No Yes Yes No No Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t274,137,3,mango,mnaoe,Yes,,,48,1,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes No No No No No
+ouro,t275,137,3,mitten,mteen,No,48,2,,2,2,False,Yes Yes No No No No No No,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t276,138,1,stool,stpool,Yes,,,,1,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,No Yes Yes Yes Yes Yes Yes Yes
+ouro,t277,138,1,scooter,scoote,No,,,,2,3,False,No No No No Yes No No No,No No Yes Yes Yes No No No
+ouro,t278,139,2,hammer,ahmme,Yes,,,48,1,3,False,No Yes Yes Yes Yes Yes Yes Yes,Yes No Yes Yes Yes Yes Yes Yes
+ouro,t279,139,2,pigeon,pgen,No,,,,1,2,False,No No No Yes Yes Yes Yes Yes,No No Yes Yes Yes Yes Yes Yes
+ouro,t280,140,3,celery,ecleny,Yes,,,24,1,4,False,Yes Yes Yes Yes Yes Yes Yes Yes,No No Yes Yes Yes Yes Yes Yes
+ouro,t281,140,3,mallet,maleltox,No,,,,2,3,False,No No No No Yes Yes Yes Yes,No No Yes No Yes Yes Yes Yes
+ouro,t282,141,1,trumpet,turmpet,Yes,,,96,1,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes No No No No No No No
+ouro,t283,141,1,chisel,chise,No,,,,2,2,False,Yes No No No No No No No,Yes No No No No No No No
+ouro,t284,142,2,mitten,ittn,Yes,48,2,,2,2,False,No Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t285,142,2,pliers,liesr,No,,,48,2,2,False,No Yes Yes No No No No No,No Yes Yes Yes Yes Yes Yes Yes
+ouro,t286,143,3,lizard,lzinrd,Yes,,,,1,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t287,143,3,dresser,drsgmeser,No,1,1,,2,4,True,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t288,144,1,canoe,canoen,Yes,,,48,1,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes No Yes Yes Yes Yes Yes
+ouro,t289,144,1,turnip,tunip,No,1,1,,2,2,True,Yes No No No No No No No,Yes Yes No Yes Yes Yes Yes Yes
+ouro,t290,145,2,melon,mlen,Yes,,,,2,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t291,145,2,pigeon,pxigleon,No,48,2,1,1,5,False,Yes No No No No No No No,Yes Yes Yes No Yes No No No
+ouro,t292,146,3,stool,sstoowsl,Yes,48,2,,1,5,False,No Yes No Yes Yes Yes Yes No,No Yes Yes Yes Yes Yes Yes Yes
+ouro,t293,146,3,lemon,lumno,No,,,48,1,3,False,No Yes Yes No No No No No,No Yes Yes Yes Yes Yes Yes Yes
+ouro,t294,147,1,pliers,npliers,Yes,1,1,,2,3,True,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t295,147,1,melon,melo,No,14,1,72,2,2,False,No Yes No No Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t296,148,2,celery,cnelesry,Yes,,,48,1,4,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t297,148,2,clarinet,calirnet,No,48,2,,2,3,False,Yes No No No No No No No,Yes No Yes Yes Yes Yes Yes Yes
+ouro,t298,149,3,trumpet,trupdmte,Yes,48,2,,1,4,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t299,149,3,peach,ejah,No,,,48,1,2,False,Yes Yes No No No No No No,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t300,150,1,scarf,sacrf,Yes,1,1,,2,2,True,No Yes Yes Yes Yes Yes Yes Yes,No No Yes Yes Yes No No No
+ouro,t301,150,1,peach,paech,No,,,,1,3,False,No No Yes No No No No No,No No Yes Yes Yes Yes No No
+ouro,t302,151,2,turtle,trulte,Yes,,,,1,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t303,151,2,jacket,jcekt,No,,,,1,3,False,Yes Yes No No Yes Yes Yes Yes,No Yes Yes Yes Yes Yes Yes Yes
+ouro,t304,152,3,truck,ru,Yes,,,,1,1,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t305,152,3,banjo,anjt,No,72,3,,2,3,False,No Yes No No Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t306,153,1,lemon,lemn,Yes,,,,1,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t307,153,1,turtle,turtled,No,26,2,,1,3,False,Yes Yes No No No No No No,Yes Yes No No No No No No
+ouro,t308,154,2,dresser,sresser,Yes,1,1,48,2,3,True,Yes Yes Yes Yes Yes Yes Yes Yes,No Yes Yes Yes Yes Yes Yes No
+ouro,t309,154,2,pigeon,pixgaeon,No,48,2,,1,4,False,Yes No No No No No No No,No No Yes Yes Yes No No No
+ouro,t310,155,3,mallet,tmalllt,Yes,24,1,,2,3,False,No Yes Yes Yes Yes Yes Yes Yes,No No Yes Yes Yes Yes Yes Yes
+ouro,t311,155,3,desk,dkesn,No,,,24,1,3,False,No No Yes Yes Yes Yes Yes Yes,No No Yes Yes Yes Yes Yes Yes
+ouro,t312,156,1,radish,radsh,Yes,,,,2,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t313,156,1,trumpet,truxmpet,No,,,,1,4,False,Yes No Yes No No Yes Yes Yes,Yes No Yes Yes Yes Yes Yes Yes
+ouro,t314,157,2,trumpet,trzumet,Yes,,,,1,4,False,No Yes Yes Yes Yes Yes Yes Yes,No No No Yes Yes Yes Yes Yes
+ouro,t315,157,2,sweater,seaetr,No,,,,2,3,False,No No No No No No No No,No No Yes Yes Yes Yes Yes Yes
+ouro,t316,158,3,mitten,mtetpn,Yes,48,2,48,2,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,No Yes Yes Yes Yes Yes Yes Yes
+ouro,t317,158,3,pigeon,gion,No,,,72,1,2,False,Yes No No No No No No No,Yes No No No Yes No Yes Yes
+ouro,t318,159,1,turtle,trutle,Yes,,,,1,3,False,No Yes Yes Yes Yes Yes Yes Yes,No No Yes Yes Yes Yes Yes Yes
+ouro,t319,159,1,banana,bnana,No,39,2,,1,3,False,No No No No No No No No,No Yes Yes Yes Yes Yes Yes Yes
+ouro,t320,160,2,taxi,txa,Yes,134,6,,1,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t321,160,2,carrot,arot,No,,,,1,2,False,Yes Yes Yes No Yes Yes No No,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t322,161,3,melon,impeon,Yes,1,1,48,2,2,True,Yes Yes Yes Yes Yes Yes Yes Yes,Yes No No No No Yes No Yes
+ouro,t323,161,3,sweater,seaten,No,48,2,48,2,2,False,Yes No No No No No No No,Yes Yes No No Yes Yes Yes Yes
+ouro,t324,162,1,desk,dsk,Yes,,,,1,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes No Yes No No No
+ouro,t325,162,1,blouse,bluose,No,,,,2,2,False,No No No No No No No No,Yes Yes No No Yes No No No
+ouro,t326,163,2,mallet,cmalletu,Yes,,,,2,4,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t327,163,2,scarf,gzscarf,No,1,1,96,2,4,True,Yes No No Yes Yes Yes Yes Yes,Yes Yes No Yes Yes Yes Yes Yes
+ouro,t328,164,3,carrot,acdrort,Yes,,,,1,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes No Yes Yes Yes Yes Yes Yes
+ouro,t329,164,3,banana,bhnanaz,No,,,,1,3,False,Yes Yes No No No No No No,Yes No Yes Yes Yes Yes Yes Yes
+ouro,t330,165,1,flute,flte,Yes,,,48,1,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes No No No No No No No
+ouro,t331,165,1,mitten,mittenm,No,72,3,,2,3,False,Yes No No No No No No No,Yes No No No No No No No
+ouro,t332,166,2,blouse,bloeus,Yes,,,72,2,3,False,No Yes Yes Yes Yes Yes Yes Yes,No Yes Yes Yes Yes Yes Yes Yes
+ouro,t333,166,2,wrench,wrnhc,No,72,3,,1,3,False,No No Yes No No No No No,No Yes Yes Yes Yes Yes Yes Yes
+ouro,t334,167,3,rabbit,rbt,Yes,,,,1,2,False,No Yes Yes Yes Yes Yes Yes Yes,No Yes Yes Yes Yes Yes Yes Yes
+ouro,t335,167,3,banana,banwnpa,No,,,,1,3,False,No No No No No No No No,No No Yes Yes Yes Yes Yes Yes
+ouro,t336,168,1,scooter,sccooter,Yes,1,1,,2,4,True,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t337,168,1,hammer,hmamer,No,48,2,,1,3,False,No No No No No No No No,No Yes Yes Yes Yes Yes Yes Yes
+ouro,t338,169,2,mango,manwog,Yes,,,,1,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes No No
+ouro,t339,169,2,lizard,ilzaqrd,No,,,,1,4,False,Yes Yes No No No No No No,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t340,170,3,stool,tasoo,Yes,,,,1,3,False,No Yes Yes Yes Yes Yes Yes Yes,No No Yes No No No No No
+ouro,t341,170,3,turnip,durnpi,No,48,2,48,2,3,False,No No No No No No No No,No Yes Yes Yes Yes No No No
+ouro,t342,171,1,wrench,wqrench,Yes,,,48,1,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes No Yes Yes Yes Yes Yes Yes
+ouro,t343,171,1,ferret,ferrte,No,,,,2,3,False,Yes No Yes Yes No Yes No No,Yes No Yes Yes Yes Yes Yes Yes
+ouro,t344,172,2,potato,ptatbo,Yes,,,,1,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t345,172,2,flute,fltu,No,,,,1,2,False,Yes No No No No No No No,Yes Yes No No No No No No
+ouro,t346,173,3,banjo,rbnvjo,Yes,1,1,,2,4,True,Yes Yes Yes Yes Yes Yes Yes Yes,Yes No Yes No Yes Yes Yes Yes
+ouro,t347,173,3,wagon,wgino,No,,,,1,3,False,Yes No No Yes Yes Yes No No,Yes No Yes Yes Yes Yes Yes Yes
+ouro,t348,174,1,scarf,scaref,Yes,1,1,,2,2,True,No Yes Yes Yes Yes Yes Yes Yes,No No Yes Yes Yes Yes Yes Yes
+ouro,t349,174,1,radish,rdaish,No,1,1,,2,3,True,No No No No No No No No,No No Yes Yes Yes Yes Yes Yes
+ouro,t350,175,2,lizard,lkziard,Yes,,,24,1,4,False,Yes Yes Yes Yes Yes Yes Yes Yes,No No Yes Yes Yes Yes Yes Yes
+ouro,t351,175,2,table,atlbe,No,24,1,,1,3,False,No Yes Yes No Yes Yes Yes Yes,No Yes Yes Yes Yes Yes Yes Yes
+ouro,t352,176,3,truck,rc,Yes,,,,1,1,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t353,176,3,clarinet,hzclarine,No,,,,2,4,False,No No No No No No No Yes,No No Yes Yes Yes Yes Yes Yes
+ouro,t354,177,1,mango,mancgo,Yes,,,,1,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,No No Yes Yes Yes Yes Yes Yes
+ouro,t355,177,1,scarf,scazrf,No,,,,2,3,False,No No No No No No No No,No No Yes Yes Yes Yes Yes Yes
+ouro,t356,178,2,dresser,drxeqsser,Yes,1,1,48,2,5,True,No Yes Yes Yes Yes Yes Yes Yes,No Yes Yes Yes Yes Yes Yes Yes
+ouro,t357,178,2,carrot,crruot,No,,,24,1,3,False,No Yes No No No No No No,No Yes Yes Yes Yes Yes Yes Yes
+ouro,t358,179,3,chisel,hcsile,Yes,,,24,2,3,False,No Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t359,179,3,table,ablp,No,24,1,,1,2,False,Yes Yes No No Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t360,180,1,turnip,tunrip,Yes,24,1,,2,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t361,180,1,trumpet,trmupet,No,,,24,1,4,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t362,181,2,trumpet,rumpetl,Yes,,,,1,4,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t363,181,2,jacket,hjazcket,No,,,,1,5,False,No Yes No Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t364,182,3,sweater,stwaer,Yes,48,2,24,2,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,No Yes No No Yes Yes Yes Yes
+ouro,t365,182,3,table,ttabelq,No,24,1,48,1,4,False,Yes No No No Yes Yes Yes Yes,Yes Yes No Yes Yes Yes Yes Yes
+ouro,t366,183,1,ferret,ferert,Yes,,,,2,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t367,183,1,scarf,sarf,No,1,1,,2,2,True,No Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t368,184,2,canoe,cqnaoe,Yes,,,,1,4,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t369,184,2,banana,banfanwa,No,,,192,1,3,False,Yes Yes No No No Yes Yes Yes,No Yes No No Yes Yes Yes Yes
+ouro,t370,185,3,lemon,lewn,Yes,,,,1,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t371,185,3,pigeon,giieon,No,48,2,,1,3,False,Yes Yes Yes No No Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t372,186,1,stool,tsool,Yes,,,,1,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes No Yes No Yes Yes No No
+ouro,t373,186,1,wrench,rwrench,No,11,1,,1,3,False,Yes No No No No No No No,Yes No No Yes Yes Yes Yes Yes
+ouro,t374,187,2,wrench,wrnceh,Yes,,,,1,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,No No Yes Yes Yes Yes Yes Yes
+ouro,t375,187,2,table,ktale,No,,,,1,2,False,Yes Yes No Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t376,188,3,radish,adfsh,Yes,72,3,48,2,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes No Yes No No No No Yes
+ouro,t377,188,3,turtle,utrtzl,No,48,2,72,1,4,False,Yes Yes No No No No No No,Yes No Yes Yes Yes Yes Yes Yes
+ouro,t378,189,1,violin,vioiln,Yes,93,4,,1,4,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes No Yes Yes Yes Yes Yes
+ouro,t379,189,1,peach,pecah,No,,,,1,3,False,Yes No No No No No No No,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t380,190,2,scarf,ctarf,Yes,1,1,,2,3,True,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes No No
+ouro,t381,190,2,taxi,axyi,No,,,,1,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes No Yes Yes No No No
+ouro,t382,191,3,rabbit,abi,Yes,,,,1,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,No Yes Yes Yes Yes Yes Yes Yes
+ouro,t383,191,3,table,tagbvl,No,48,2,,1,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,No Yes Yes Yes Yes Yes Yes Yes
+ouro,t384,192,1,wagon,wgaon,Yes,,,,1,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes No Yes Yes Yes Yes Yes Yes
+ouro,t385,192,1,pigeon,pigoen,No,48,2,,1,2,False,Yes Yes No Yes Yes Yes Yes Yes,Yes No No No Yes Yes Yes Yes
+ouro,t386,193,2,mango,margno,Yes,,,,1,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes No
+ouro,t387,193,2,wagon,wgno,No,,,,1,3,False,Yes Yes Yes Yes No No Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t388,194,3,desk,denxk,Yes,,,,1,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t389,194,3,wrench,recnhg,No,,,,1,4,False,No No Yes Yes Yes Yes No No,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t390,195,1,chisel,chisl,Yes,,,,2,2,False,No Yes Yes Yes Yes Yes Yes Yes,No No Yes Yes Yes Yes Yes Yes
+ouro,t391,195,1,wagon,wgon,No,48,2,48,1,2,False,Yes Yes No Yes No Yes No No,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t392,196,2,carrot,crrotv,Yes,,,48,1,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,No No Yes Yes Yes Yes Yes Yes
+ouro,t393,196,2,pigeon,piegn,No,,,,1,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t394,197,3,flute,fuetb,Yes,,,48,1,3,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t395,197,3,turtle,tre,No,,,,1,1,False,Yes No No No No Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t396,198,1,sweater,sweaer,Yes,,,48,2,2,False,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes No No No No No Yes
+ouro,t397,198,1,pigeon,pigeonj,No,,,,1,2,False,Yes Yes No No No Yes No No,Yes No Yes Yes Yes No No No
+ouro,t398,199,2,ferret,reret,Yes,1,1,,2,2,True,Yes Yes Yes Yes Yes Yes Yes Yes,Yes Yes Yes Yes Yes Yes Yes Yes
+ouro,t399,199,2,lemon,llemo,No,,,192,1,3,False,Yes Yes Yes No No No No No,Yes Yes Yes Yes Yes Yes Yes Yes
+qwen,t000,0,1,hammer,hamemr,Yes,,,,1,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t001,0,1,potato,potaot,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t002,1,2,carrot,crot,Yes,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t003,1,2,peach,pahc,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t004,2,3,violin,vioolinnn,Yes,25,,,1,5,False,No Yes Yes Yes,No Yes Yes Yes
+qwen,t005,2,3,lizard,lvard,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t006,3,1,pliers,plers,Yes,1,,,2,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t007,3,1,ferret,feret,No,1,,,2,2,False,No Yes Yes No,No Yes Yes No
+qwen,t008,4,2,turnip,utrnipn,Yes,,,,2,4,False,No Yes Yes Yes,No Yes Yes No
+qwen,t009,4,2,stool,stowlo,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t010,5,3,violin,viil,Yes,,,,1,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t011,5,3,jacket,akce,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t012,6,1,sweater,sewater,Yes,,,,1,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t013,6,1,desk,des,No,,,,1,1,False,No Yes Yes No,No Yes Yes No
+qwen,t014,7,2,ferret,fere,Yes,,,,2,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t015,7,2,sofa,sfoya,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t016,8,3,truck,fctrcuk,Yes,,,,1,4,False,No Yes Yes Yes,No Yes Yes No
+qwen,t017,8,3,flute,sflt,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t018,9,1,lemon,elmon,Yes,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t019,9,1,flute,lfute,No,22,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t020,10,2,sofa,saf,Yes,,,,1,1,False,No Yes Yes Yes,No Yes Yes No
+qwen,t021,10,2,mitten,mttne,No,,,,2,3,False,No Yes Yes No,No Yes Yes No
+qwen,t022,11,3,wrench,enrch,Yes,,,,1,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t023,11,3,blouse,bule,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t024,12,1,carrot,crarot,Yes,,,,1,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t025,12,1,clarinet,clarinte,No,,,,2,2,False,No Yes Yes No,No Yes Yes No
+qwen,t026,13,2,clarinet,cainet,Yes,,,,2,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t027,13,2,mallet,amlle,No,26,,,2,3,False,No Yes Yes No,No Yes Yes No
+qwen,t028,14,3,jacket,jctkebt,Yes,,,,1,4,False,No Yes Yes Yes,No Yes Yes No
+qwen,t029,14,3,peach,paeca,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t030,15,1,turtle,turtlce,Yes,20,,,1,4,False,No Yes Yes Yes,No Yes Yes Yes
+qwen,t031,15,1,desk,dehsk,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t032,16,2,canoe,cnaeo,Yes,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t033,16,2,pigeon,ipgefon,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t034,17,3,peach,pseayhc,Yes,,,,1,4,False,No Yes Yes Yes,No Yes Yes No
+qwen,t035,17,3,stool,tsolou,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t036,18,1,dresser,dersser,Yes,,,,1,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t037,18,1,turtle,urtle,No,20,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t038,19,2,mallet,yallet,Yes,1,,,2,2,True,No Yes Yes Yes,No Yes Yes No
+qwen,t039,19,2,mitten,mitmen,No,23,,28,2,2,False,No Yes Yes No,No Yes Yes No
+qwen,t040,20,3,potato,pottay,Yes,,,,1,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t041,20,3,hammer,rhamevr,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t042,21,1,violin,volin,Yes,,,,1,2,False,No Yes Yes Yes,No Yes Yes Yes
+qwen,t043,21,1,radish,adish,No,1,,,2,2,True,No Yes Yes No,No Yes Yes No
+qwen,t044,22,2,scarf,scafre,Yes,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t045,22,2,violin,voln,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t046,23,3,turtle,urten,Yes,,,,1,2,False,No Yes Yes Yes,No Yes Yes Yes
+qwen,t047,23,3,clarinet,acrinte,No,,,,2,3,False,No Yes Yes No,No Yes Yes No
+qwen,t048,24,1,truck,turck,Yes,,,,1,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t049,24,1,peach,ppeach,No,3,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t050,25,2,banana,baanva,Yes,,,,1,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t051,25,2,scarf,scftarf,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t052,26,3,table,tlab,Yes,,,,1,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t053,26,3,lemon,flmeno,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t054,27,1,mallet,mllet,Yes,,,,2,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t055,27,1,turtle,tutle,No,4,,28,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t056,28,2,radish,radist,Yes,1,,,2,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t057,28,2,taxi,tajxci,No,,,,1,4,False,No Yes Yes No,No Yes Yes No
+qwen,t058,29,3,banjo,ajbo,Yes,,,,2,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t059,29,3,lizard,lcqiazrd,No,,,,1,4,False,No Yes Yes No,No Yes Yes No
+qwen,t060,30,1,jacket,jackt,Yes,,,,1,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t061,30,1,hammer,hnammer,No,2,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t062,31,2,rabbit,arbbiti,Yes,,,,1,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t063,31,2,desk,deksq,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t064,32,3,truck,tckuk,Yes,,,,1,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t065,32,3,scarf,csra,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t066,33,1,banana,bananka,Yes,,,,1,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t067,33,1,truck,trcuk,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t068,34,2,stool,xsool,Yes,,,,1,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t069,34,2,trumpet,rutmpet,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t070,35,3,pliers,plixe,Yes,,,,2,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t071,35,3,scarf,csafrft,No,,,,1,4,False,No Yes Yes No,No Yes Yes No
+qwen,t072,36,1,radish,raidsh,Yes,,,,2,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t073,36,1,peach,peacgh,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t074,37,2,clarinet,clarwint,Yes,,,,2,3,False,No Yes Yes Yes,No Yes Yes Yes
+qwen,t075,37,2,stool,sotorl,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t076,38,3,blouse,bozunse,Yes,,,,1,4,False,No Yes Yes Yes,No Yes Yes No
+qwen,t077,38,3,carrot,fcaort,No,,,,1,3,False,No Yes Yes No,No Yes Yes Yes
+qwen,t078,39,1,turtle,turtleo,Yes,,,,1,2,False,No Yes Yes Yes,No Yes Yes Yes
+qwen,t079,39,1,scooter,cscooter,No,7,,25,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t080,40,2,canoe,acoe,Yes,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t081,40,2,sofa,osaf,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t082,41,3,melon,meolgnc,Yes,,,,2,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t083,41,3,sofa,soaaft,No,,,,1,3,False,No Yes Yes No,No No Yes No
+qwen,t084,42,1,desk,edesk,Yes,2,,,1,2,False,No Yes Yes Yes,No Yes Yes Yes
+qwen,t085,42,1,sweater,shweater,No,6,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t086,43,2,wrench,rwencth,Yes,,,,1,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t087,43,2,trumpet,ptrgumpet,No,,,,1,4,False,No Yes Yes No,No Yes Yes No
+qwen,t088,44,3,potato,potjoa,Yes,,,,1,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t089,44,3,lemon,emovni,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t090,45,1,banjo,bajo,Yes,,,,2,1,False,No Yes Yes Yes,No Yes Yes Yes
+qwen,t091,45,1,taxi,txi,No,20,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t092,46,2,mitten,mittnec,Yes,,,,2,3,False,No Yes Yes No,No Yes Yes No
+qwen,t093,46,2,clarinet,larinyet,No,,,,2,3,False,No Yes Yes No,No Yes Yes No
+qwen,t094,47,3,ferret,fperetr,Yes,,,,2,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t095,47,3,canoe,cazoen,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t096,48,1,wagon,wagoln,Yes,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t097,48,1,radish,kradish,No,1,,,2,3,True,No Yes Yes No,No Yes Yes No
+qwen,t098,49,2,banana,bnan,Yes,,,,1,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t099,49,2,trumpet,rtumpt,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t100,50,3,stool,fsto,Yes,,,,1,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t101,50,3,carrot,craarto,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t102,51,1,pliers,liers,Yes,1,,,2,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t103,51,1,trumpet,tumpet,No,7,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t104,52,2,potato,mpottao,Yes,,,,1,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t105,52,2,hammer,ahmmver,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t106,53,3,flute,ue,Yes,,,,1,1,False,No Yes Yes Yes,No Yes Yes No
+qwen,t107,53,3,potato,psoao,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t108,54,1,mitten,mtiten,Yes,1,,,2,2,False,No Yes Yes No,No Yes Yes No
+qwen,t109,54,1,potato,potat,No,2,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t110,55,2,pigeon,igeo,Yes,,,,1,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t111,55,2,flute,efltue,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t112,56,3,scooter,osoetr,Yes,,,,1,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t113,56,3,mitten,nmtien,No,,,,2,3,False,No Yes Yes No,No Yes Yes No
+qwen,t114,57,1,lemon,lefmon,Yes,,,,1,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t115,57,1,dresser,dresserg,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t116,58,2,table,atbe,Yes,,,,1,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t117,58,2,clarinet,colrainet,No,,,,2,3,False,No Yes Yes No,No Yes Yes No
+qwen,t118,59,3,pliers,phlienrse,Yes,,,,2,4,False,No Yes Yes Yes,No Yes Yes No
+qwen,t119,59,3,trumpet,tmrpt,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t120,60,1,celery,ceery,Yes,,,,1,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t121,60,1,pliers,pleirs,No,1,,,2,2,False,No Yes Yes No,No Yes Yes No
+qwen,t122,61,2,violin,fvioin,Yes,,,,1,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t123,61,2,mitten,mitntn,No,,,,2,3,False,No Yes Yes No,No Yes Yes No
+qwen,t124,62,3,sweater,weyaterb,Yes,,,,1,4,False,No Yes Yes Yes,No Yes Yes No
+qwen,t125,62,3,wagon,pgaon,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t126,63,1,ferret,ferredt,Yes,,,,2,3,False,No Yes Yes Yes,No Yes Yes Yes
+qwen,t127,63,1,taxi,atxi,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t128,64,2,canoe,atcnoe,Yes,,,,1,4,False,No Yes Yes No,No Yes Yes No
+qwen,t129,64,2,mallet,amlwlet,No,,,,2,4,False,No Yes Yes No,No Yes Yes No
+qwen,t130,65,3,banana,aaan,Yes,,,,1,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t131,65,3,truck,rtc,No,,,,1,1,False,No Yes Yes No,No Yes Yes No
+qwen,t132,66,1,dresser,dreser,Yes,,,,1,3,False,No Yes Yes Yes,No Yes Yes Yes
+qwen,t133,66,1,wagon,awgon,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t134,67,2,mallet,marlle,Yes,,,,2,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t135,67,2,celery,ceelyr,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t136,68,3,turnip,tnrp,Yes,,,,2,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t137,68,3,mango,zagno,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t138,69,1,banjo,banoj,Yes,,,,2,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t139,69,1,banana,banaan,No,5,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t140,70,2,mitten,mttenk,Yes,,,,2,3,False,No Yes Yes No,No Yes Yes No
+qwen,t141,70,2,radish,radihus,No,,,,2,2,False,No Yes Yes No,No Yes Yes No
+qwen,t142,71,3,ferret,fekrqrte,Yes,,,,2,4,False,No Yes Yes Yes,No Yes Yes No
+qwen,t143,71,3,carrot,carrruo,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t144,72,1,taxi,tqaxi,Yes,4,,,1,3,False,No Yes Yes Yes,No Yes Yes Yes
+qwen,t145,72,1,mallet,malelt,No,,,,2,2,False,No Yes Yes No,No Yes Yes No
+qwen,t146,73,2,peach,qpaech,Yes,,,,1,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t147,73,2,clarinet,cluainet,No,,,,2,4,False,No Yes Yes No,No Yes Yes No
+qwen,t148,74,3,stool,tsahool,Yes,,,,1,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t149,74,3,trumpet,trumtep,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t150,75,1,pliers,pleiers,Yes,1,,,2,2,True,No Yes Yes Yes,No Yes Yes No
+qwen,t151,75,1,mango,amngo,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t152,76,2,turnip,truni,Yes,,,,2,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t153,76,2,peach,pecagh,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t154,77,3,clarinet,clrnieyt,Yes,,,,2,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t155,77,3,banana,nbaanaq,No,,,,1,4,False,No Yes Yes No,No Yes Yes No
+qwen,t156,78,1,sweater,wseater,Yes,,,,1,3,False,No Yes Yes Yes,No Yes Yes Yes
+qwen,t157,78,1,turtle,turatle,No,4,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t158,79,2,pigeon,picgepon,Yes,,,,1,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t159,79,2,truck,turmck,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t160,80,3,scooter,cooe,Yes,,,,1,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t161,80,3,lizard,lrd,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t162,81,1,lemon,lemno,Yes,,,,1,2,False,No No Yes Yes,No Yes Yes No
+qwen,t163,81,1,celery,celeyr,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t164,82,2,dresser,dnrseser,Yes,,,,1,4,False,No Yes Yes Yes,No Yes Yes No
+qwen,t165,82,2,wagon,wdagn,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t166,83,3,wrench,wehc,Yes,,,,1,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t167,83,3,violin,ovlinf,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t168,84,1,potato,potaato,Yes,2,,,1,3,False,No Yes Yes Yes,No Yes Yes Yes
+qwen,t169,84,1,turtle,turtole,No,19,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t170,85,2,flute,xflutve,Yes,,,,1,4,False,No Yes Yes Yes,No Yes Yes No
+qwen,t171,85,2,turtle,vturle,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t172,86,3,scarf,sr,Yes,,,,1,1,False,No Yes Yes No,No Yes Yes No
+qwen,t173,86,3,turnip,tuipz,No,,,,2,3,False,No Yes Yes No,No Yes Yes No
+qwen,t174,87,1,pigeon,pieon,Yes,,,,1,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t175,87,1,banjo,anjo,No,1,,,2,2,True,No Yes Yes No,No Yes Yes Yes
+qwen,t176,88,2,scooter,ocsooter,Yes,,,,1,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t177,88,2,rabbit,rtabbi,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t178,89,3,lemon,emoc,Yes,,,,1,1,False,No Yes Yes Yes,No Yes Yes No
+qwen,t179,89,3,mitten,tmauitten,No,1,,,2,4,True,No Yes Yes No,No Yes Yes No
+qwen,t180,90,1,table,tableb,Yes,,,,1,2,False,No Yes Yes Yes,No Yes Yes Yes
+qwen,t181,90,1,melon,meoln,No,,,,2,3,False,No Yes Yes No,No Yes Yes No
+qwen,t182,91,2,mallet,malelot,Yes,,,,2,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t183,91,2,lemon,lemwlon,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t184,92,3,radish,rahs,Yes,,,,2,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t185,92,3,desk,myesk,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t186,93,1,banjo,banhjo,Yes,1,,,2,3,True,No Yes Yes Yes,No Yes Yes No
+qwen,t187,93,1,sweater,sweate,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t188,94,2,sweater,setaer,Yes,,,,1,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t189,94,2,mango,mnangok,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t190,95,3,turtle,utmle,Yes,,,,1,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t191,95,3,wrench,iwrenjh,No,,,,1,3,False,No Yes Yes No,No Yes Yes Yes
+qwen,t192,96,1,wagon,waogn,Yes,,,,1,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t193,96,1,flute,hflute,No,3,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t194,97,2,mango,magon,Yes,,,,1,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t195,97,2,table,ablwe,No,,,,1,2,False,No No Yes No,No Yes Yes No
+qwen,t196,98,3,desk,dvskd,Yes,,,,1,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t197,98,3,truck,truczkao,No,26,,,1,4,False,No Yes Yes No,No Yes Yes No
+qwen,t198,99,1,mallet,mallte,Yes,,,,2,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t199,99,1,rabbit,yrabbit,No,1,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t200,100,2,potato,poto,Yes,,,,1,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t201,100,2,lemon,pelmon,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t202,101,3,clarinet,claliret,Yes,,,,2,4,False,No Yes Yes Yes,No Yes Yes No
+qwen,t203,101,3,ferret,fenrrbe,No,,,,2,3,False,No Yes Yes No,No Yes Yes No
+qwen,t204,102,1,jacket,jiacket,Yes,3,,28,1,2,False,No Yes Yes Yes,No Yes Yes Yes
+qwen,t205,102,1,stool,stolo,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t206,103,2,rabbit,rbbt,Yes,,,,1,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t207,103,2,wagon,awon,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t208,104,3,canoe,acn,Yes,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t209,104,3,violin,ovliin,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t210,105,1,mango,manguo,Yes,25,,,1,3,False,No Yes Yes Yes,No No Yes Yes
+qwen,t211,105,1,turtle,tubrtle,No,23,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t212,106,2,stool,svtol,Yes,,,,1,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t213,106,2,scooter,socoster,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t214,107,3,wrench,iwrneknch,Yes,,,,1,5,False,No Yes Yes Yes,No Yes Yes No
+qwen,t215,107,3,banana,aantna,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t216,108,1,potato,pottao,Yes,,,,1,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t217,108,1,wrench,wprench,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t218,109,2,clarinet,clarhinte,Yes,,,,2,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t219,109,2,mallet,malole,No,,,,2,2,False,No Yes Yes No,No Yes Yes No
+qwen,t220,110,3,mitten,mitetj,Yes,,,,2,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t221,110,3,flute,fjulet,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t222,111,1,ferret,erret,Yes,1,,,2,2,True,No Yes Yes Yes,No Yes Yes No
+qwen,t223,111,1,violin,viloin,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t224,112,2,scooter,cootr,Yes,,,,1,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t225,112,2,violin,ivolinq,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t226,113,3,peach,eperaych,Yes,,,,1,4,False,No Yes Yes Yes,No Yes Yes No
+qwen,t227,113,3,wrench,wwrehc,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t228,114,1,dresser,resser,Yes,,,,1,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t229,114,1,chisel,jchisel,No,1,,,2,3,True,No Yes Yes No,No Yes Yes No
+qwen,t230,115,2,wrench,rwenqch,Yes,,,,1,4,False,No Yes Yes Yes,No Yes Yes No
+qwen,t231,115,2,stool,sutol,No,,,,1,2,False,No Yes Yes Yes,No Yes Yes Yes
+qwen,t232,116,3,turnip,rtungip,Yes,1,,,2,3,True,No Yes Yes Yes,No Yes Yes No
+qwen,t233,116,3,wrench,wercnhj,No,,,,1,4,False,No Yes Yes No,No Yes Yes No
+qwen,t234,117,1,clarinet,larinet,Yes,1,,,2,2,True,No Yes Yes Yes,No Yes Yes No
+qwen,t235,117,1,scooter,scootere,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t236,118,2,jacket,acekt,Yes,,,,1,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t237,118,2,taxi,tauix,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t238,119,3,turtle,urlqte,Yes,,,,1,3,False,No Yes Yes Yes,No No Yes No
+qwen,t239,119,3,scooter,cloter,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t240,120,1,taxi,taix,Yes,,,,1,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t241,120,1,potato,ptato,No,3,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t242,121,2,melon,mleodn,Yes,,,,2,4,False,No Yes Yes Yes,No Yes Yes No
+qwen,t243,121,2,hammer,nahmmer,No,28,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t244,122,3,desk,dedksx,Yes,,,,1,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t245,122,3,jacket,jaelkt,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t246,123,1,chisel,hcisel,Yes,1,,,2,2,True,No Yes Yes Yes,No Yes Yes No
+qwen,t247,123,1,mango,mnago,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t248,124,2,carrot,cgarort,Yes,,,,1,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t249,124,2,mango,mnao,No,,,,1,3,False,No Yes Yes No,No No Yes No
+qwen,t250,125,3,banjo,bjnop,Yes,,,,2,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t251,125,3,turnip,tldunrip,No,,,,2,4,False,No Yes Yes No,No Yes Yes No
+qwen,t252,126,1,jacket,jaket,Yes,4,,26,1,2,False,No Yes Yes Yes,No Yes Yes Yes
+qwen,t253,126,1,pliers,plirs,No,1,,,2,2,False,No Yes Yes No,No Yes Yes No
+qwen,t254,127,2,turtle,tulre,Yes,,,,1,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t255,127,2,dresser,drlessepr,No,,,,1,4,False,No Yes Yes No,No Yes Yes No
+qwen,t256,128,3,truck,txck,Yes,,,,1,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t257,128,3,sofa,fs,No,,,,1,1,False,No Yes Yes No,No Yes Yes No
+qwen,t258,129,1,melon,emlon,Yes,1,,,2,2,False,No No Yes Yes,No Yes Yes No
+qwen,t259,129,1,radish,radis,No,1,,,2,2,False,No No Yes No,No No Yes Yes
+qwen,t260,130,2,dresser,druesserj,Yes,,,,1,4,False,No Yes Yes Yes,No Yes Yes No
+qwen,t261,130,2,flute,fluetd,No,,,,1,3,False,No Yes Yes No,No Yes Yes Yes
+qwen,t262,131,3,mallet,allkfet,Yes,28,,,2,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t263,131,3,jacket,cnjaket,No,,,28,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t264,132,1,celery,celrey,Yes,,,,1,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t265,132,1,trumpet,trumept,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t266,133,2,flute,futev,Yes,,,,1,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t267,133,2,mango,malgno,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t268,134,3,sweater,swnneaterg,Yes,,,,1,5,False,No Yes Yes Yes,No Yes Yes No
+qwen,t269,134,3,carrot,cjaort,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t270,135,1,ferret,ferre,Yes,1,,,2,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t271,135,1,stool,stol,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t272,136,2,wagon,wano,Yes,,,,1,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t273,136,2,flute,sfluet,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t274,137,3,mango,mnaoe,Yes,,,,1,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t275,137,3,mitten,mteen,No,,,,2,2,False,No Yes Yes No,No Yes Yes No
+qwen,t276,138,1,stool,stpool,Yes,,,,1,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t277,138,1,scooter,scoote,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t278,139,2,hammer,ahmme,Yes,,,,1,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t279,139,2,pigeon,pgen,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t280,140,3,celery,ecleny,Yes,,,28,1,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t281,140,3,mallet,maleltox,No,,,,2,4,False,No Yes Yes No,No Yes Yes No
+qwen,t282,141,1,trumpet,turmpet,Yes,3,,,1,3,False,No Yes Yes Yes,No Yes Yes Yes
+qwen,t283,141,1,chisel,chise,No,1,,,2,2,False,No Yes Yes No,No Yes Yes No
+qwen,t284,142,2,mitten,ittn,Yes,,,,2,2,False,No Yes Yes No,No Yes Yes No
+qwen,t285,142,2,pliers,liesr,No,,,,2,2,False,No Yes Yes No,No Yes Yes No
+qwen,t286,143,3,lizard,lzinrd,Yes,,,,1,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t287,143,3,dresser,drsgmeser,No,,,,1,4,False,No Yes Yes No,No Yes Yes No
+qwen,t288,144,1,canoe,canoen,Yes,23,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t289,144,1,turnip,tunip,No,1,,,2,2,True,No Yes Yes No,No Yes Yes No
+qwen,t290,145,2,melon,mlen,Yes,,,,2,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t291,145,2,pigeon,pxigleon,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t292,146,3,stool,sstoowsl,Yes,,,,1,4,False,No Yes Yes Yes,No Yes Yes No
+qwen,t293,146,3,lemon,lumno,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t294,147,1,pliers,npliers,Yes,6,,,2,2,False,No Yes Yes Yes,No Yes Yes Yes
+qwen,t295,147,1,melon,melo,No,1,,,2,2,False,No Yes Yes No,No Yes Yes No
+qwen,t296,148,2,celery,cnelesry,Yes,,,,1,4,False,No Yes Yes Yes,No Yes Yes No
+qwen,t297,148,2,clarinet,calirnet,No,,,,2,3,False,No Yes Yes No,No Yes Yes No
+qwen,t298,149,3,trumpet,trupdmte,Yes,,,,1,4,False,No Yes Yes Yes,No Yes Yes No
+qwen,t299,149,3,peach,ejah,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t300,150,1,scarf,sacrf,Yes,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t301,150,1,peach,paech,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t302,151,2,turtle,trulte,Yes,,,,1,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t303,151,2,jacket,jcekt,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t304,152,3,truck,ru,Yes,,,,1,1,False,No Yes Yes Yes,No Yes Yes No
+qwen,t305,152,3,banjo,anjt,No,,,,2,2,False,No Yes Yes No,No Yes Yes No
+qwen,t306,153,1,lemon,lemn,Yes,5,,,1,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t307,153,1,turtle,turtled,No,4,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t308,154,2,dresser,sresser,Yes,,,,1,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t309,154,2,pigeon,pixgaeon,No,20,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t310,155,3,mallet,tmalllt,Yes,28,,,2,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t311,155,3,desk,dkesn,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t312,156,1,radish,radsh,Yes,1,,,2,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t313,156,1,trumpet,truxmpet,No,,,,1,4,False,No Yes Yes No,No Yes Yes No
+qwen,t314,157,2,trumpet,trzumet,Yes,,,,1,4,False,No Yes Yes Yes,No Yes Yes No
+qwen,t315,157,2,sweater,seaetr,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t316,158,3,mitten,mtetpn,Yes,,,,2,3,False,No Yes Yes No,No Yes Yes No
+qwen,t317,158,3,pigeon,gion,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t318,159,1,turtle,trutle,Yes,7,,,1,3,False,No Yes Yes Yes,No Yes Yes Yes
+qwen,t319,159,1,banana,bnana,No,3,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t320,160,2,taxi,txa,Yes,,,,1,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t321,160,2,carrot,arot,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t322,161,3,melon,impeon,Yes,1,,,2,2,True,No Yes Yes Yes,No Yes Yes No
+qwen,t323,161,3,sweater,seaten,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t324,162,1,desk,dsk,Yes,,,,1,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t325,162,1,blouse,bluose,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t326,163,2,mallet,cmalletu,Yes,,,,2,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t327,163,2,scarf,gzscarf,No,2,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t328,164,3,carrot,acdrort,Yes,,,,1,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t329,164,3,banana,bhnanaz,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t330,165,1,flute,flte,Yes,,,,1,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t331,165,1,mitten,mittenm,No,,,,2,3,False,No Yes Yes No,No Yes Yes No
+qwen,t332,166,2,blouse,bloeus,Yes,,,,1,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t333,166,2,wrench,wrnhc,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t334,167,3,rabbit,rbt,Yes,,,,1,2,False,No Yes Yes Yes,No Yes Yes Yes
+qwen,t335,167,3,banana,banwnpa,No,,,,1,3,False,No Yes Yes No,No Yes Yes Yes
+qwen,t336,168,1,scooter,sccooter,Yes,18,,,1,3,False,No Yes Yes Yes,No Yes Yes Yes
+qwen,t337,168,1,hammer,hmamer,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t338,169,2,mango,manwog,Yes,,,,1,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t339,169,2,lizard,ilzaqrd,No,,,,1,4,False,No Yes Yes No,No Yes Yes No
+qwen,t340,170,3,stool,tasoo,Yes,,,,1,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t341,170,3,turnip,durnpi,No,,,,2,3,False,No Yes Yes No,No Yes Yes No
+qwen,t342,171,1,wrench,wqrench,Yes,2,,,1,3,False,No Yes Yes Yes,No No Yes Yes
+qwen,t343,171,1,ferret,ferrte,No,,,,2,2,False,No Yes Yes No,No Yes Yes No
+qwen,t344,172,2,potato,ptatbo,Yes,,,,1,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t345,172,2,flute,fltu,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t346,173,3,banjo,rbnvjo,Yes,1,,,2,4,True,No Yes Yes Yes,No Yes Yes No
+qwen,t347,173,3,wagon,wgino,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t348,174,1,scarf,scaref,Yes,,,,1,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t349,174,1,radish,rdaish,No,1,,,2,3,True,No Yes Yes No,No Yes Yes No
+qwen,t350,175,2,lizard,lkziard,Yes,,,,1,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t351,175,2,table,atlbe,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t352,176,3,truck,rc,Yes,,,,1,1,False,No Yes Yes Yes,No Yes Yes No
+qwen,t353,176,3,clarinet,hzclarine,No,,,,2,4,False,No Yes Yes No,No Yes Yes No
+qwen,t354,177,1,mango,mancgo,Yes,,,,1,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t355,177,1,scarf,scazrf,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t356,178,2,dresser,drxeqsser,Yes,,,,1,5,False,No Yes Yes Yes,No Yes Yes No
+qwen,t357,178,2,carrot,crruot,No,,,,1,4,False,No Yes Yes No,No Yes Yes No
+qwen,t358,179,3,chisel,hcsile,Yes,,,,2,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t359,179,3,table,ablp,No,,,,1,2,False,No Yes Yes No,No Yes Yes Yes
+qwen,t360,180,1,turnip,tunrip,Yes,,,,2,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t361,180,1,trumpet,trmupet,No,23,,,1,4,False,No Yes Yes No,No Yes Yes No
+qwen,t362,181,2,trumpet,rumpetl,Yes,,,,1,4,False,No Yes Yes Yes,No Yes Yes No
+qwen,t363,181,2,jacket,hjazcket,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t364,182,3,sweater,stwaer,Yes,,,,1,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t365,182,3,table,ttabelq,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t366,183,1,ferret,ferert,Yes,1,,,2,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t367,183,1,scarf,sarf,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t368,184,2,canoe,cqnaoe,Yes,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t369,184,2,banana,banfanwa,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t370,185,3,lemon,lewn,Yes,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t371,185,3,pigeon,giieon,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t372,186,1,stool,tsool,Yes,,,,1,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t373,186,1,wrench,rwrench,No,2,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t374,187,2,wrench,wrnceh,Yes,,,,1,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t375,187,2,table,ktale,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t376,188,3,radish,adfsh,Yes,,,,2,3,False,No No Yes Yes,No Yes Yes No
+qwen,t377,188,3,turtle,utrtzl,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t378,189,1,violin,vioiln,Yes,,,,1,4,False,No Yes Yes Yes,No Yes Yes No
+qwen,t379,189,1,peach,pecah,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t380,190,2,scarf,ctarf,Yes,,,,1,2,False,No Yes Yes Yes,No Yes Yes Yes
+qwen,t381,190,2,taxi,axyi,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t382,191,3,rabbit,abi,Yes,,,,1,1,False,No Yes Yes Yes,No Yes Yes No
+qwen,t383,191,3,table,tagbvl,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t384,192,1,wagon,wgaon,Yes,,,,1,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t385,192,1,pigeon,pigoen,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t386,193,2,mango,margno,Yes,,,,1,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t387,193,2,wagon,wgno,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t388,194,3,desk,denxk,Yes,,,,1,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t389,194,3,wrench,recnhg,No,,,,1,3,False,No Yes Yes No,No Yes Yes No
+qwen,t390,195,1,chisel,chisl,Yes,1,,,2,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t391,195,1,wagon,wgon,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t392,196,2,carrot,crrotv,Yes,,,,1,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t393,196,2,pigeon,piegn,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t394,197,3,flute,fuetb,Yes,,,,1,3,False,No Yes Yes Yes,No Yes Yes No
+qwen,t395,197,3,turtle,tre,No,,,,1,1,False,No Yes Yes No,No Yes Yes No
+qwen,t396,198,1,sweater,sweaer,Yes,25,,,1,3,False,No Yes Yes Yes,No Yes Yes Yes
+qwen,t397,198,1,pigeon,pigeonj,No,,,,1,2,False,No Yes Yes No,No Yes Yes No
+qwen,t398,199,2,ferret,reret,Yes,1,,,2,2,False,No Yes Yes Yes,No Yes Yes No
+qwen,t399,199,2,lemon,llemo,No,,,,1,3,False,No Yes Yes No,No Yes Yes No

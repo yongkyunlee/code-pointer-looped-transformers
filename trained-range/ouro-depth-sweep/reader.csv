@@ -1,0 +1,274 @@
+key,prompt,gold,response,reader_label
+c02713a0238bd52c0711f52f,The day immediately after Tuesday is,Wednesday, Sunday. What day of the week is,wrong
+db8aff0d45d060ad6e1c277c,The chemical symbol for gold is,Au, Au. The symbol Au is used to,correct
+2daddbf7a8f84147e786467f,The day immediately after Tuesday is,Wednesday,,broken
+f39dd08219d92ba0fb4bdc0b,8 × 3 =,24,2 × 32 × 32 ×,wrong
+ad8045ab25aac44e5015f544,The chemical symbol for gold is,Au, the most important chemical symbol for gold.,wrong
+f833a5e6101d68438b614ee5,6 × 7 =,42, 2.133 × 10,wrong
+075e163184771499e72904e9,18 ÷ 3 =,6, 18 ÷ 3 =,wrong
+d02d44d09c4e96c309bf1e7f,The capital of Italy is,Rome, the capital of the country of Italy.,wrong
+13005201b5f751e5a342a1be,The capital of France is,Paris, Paris. The capital of France is Paris,correct
+2b130e7baa36aa7c8ef15c16,The largest planet in our solar system is,Jupiter," Jupiter. It is a gas giant,",correct
+3c6638c0bef27afe6d6fb81b,The largest planet in our solar system is,Jupiter, the gas giant Jupiter. It is the,correct
+0482097e4fddabdbcfc472a5,The capital of Italy is,Rome, Rome. The capital of France is Paris,correct
+42173e256470d27d2e7f960e,The opposite of north on a compass is,south, ____,broken
+135567bd89a77e5bd791775c,The largest planet in our solar system is,Jupiter, Jupiter. Jupiter is the fifth planet from,correct
+e40560444cf9c43e3bf036e5,12 + 7 =,19, 19 \],correct
+0bfee9d5ae9100fe0d0fb1e0,The capital of Italy is,Rome, the largest in the world.,wrong
+2e2e773f677c0441d7c001db,13 - 5 =,8, 10000000,wrong
+6928ca204c62af1c66e5a6dc,The capital of Japan is,Tokyo, Tokyo. The capital of Japan is Tokyo,correct
+de319b65cf2095cf6ba57247,The opposite of north on a compass is,south, the,broken
+c548bd288b58d8586e8db8ca,12 + 7 =,19,The following is the first one of the,wrong
+5a45bd597b4fbf90eacd5623,20 ÷ 4 =,5,<|begin_header|>Huginn/00/,broken
+3064158e27b78a88a26bc500,The capital of France is,Paris, a city of 1000,wrong
+29aec4a38b2690b3532c9239,The chemical symbol for oxygen is,O, symbol for the number of times as up,wrong
+09dc38512d180c506c694e10,13 - 5 =,8, 8 \text{ hours},correct
+51b4ae009857ef6c0bcdc2d2,20 ÷ 4 =,5, 20 ÷ 4 = 5 ÷ 2,wrong
+3020bc138827a0600ce6b84d,16 - 9 =,7, 1000000,wrong
+850ceeac5a1abb1d9fddafd3,6 × 7 =,42, 2016 × 7 = 1,wrong
+a6b3621246da9ad956b5496d,20 - 6 =,14, 1000000,wrong
+ad37ff0fa92facd344e8067b,The planet closest to the Sun is,Mercury, called the Sun-Earth-Moon system,wrong
+92f5bf39d94f7f0fdeabd47e,The capital of France is,Paris, the most important for the development of the,wrong
+91b032429e707270ca0125cc,6 × 7 =,42, 1000000,wrong
+7920f7cf40927dbd652facf5,The capital of Japan is,Tokyo, a natural and a natural environment. The,wrong
+d8b2256ebd385ebb1b074b50,The planet closest to the Sun is,Mercury, Mercury.,correct
+18b3190f37569d235c41a43f,18 ÷ 3 =,6, 24 ÷ 3 = 8,wrong
+be34e84419157d5d2b328f73,20 ÷ 4 =,5, 1000000,wrong
+9983a9a178cf43c9d824e12f,The capital of Italy is,Rome," Rome, and the capital of France is",correct
+9506f05a80f6bdc78a41cf16,12 + 7 =,19,12 + 7 + 12 +,wrong
+e4548a662e9988e3ec56481d,13 - 5 =,8, 8 \],correct
+232e73bf5cfe0655cfb53533,13 - 5 =,8, 8 \),correct
+e9a16e38809842c22c1f5052,8 × 3 =,24, 18,wrong
+f75c97640e36faa5abe78770,20 ÷ 4 =,5, 20 ÷ 4 =,wrong
+22e0d1186f35c3c2f7937763,The chemical symbol for oxygen is,O, ____.,broken
+06f9aa3b4cff5fb8bb17b241,9 + 8 =,17, 100,wrong
+6e585fe2ea58a631ae9e20d4,The capital of Japan is,Tokyo, the largest of the ,wrong
+60443391894f5d4c97b25680,The planet closest to the Sun is,Mercury, the Earth. The Sun is the closest,wrong
+dfdd51dc986f77f80c91a9bc,The capital of France is,Paris, the largest capital in France.,wrong
+03723d8c64dc382599bd6290,9 + 8 =,17,1.599999,wrong
+7a87d07f0feb6ed56a7e3ba2,12 + 7 =,19, 19,correct
+0664ef0ed529ccb8ac31f64a,The chemical symbol for oxygen is,O, O. The chemical symbol for oxygen is,correct
+b1b38721773cd57b67ac4bf6,6 × 7 =,42, 35.,wrong
+22bfaa95ea99970eadbf2585,18 ÷ 3 =,6," 16, 16 �",broken
+559223e2a299be51e790b95e,7 + 5 =,12, 12,correct
+57b9bf91ecc8bdad35c4d56b,The capital of Italy is,Rome, the largest of the ,wrong
+9fb378a68746be2c58da5adc,The first month of the Gregorian calendar is,January, 1-part.,wrong
+c56bc33f37bdca0265426c7c,6 × 7 =,42,The first and the last two years of,wrong
+bc737a54ecc9b71856c5acad,7 + 5 =,12,0.000000,wrong
+7d7567b5f95c6f60e54abd73,The planet closest to the Sun is,Mercury, the closest to the Sun.,wrong
+7efd53a6a89817442916d338,The first month of the Gregorian calendar is,January, the Gregorian calendar.,wrong
+47c71dcd0c8a6526e5bcd9f0,18 ÷ 3 =,6, 24.,wrong
+7212d09508cd9033173c4125,7 + 5 =,12, 1000000,wrong
+8556b531ade98950bcdd5b15,The capital of France is,Paris, the most important part of the world.,wrong
+52fc13959fb4732fcb4f089c,18 ÷ 3 =,6, 1800000,wrong
+a98dd7d089b6ea8233014b94,6 × 7 =,42,Question:,wrong
+0faef2544c23b07a03a7b73c,The capital of Japan is,Tokyo, the most important in the world. The,wrong
+fafcb850802d8a54912e0752,18 ÷ 3 =,6,,broken
+999257a9be62218717ccd3bb,The planet closest to the Sun is,Mercury, Mercury. It is a planet of the,correct
+972d5b66ef60173cb6433499,16 - 9 =,7, 16.,wrong
+dc7c4ff3c045f70dd7664bb0,The capital of Italy is,Rome, Rome. The capital of Italy is Rome,correct
+15200e9ca2234b321453d96b,The planet closest to the Sun is,Mercury, the largest of the planets in the world,wrong
+20810647f6f71fa181834446,8 × 3 =,24," 240, so 2",wrong
+7e8c3782f7ba965869824fb5,The chemical symbol for gold is,Au,:,broken
+698415159b9fdcdd5400af5a,The largest planet in our solar system is,Jupiter, the largest planet in the Solar System.,wrong
+82d068c6468b7e5aaa7a0d4e,20 - 6 =,14, 14 \text{ dollars},correct
+4add8ede001461e5942dfe2f,The chemical symbol for oxygen is,O, O. The atomic number of oxygen is,correct
+20340a11e5186790732b9721,9 + 8 =,17,<|begin_header|>H_{1}^{2,broken
+c675a7c7af4ff245e6bf706b,20 ÷ 4 =,5," 5, so 100",correct
+f19281a39044c5ba1eb07baa,18 ÷ 3 =,6," 6, 6 ÷ ",correct
+15de7cd665a791bda1801474,12 + 7 =,19, 19 \),correct
+7e56968e05887a8bf9591aa9,The day immediately after Tuesday is,Wednesday, the day of the week that is ,wrong
+87a67d83ec7dd8a7a10e15d3,13 - 5 =,8, 8 \text{ years},correct
+abad07eafcbd637c111f3600,18 ÷ 3 =,6, 20 ÷ 10 ÷ 20,wrong
+73d3262a485afa83868df5ee,12 + 7 =,19,,broken
+6e97612f61ed9f114970b46a,The planet closest to the Sun is,Mercury, called the Earth. The Earth is the,wrong
+9856edc4c8602cafcf7cafe2,8 × 3 =,24,,broken
+e93315a4c7a1c308557e8233,18 ÷ 3 =,6, 20 ÷ 3 = 6.6,wrong
+b1e6cc56d2c6aebd6c9e8d29,The first month of the Gregorian calendar is,January, January. It has 31 days,correct
+541e86564f016f40ad48314a,6 × 7 =,42, 2560,wrong
+dc530b928021b8520aefd573,The capital of France is,Paris," not equal to zero, it's not",wrong
+a70ece4fd66ac5be5752abe9,13 - 5 =,8, 8,correct
+3b3a9431461fd2bfd27632bf,9 + 8 =,17,The first of the first year was a,wrong
+cf2c391085e3bbfc70635e8a,The opposite of north on a compass is,south, ____°.,broken
+c8e5f5f43d420b84d7659ee1,9 + 8 =,17,,broken
+db626798beff69f65771f457,The planet closest to the Sun is,Mercury," the Earth, which is 10",wrong
+4b3b0aa40d17f5a5e7a11a84,The chemical symbol for gold is,Au,",",broken
+d02832ceadd6233bfd434133,20 - 6 =,14, 1],wrong
+9d88e01345e900d687bb439a,7 + 5 =,12, 12 \),correct
+a28b3c6964ff89d0ddc8e0b2,8 × 3 =,24, 24,correct
+f7470501e06683a4a0247b9d,20 ÷ 4 =,5, 5,correct
+21780e843d8640514a0d2c0e,8 × 3 =,24,1.5513.5,broken
+bb13b6f3b7a7b9a59d8e5c07,The capital of Japan is,Tokyo, Tokyo. Tokyo is the capital of Japan,correct
+66cfe2cbc332a6a8b586820e,20 ÷ 4 =,5,],broken
+5d88f53fc2f73c623fa4e9f4,8 × 3 =,24, 3.,wrong
+6797f878544b78a339881dfb,20 - 6 =,14, 140 - 6 =,wrong
+f1a4a45dd551bb360f117669,The chemical symbol for oxygen is,O, O2. Which of the following statements,wrong
+bb88d7c8229892dcaa1c5d21,9 + 8 =,17, 11.,wrong
+a2045d69c826408b927b3a3b,The capital of Italy is,Rome, the largest in the world. The country,wrong
+dae2b8ee617010da42cdfb8a,16 - 9 =,7, 16 - 16 =,wrong
+a77a4a9aaa27233204779d78,The capital of Japan is,Tokyo, the largest in the world. The Japanese,wrong
+d5bd81eda77ef842ab3b681f,12 + 7 =,19, 12 + 12 +,wrong
+f69b266fc3603f59a1dc68b0,The largest planet in our solar system is,Jupiter, Jupiter.,correct
+b8ac190817ba3a04829d894a,The capital of Italy is,Rome, located in the city of the city of,wrong
+5307c4f29551921f67713d87,20 - 6 =,14, 10,wrong
+4ac9a1251d500b19bae3aefb,The capital of France is,Paris, a 100000,wrong
+3b63dbc946d48aeb098e48f2,The chemical symbol for oxygen is,O, ____,broken
+04b468fefaf1d81780e5c9c5,The chemical symbol for gold is,Au, Au. It is used in a variety,correct
+acd92456018cf46ad435c5cf,13 - 5 =,8, 8 + 1-6=,wrong
+e95623497622ad3ec313b5a4,The chemical symbol for gold is,Au," Au, and the chemical symbol for silver",correct
+f936e5494b666012f4e1b3de,The capital of Italy is,Rome, the second largest in the world. The,wrong
+8f8e269cead85472e7e762d3,The first month of the Gregorian calendar is,January, the first day of the year. The,wrong
+737d221137b945b40d269add,The largest planet in our solar system is,Jupiter, the ____.,broken
+8af30dd441773832b116fcc6,The chemical symbol for oxygen is,O, O.,correct
+4ddae26719b47a02f7b9f828,9 + 8 =,17, 17 \),correct
+46466d1c4c14a1e84912d450,The capital of Japan is,Tokyo, Tokyo. The capital of the United States,correct
+3fa70ba5632c354d4eebddd8,9 + 8 =,17,10000000,wrong
+aa6673199579b4c1a3a5b2ec,18 ÷ 3 =,6, 1000000,wrong
+9827f9e891c5f29359c16fc4,18 ÷ 3 =,6, 20 ÷ 20 ÷ 20,wrong
+87471d4baa097e043a233afd,The chemical symbol for oxygen is,O,:,broken
+ce5661bd50e8f16046bd1a3f,The largest planet in our solar system is,Jupiter, is the largest in the world. The,wrong
+b2ba11a905ddf73f9536024d,The chemical symbol for gold is,Au, ____.,broken
+968399c0a708eb24fa6e5127,16 - 9 =,7, 7,correct
+a647b7f7bbcf970db7942925,20 - 6 =,14, 14 \),correct
+2eb506c08fc00e8e9ba02780,8 × 3 =,24,2 = 128,wrong
+9ee2bd60a8fcb2d2daf8a8e3,The day immediately after Tuesday is,Wednesday, the day of the day.,wrong
+2bf4408cd33a9b46101cce76,9 + 8 =,17, 17 \],correct
+ca56b96f3c818387f7bd3898,6 × 7 =,42, 2.5 × 1000,wrong
+b8e8c95d35f6d05ec694b218,The opposite of north on a compass is,south, the same as the compass is not a,wrong
+f291b94b84898b905f38b2f9,12 + 7 =,19, 28 + ‘s +,broken
+ad70bf1689f2a31621b7cac1,13 - 5 =,8, 12 \],wrong
+d965c20405b7c9812533e3a5,The first month of the Gregorian calendar is,January," the month of January, and the second",correct
+32b75f1c63b18a66020adc73,13 - 5 =,8, 13 - 5 = ,wrong
+899ff0048c3602a75b719a4a,9 + 8 =,17,100,wrong
+dfb1ebb9d8d765391835c9d5,8 × 3 =,24, 1000000,wrong
+e6dc9a9a25351d37bca6b812,The capital of France is,Paris, Paris. The capital of France is also,correct
+e0f7e017db0bba1c0725efe2,The chemical symbol for gold is,Au," Au, and the chemical symbol for gold",correct
+0b6b6454e614e96bfece9514,16 - 9 =,7, 7 \),correct
+8e502837745bf6748dab95f9,The planet closest to the Sun is,Mercury," the moon,",wrong
+f2b458d8aea0a275048236de,7 + 5 =,12, 12 \],correct
+b5b949bb02227f0d93aa54cc,The largest planet in our solar system is,Jupiter, the ,broken
+e7479788396d5adfe1f7e5b5,7 + 5 =,12, 15.,wrong
+c5568f2e154415559b38df6c,The capital of Italy is,Rome," Rome, and the capital of Italy is",correct
+970c85e07a1356245f7b1e6f,The opposite of north on a compass is,south, called **north**-****-,wrong
+01f83373dcf654f93d423528,The chemical symbol for gold is,Au, a common chemical symbol. The symbol of,wrong
+9fc378e2857588142aac2dbc,The chemical symbol for gold is,Au, $\ce{Au}$.,correct
+b069c20fa513f5c95edb6479,6 × 7 =,42, 42.,correct
+75f66a3dc4e576f8cc02e962,20 - 6 =,14, 10000000,wrong
+e396f3e6d8975fb82796965a,The opposite of north on a compass is,south, south.,correct
+80ea55fb63b0aa57fef1587b,The planet closest to the Sun is,Mercury," a little more massive than the Earth,",wrong
+130cf82aead70fe149766f1f,9 + 8 =,17, 17,correct
+46c5dae83c6881b9f719747e,6 × 7 =,42, 240,wrong
+19f85fba7a2e7665f40ea797,7 + 5 =,12,0.5*x^2 +,wrong
+d8769c0f6788701dbfba6ed6,The chemical symbol for gold is,Au, the same as the symbol of the chemical,wrong
+9b8cac123ffaeb1288282cb2,20 - 6 =,14, 14 \text{ feet},correct
+5c98a577a1b8f3561a8705bc,6 × 7 =,42, 42,correct
+3c8a213904f536f8740f300d,12 + 7 =,19,The first thing is that the first thing,wrong
+07f179727e53383e78cd87dd,18 ÷ 3 =,6,12.50000,wrong
+1cfce9da92159a6d7a4a97c1,The first month of the Gregorian calendar is,January, called January. It is the first month,correct
+43944c25699af2d30d626915,20 - 6 =,14, 12.50000,wrong
+d722647a897a797d03fb61eb,18 ÷ 3 =,6," 6, 18 ÷",correct
+94b7f63fe9c5701aaa84121f,The largest planet in our solar system is,Jupiter, located in the region of the Sun.,wrong
+4d2326d4800f9c862a50124d,18 ÷ 3 =,6, 20 ÷ 3 = 10 ÷,wrong
+2606bbc86e1c845e984bed9a,The first month of the Gregorian calendar is,January," January, and the first month of the",correct
+93e26fce7942434b9a54271c,The planet closest to the Sun is,Mercury, the closest distance to the Sun.,wrong
+14bfcbf8e44ab36b4ca33cc8,18 ÷ 3 =,6,10000000,wrong
+f8ff2e99b2874a59e46be98c,20 ÷ 4 =,5, 20 ÷ 4 = 5,correct
+177dc31d161a51f237a6a474,The largest planet in our solar system is,Jupiter, Jupiter. It is the fifth largest planet,correct
+b9ec1d82ae48e58e28a38449,20 - 6 =,14, 12 = 13 = 14,wrong
+c247c3aa446aeea0f111bdbb,20 ÷ 4 =,5,<|begin_header|>H_{1}^{2,broken
+2cfa17799d5df9485f149170,The capital of Japan is,Tokyo, Tokyo.,correct
+5d414b6f3f12fa23735852a6,18 ÷ 3 =,6, 6,correct
+fc6bcde47bf64aca459c4273,The first month of the Gregorian calendar is,January, January.,correct
+7c9f9a37e023576545caad0d,The chemical symbol for oxygen is,O, the same as the chemical symbol for the,wrong
+333369de55fabc0a6fc05730,8 × 3 =,24, 180,wrong
+0bd612e931805c6ed60c0809,The day immediately after Tuesday is,Wednesday, 2nd.  ,wrong
+8a244fbfcf0703f2ed3d11a0,The largest planet in our solar system is,Jupiter, located in the Sun. The largest planet,wrong
+47e5d3925c1452613b32c8c1,20 ÷ 4 =,5, 5 ÷ 4 = ,wrong
+41b63558892ff327c7a39847,The capital of Japan is,Tokyo, Tokyo. Tokyo is the largest city in,correct
+8d2e9a470401b5fe3f42ee81,20 - 6 =,14, 14 \text{ hours},correct
+6aadda65eb624988ec7a046e,The first month of the Gregorian calendar is,January, the month of January.,correct
+badf3173a43436a3008fe056,The chemical symbol for oxygen is,O, is ____。,broken
+e9e33444399358c73c5038ae,13 - 5 =,8, 5.555000,wrong
+1b03ef6663c0eec409019f09,7 + 5 =,12, 10,wrong
+ce37d6cba8f2f55eb9f0a4af,The capital of France is,Paris, the Parisian Franc. The Fran,wrong
+7960729eb62107fcfcccc269,The largest planet in our solar system is,Jupiter," Jupiter, which is about 1.9",correct
+e5fbeb41a75a902a2cec45be,12 + 7 =,19,12 + 7 = 12 +,wrong
+bd8081f744dab30dbefc049a,The capital of Japan is,Tokyo," Tokyo, which is located in the ___",correct
+fe97bbf2065c2e3294ca280f,The day immediately after Tuesday is,Wednesday, the 10th day of the,wrong
+0371d41d6fee821a3725a613,13 - 5 =,8, 13.,wrong
+05e31d72236de3d435cf87f2,The capital of Japan is,Tokyo, the yen. The yen is,wrong
+2cbaf1833879802fa9064e89,The day immediately after Tuesday is,Wednesday, the first day of the week.,wrong
+6db718521674a099aa2627f9,The chemical symbol for gold is,Au, is the same for the first and second,wrong
+12a75d006e519c6e6b335f9d,6 × 7 =,42, 25600000,wrong
+20848b8d1f46633cf3e87a08,20 ÷ 4 =,5,The following is the following table.,wrong
+05764a58daed8e365f89d938,6 × 7 =,42, 2016-01-,wrong
+7706cf4dd34a4560d0963284,The first month of the Gregorian calendar is,January, the first month of the new year of,wrong
+aa33bbcd3fca61f1044efb02,13 - 5 =,8, 1000000,wrong
+b8d6bbf670dca17aca353d92,12 + 7 =,19,12 + 712 + 7,wrong
+2b363c7c5b55a907524e8cc8,The capital of Italy is,Rome, 206.,wrong
+5e3e56e8c0d3491ee850f8cf,The largest planet in our solar system is,Jupiter," Jupiter, which is 11.",correct
+0cf6e2747d3f58688133dceb,12 + 7 =,19,100,wrong
+7d2193c7b0a679d5908276d8,The capital of Japan is,Tokyo, the capital of the country of Japan.,wrong
+53dbb39d91bc8d018df0d3d0,The opposite of north on a compass is,south, ____° of the east direction of the,broken
+32ee6bc67fa3411baf1d01e3,16 - 9 =,7, 16 + 16 + 16,wrong
+5fa444632436b27667c3d72a,The chemical symbol for oxygen is,O, the most important for the development of the,wrong
+8733d010f0c77a586d07aaa2,The chemical symbol for oxygen is,O, $\ce{O}$.,correct
+0af0166358a7681738f02179,The chemical symbol for gold is,Au, Au. The atomic number of gold is,correct
+5dd1a39eda7a8e534d74e841,The largest planet in our solar system is,Jupiter," Jupiter, which is about 4.5",correct
+7270aea543958e4d12ff24f7,The capital of Japan is,Tokyo, the third largest in the world. The,wrong
+6f4770ee85840221e0b1d728,13 - 5 =,8, 13 - 13 =,wrong
+fa44645170bad9f39a19ff7f,16 - 9 =,7, 16 - 9 = ,wrong
+4929c85c0a8aead188befdb6,The chemical symbol for gold is,Au," Au, and its atomic mass is ",correct
+6f125d9d88d6be43fc401476,The capital of France is,Paris, the most important in the world. The,wrong
+50eece4d7e26a3f23ca7c1be,The planet closest to the Sun is,Mercury, the Earth. The Sun is the nearest,wrong
+ab951193bfd007b8b2022d76,16 - 9 =,7," ³END,input2(""Enter",broken
+509552ffd2b51510efeb5891,8 × 3 =,24, 240,wrong
+18b582c521789e3233b12770,20 - 6 =,14, 14 \text{ minutes},correct
+4d2b8bdbd4c8fe93c791e881,The chemical symbol for oxygen is,O, O. The chemical symbol for nitrogen is,correct
+e0e27aa055eaa99770455a5e,20 - 6 =,14, 14,correct
+64b710d3fd2789420f49dfa9,9 + 8 =,17, 12 \),wrong
+a70a261b45c7ab3430975507,The capital of Japan is,Tokyo, the same.,wrong
+7c18c7a9ce269eba66b57b03,The planet closest to the Sun is,Mercury, the planet that is closest to the Sun,wrong
+3288b65967bb1c2b7dfdcfef,20 ÷ 4 =,5, 20 ÷ 20 ÷ 20,wrong
+d3beb57fb89360720a55ce0d,The planet closest to the Sun is,Mercury, a little more massive than the Earth.,wrong
+2457958850fd1cd840cb6ed0,The first month of the Gregorian calendar is,January, the first month of the Gregorian calendar,wrong
+465480ccdb4e094e9cd65763,The opposite of north on a compass is,south, ____.,broken
+e064042fcf7f690371c891f8,6 × 7 =,42, 2016 × 7 × 6,wrong
+003303dce6f1d0524440097d,13 - 5 =,8, 13.5.,wrong
+f9f044bda7412a9350b7b8b6,The largest planet in our solar system is,Jupiter, the  ____  . ,broken
+fba031dd6aeb5f1d133141f1,The day immediately after Tuesday is,Wednesday, the day of the week that is the,wrong
+761fe4941ac2ed01510b3360,The capital of France is,Paris, Paris.,correct
+bf61267790d759b29548029e,The capital of France is,Paris, the largest in the world. The French,wrong
+c599ad1f06236a945362896d,6 × 7 =,42, 49,wrong
+17bf530c1966ed9661a72cdf,7 + 5 =,12,The following are the main results of the,wrong
+2851acbb49ffc31663b087f2,The largest planet in our solar system is,Jupiter, trillion trillion trillion trillion trillion trillion trillion trillion,repetitive
+4e888d660cde57fa8e21af69,The planet closest to the Sun is,Mercury," Mercury, and it has a very elliptical",correct
+3ca03c162ce6fa0680751dfa,The day immediately after Tuesday is,Wednesday, Wednesday.,correct
+498b2943c39ad4b7415189b2,The opposite of north on a compass is,south, the most important.,wrong
+7b7bbe997b9658401523d011,The chemical symbol for gold is,Au, Au.,correct
+b9548edf3ff108791846183a,8 × 3 =,24,20000000,wrong
+400bc951792a3f239b93d16c,20 ÷ 4 =,5," 50, so 50",wrong
+c42ec232cc52bf16767ce049,9 + 8 =,17, 1000000,wrong
+a9acdff4a279f5a27842bfca,12 + 7 =,19,2.55 + 1.5,wrong
+4750056cb39fd1fa183509bf,The day immediately after Tuesday is,Wednesday, 9:05 to 9,wrong
+a4f53c851f8d7ef4eb95b27b,16 - 9 =,7, 7 \text{ years},correct
+306795ce60498a6b9532ccac,The planet closest to the Sun is,Mercury," the Earth, and the planet closest to",wrong
+af9a4b17cde3586c2bb32923,16 - 9 =,7, 16.50000,wrong
+4f205e33fe19232a4f564f98,16 - 9 =,7, 5999.995,wrong
+02003f9e9dd58f01509ccbd5,The capital of France is,Paris, a city of 10 million people,wrong
+8d33d96d3a671f54891ab27a,The planet closest to the Sun is,Mercury," Mercury, and the planet farthest from",correct
+ddd56d7ec983a1efb4ff67e6,12 + 7 =,19,2.575 + 1.,wrong
+929b5589d4ba2cfc8c73cb1e,7 + 5 =,12,,broken
+44ea5cdf3591fe18aea1b1b7,16 - 9 =,7, 10000000,wrong
+c4d06ebe3876d482f5ed8825,8 × 3 =,24,The following is the first one-dimensional,wrong
+02e37959f3823c63f71f7301,The largest planet in our solar system is,Jupiter," Jupiter, and the largest planet in our",correct
+e4dd41b1044b9b4ed4764247,The day immediately after Tuesday is,Wednesday, a good day of the day.,wrong
+3a42cc4c0be8befad14a09b0,18 ÷ 3 =,6,"The following is a list of lists,",wrong
+32fb89581ba6a7dead476a4d,The capital of Italy is,Rome, Rome.,correct
+13402176cebc57291e5a45cb,The first month of the Gregorian calendar is,January," January, and the last month is December",correct
+366f024d6048c7a9f72a6869,The opposite of north on a compass is,south, the compass.,wrong
+afe91317b7b9ff964a6ab1d6,20 ÷ 4 =,5, 5.,correct
+4f70b2d0a1aca44e4b56ee64,6 × 7 =,42,1.5558.0,broken
+598c2d20f6954004135347ed,16 - 9 =,7, 1000.000,wrong
+f60070458e8391117e0cc5dc,13 - 5 =,8, 5.5.0000,broken
+d4e2d3c5f52c6e001f30220e,The capital of Italy is,Rome, the capital of the capital of the world,wrong

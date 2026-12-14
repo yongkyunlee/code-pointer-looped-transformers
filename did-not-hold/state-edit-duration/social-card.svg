@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1152pt" height="648pt" viewBox="0 0 1152 648" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-28T23:42:39.961006</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 648 
+L 1152 648 
+L 1152 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 83.52 372.24 
+L 362.88 372.24 
+Q 375.84 372.24 375.84 359.28 
+L 375.84 238.32 
+Q 375.84 225.36 362.88 225.36 
+L 83.52 225.36 
+Q 70.56 225.36 70.56 238.32 
+L 70.56 359.28 
+Q 70.56 372.24 83.52 372.24 
+z
+" clip-path="url(#pf9b1e27fbc)" style="fill: #f1efe8; stroke: #444441; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 414.72 372.24 
+L 679.68 372.24 
+Q 692.64 372.24 692.64 359.28 
+L 692.64 238.32 
+Q 692.64 225.36 679.68 225.36 
+L 414.72 225.36 
+Q 401.76 225.36 401.76 238.32 
+L 401.76 359.28 
+Q 401.76 372.24 414.72 372.24 
+z
+" clip-path="url(#pf9b1e27fbc)" style="fill: #faece7; stroke: #993c1d; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 753.12 372.24 
+L 1018.08 372.24 
+Q 1031.04 372.24 1031.04 359.28 
+L 1031.04 238.32 
+Q 1031.04 225.36 1018.08 225.36 
+L 753.12 225.36 
+Q 740.16 225.36 740.16 238.32 
+L 740.16 359.28 
+Q 740.16 372.24 753.12 372.24 
+z
+" clip-path="url(#pf9b1e27fbc)" style="fill: #e1f5ee; stroke: #0f6e56; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 83.52 548.64 
+L 362.88 548.64 
+Q 375.84 548.64 375.84 535.68 
+L 375.84 414.72 
+Q 375.84 401.76 362.88 401.76 
+L 83.52 401.76 
+Q 70.56 401.76 70.56 414.72 
+L 70.56 535.68 
+Q 70.56 548.64 83.52 548.64 
+z
+" clip-path="url(#pf9b1e27fbc)" style="fill: #f1efe8; stroke: #444441; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 414.72 548.64 
+L 679.68 548.64 
+Q 692.64 548.64 692.64 535.68 
+L 692.64 414.72 
+Q 692.64 401.76 679.68 401.76 
+L 414.72 401.76 
+Q 401.76 401.76 401.76 414.72 
+L 401.76 535.68 
+Q 401.76 548.64 414.72 548.64 
+z
+" clip-path="url(#pf9b1e27fbc)" style="fill: #faece7; stroke: #993c1d; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 753.12 548.64 
+L 1018.08 548.64 
+Q 1031.04 548.64 1031.04 535.68 
+L 1031.04 414.72 
+Q 1031.04 401.76 1018.08 401.76 
+L 753.12 401.76 
+Q 740.16 401.76 740.16 414.72 
+L 740.16 535.68 
+Q 740.16 548.64 753.12 548.64 
+z
+" clip-path="url(#pf9b1e27fbc)" style="fill: #e1f5ee; stroke: #0f6e56; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 28px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="576" y="54" transform="rotate(-0 576 54)">We swapped one word inside an AI's head: France → Japan</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 19px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #444444" x="576" y="100.8" transform="rotate(-0 576 100.8)">Question: “The capital of France is ___”.  Did the AI answer Tokyo?</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 20px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #444441" x="547.2" y="158.4" transform="rotate(-0 547.2 158.4)">Edit early</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #666666" x="547.2" y="190.8" transform="rotate(-0 547.2 190.8)">before the model reads the fact</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 20px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #444441" x="885.6" y="158.4" transform="rotate(-0 885.6 158.4)">Edit late</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #666666" x="885.6" y="190.8" transform="rotate(-0 885.6 190.8)">after the model has read it</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 26px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #444441" x="223.2" y="273.154922" transform="rotate(-0 223.2 273.154922)">Regular AI</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #444441" transform="translate(180.600625 314.237188)">early: layer 1</text>
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #444441" transform="translate(142.34 333.737188)">late: every layer from 10</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 30px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #993c1d" x="547.2" y="286.434141" transform="rotate(-0 547.2 286.434141)">Tokyo</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #993c1d" x="547.2" y="332.677266" transform="rotate(-0 547.2 332.677266)">143 of 145 flipped</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 30px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #0f6e56" x="885.6" y="286.434141" transform="rotate(-0 885.6 286.434141)">Paris</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #0f6e56" x="885.6" y="332.677266" transform="rotate(-0 885.6 332.677266)">104 of 145 stayed correct</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 26px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #444441" x="223.2" y="449.554922" transform="rotate(-0 223.2 449.554922)">Looped AI</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #444441" transform="translate(138.274453 490.637187)">early: the input it re-reads</text>
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #444441" transform="translate(154.846406 510.137187)">late: after every loop</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 30px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #993c1d" x="547.2" y="462.834141" transform="rotate(-0 547.2 462.834141)">Tokyo</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #993c1d" x="547.2" y="509.077266" transform="rotate(-0 547.2 509.077266)">132 of 145 flipped</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 30px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #0f6e56" x="885.6" y="462.834141" transform="rotate(-0 885.6 462.834141)">Paris</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #0f6e56" x="885.6" y="509.077266" transform="rotate(-0 885.6 509.077266)">106 of 145 stayed correct</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="576" y="586.8" transform="rotate(-0 576 586.8)">Looping did not protect the answer. Timing did: late edits barely moved either model.</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #666666" x="576" y="617.76" transform="rotate(-0 576 617.76)">Regular: Llama-3.2-1B sibling, 16 layers. Looped: the same Llama retrofitted to run a 6-layer core 4 times. 145 capital and continent facts.</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #666666" x="576" y="640.8" transform="rotate(-0 576 640.8)">The late regular arm and the re-read-input arm were added after the preregistered run.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pf9b1e27fbc">
+   <rect x="0" y="0" width="1152" height="648"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,1 @@
+{"model": "llama4", "stage": "gate", "dtype": "torch.float32", "parity": {"max_error": 2.6702880859375e-05, "native_top": 44196, "manual_top": 44196, "elements_outside": 0, "pass": true}, "seconds": 7.143154144287109}

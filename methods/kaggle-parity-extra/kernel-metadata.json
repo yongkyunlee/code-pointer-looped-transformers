@@ -1,0 +1,15 @@
+{
+  "id": "yongkyunlee/kaggle-parity-extra",
+  "title": "Kaggle Parity Extra",
+  "code_file": "kaggle-parity-extra.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [
+    "yongkyunlee/k6-initial-states"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}

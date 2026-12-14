@@ -1,0 +1,23 @@
+{
+ "side": {
+  "seed": "loops-vs-cot/side",
+  "ks": [1, 2, 3, 4, 5, 6, 7, 8],
+  "per_k": 40,
+  "direct_depths": {"ouro": [1, 2, 3, 4, 6, 8], "llama4": [1, 2, 4, 8, 16, 32], "regular": [16]},
+  "written_depths": {"ouro": [1, 4], "llama4": [1, 4, 16], "regular": [16]},
+  "max_new": 64
+ },
+ "t2": {
+  "seed": "loops-vs-cot/t2",
+  "ks": [3, 4, 5, 6],
+  "per_k": 60,
+  "depths": {"ouro": [1, 2, 3, 4, 8], "llama4": [1, 2, 4, 8, 16], "regular": [16]}
+ },
+ "t3": {
+  "seed": "loops-vs-cot/t3",
+  "ks": [2, 3, 4],
+  "per_k": 400,
+  "depths": {"ouro": [1, 2, 3, 4, 5, 6, 7, 8], "llama4": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16],
+             "regular": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]}
+ }
+}

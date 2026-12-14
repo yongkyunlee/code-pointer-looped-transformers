@@ -1,0 +1,727 @@
+rule,depth,added_calls,id,text,gold,completion,correct
+middle6,1,0,plain-01,The capital of France is,Paris," Paris, with a population of approximately ",True
+middle6,2,6,plain-01,The capital of France is,Paris, Paris. The capital of the United States,True
+middle6,4,18,plain-01,The capital of France is,Paris,", in French, __cercou",False
+middle6,8,42,plain-01,The capital of France is,Paris, Nice. If you want to do the,False
+middle6,16,90,plain-01,The capital of France is,Paris, then equip itself with a formal system called,False
+middle6,32,186,plain-01,The capital of France is,Paris, then point point Orient cl cl then cl,False
+middle6,64,378,plain-01,The capital of France is,Paris,ively equally divide into region(s cl know,False
+middle6,128,762,plain-01,The capital of France is,Paris,ly van van van van van van van,False
+last2,1,0,plain-01,The capital of France is,Paris," Paris, with a population of approximately ",True
+last2,2,2,plain-01,The capital of France is,Paris,"otsk, and the 1,",False
+last2,4,6,plain-01,The capital of France is,Paris,"ots, a -otsa8ots",False
+last2,8,14,plain-01,The capital of France is,Paris,aker Qftyftyots safety638,False
+last2,10,18,plain-01,The capital of France is,Paris,"ots Aabus, (+ftyotsots",False
+last2,16,30,plain-01,The capital of France is,Paris,657 Solution ‎ftyftyftyfracfty,False
+last2,22,42,plain-01,The capital of France is,Paris,imalsfty JO Earlythag orthagfrac,False
+last2,32,62,plain-01,The capital of France is,Paris, DOUBLEftyftythagftyomial Conclusionfty,False
+last2,46,90,plain-01,The capital of France is,Paris, DOUBLE Codefracfracomialfracomial Code,False
+last2,64,126,plain-01,The capital of France is,Paris,opperfrac{fty Levelfracfracfrac,False
+last2,94,186,plain-01,The capital of France is,Paris,0fty Examplefracfrac Examplefracfrac,False
+last2,128,254,plain-01,The capital of France is,Paris,0fty Examplefracfrac Examplefracfrac,False
+last2,190,378,plain-01,The capital of France is,Paris,0fty How2thag How Howfrac,False
+last2,382,762,plain-01,The capital of France is,Paris,0fty How0 Example Sevenfracfrac,False
+last6,1,0,plain-01,The capital of France is,Paris," Paris, with a population of approximately ",True
+last6,2,6,plain-01,The capital of France is,Paris," €1,ots.,,,1",False
+last6,4,18,plain-01,The capital of France is,Paris, €otsators18ics0icsots,False
+last6,8,42,plain-01,The capital of France is,Paris,uckabusots275000,False
+last6,16,90,plain-01,The capital of France is,Paris,uck28 (28 obey Multiplyfracfrac,False
+last6,32,186,plain-01,The capital of France is,Paris,uck28 (ullotsfracfracfty,False
+last6,64,378,plain-01,The capital of France is,Paris,uck28 (� typofracfracfrac,False
+last6,128,762,plain-01,The capital of France is,Paris, nearestftyftyftyftyftyfrac and,False
+middle1,1,0,plain-01,The capital of France is,Paris," Paris, with a population of approximately ",True
+middle1,2,1,plain-01,The capital of France is,Paris," Paris, with a population of approximately ",True
+middle1,4,3,plain-01,The capital of France is,Paris," Paris, with a population of 8",True
+middle1,7,6,plain-01,The capital of France is,Paris," not ""haf"" instead simply """,False
+middle1,8,7,plain-01,The capital of France is,Paris," not generally called ""rix meaning meaning meaning",False
+middle1,16,15,plain-01,The capital of France is,Paris,":
+
+:
+
+ usual laid Tight",False
+middle1,19,18,plain-01,The capital of France is,Paris,assume al iterate ( differentialdiff intervals:,False
+middle1,32,31,plain-01,The capital of France is,Paris,assume al iterateially glideś al Mouse,False
+middle1,43,42,plain-01,The capital of France is,Paris,assume al iterateially glideś al Mouse,False
+middle1,64,63,plain-01,The capital of France is,Paris,assume iterate,False
+middle1,91,90,plain-01,The capital of France is,Paris,assume iterate,False
+middle1,128,127,plain-01,The capital of France is,Paris,assume iterate,False
+middle1,187,186,plain-01,The capital of France is,Paris,assume rt,False
+middle1,379,378,plain-01,The capital of France is,Paris,Simply soed meaning meaning MadnessHall839,False
+middle1,763,762,plain-01,The capital of France is,Paris,Simply soed meaning meaning Madnessilt physicians,False
+middle2,1,0,plain-01,The capital of France is,Paris," Paris, with a population of approximately ",True
+middle2,2,2,plain-01,The capital of France is,Paris," Paris, with a population of about ",True
+middle2,4,6,plain-01,The capital of France is,Paris, \(       ,False
+middle2,8,14,plain-01,The capital of France is,Paris, \(       ,False
+middle2,10,18,plain-01,The capital of France is,Paris, at at at. What is the capital,False
+middle2,16,30,plain-01,The capital of France is,Paris, called acronym abbreviation acronym acronym stands acronym acronym,False
+middle2,22,42,plain-01,The capital of France is,Paris, called acronym acronym acronym acronym stands stands spread,False
+middle2,32,62,plain-01,The capital of France is,Paris, called acronym acronym acronym acronym stands acronym acronym,False
+middle2,46,90,plain-01,The capital of France is,Paris, called acronym acronym acronym acronym stands acronym acronym,False
+middle2,64,126,plain-01,The capital of France is,Paris, acronym stands meaning meansliter acronym acronym acronym,False
+middle2,94,186,plain-01,The capital of France is,Paris, acronym stands meaning meansliter acronym acronym acronym,False
+middle2,128,254,plain-01,The capital of France is,Paris, acronym stands meaning meansliter acronym acronym acronym,False
+middle2,190,378,plain-01,The capital of France is,Paris, acronym stands meaning meansliter acronym acronym acronym,False
+middle2,382,762,plain-01,The capital of France is,Paris, named named named named named named named named,False
+llama4,1,0,plain-01,The capital of France is,Paris, Paris. The capital of Spain is Madrid,True
+llama4,2,6,plain-01,The capital of France is,Paris, Paris. The capital of Spain is Madrid,True
+llama4,4,18,plain-01,The capital of France is,Paris, Paris. The capital of Spain is Madrid,True
+llama4,8,42,plain-01,The capital of France is,Paris, Paris. The capital of Spain is Madrid,True
+llama4,16,90,plain-01,The capital of France is,Paris, Paris. The capital of Spain is Madrid,True
+llama4,32,186,plain-01,The capital of France is,Paris, Paris. The capital of Spain is Madrid,True
+llama4,64,378,plain-01,The capital of France is,Paris, Paris. The capital of Spain is Madrid,True
+llama4,128,762,plain-01,The capital of France is,Paris, Paris. The capital of Spain is Madrid,True
+middle6,1,0,plain-02,The day immediately after Monday is,Tuesday," Tuesday.
+
+### Question 2
+**",True
+middle6,2,6,plain-02,The day immediately after Monday is,Tuesday," Tuesday. Therefore, the day immediately before",True
+middle6,4,18,plain-02,The day immediately after Monday is,Tuesday," Tuesday. Therefore, the day immediately before",True
+middle6,8,42,plain-02,The day immediately after Monday is,Tuesday," Wednesday, so we know that Wednesday is",False
+middle6,16,90,plain-02,The day immediately after Monday is,Tuesday," Wednesday, aligning exactly Monday Monday Wednesday",False
+middle6,32,186,plain-02,The day immediately after Monday is,Tuesday, Friday October Day Friday Day Friday Day Friday,False
+middle6,64,378,plain-02,The day immediately after Monday is,Tuesday, Friday October Day Friday Day Friday Day Friday,False
+middle6,128,762,plain-02,The day immediately after Monday is,Tuesday, Friday October Day Friday Day Friday Day Friday,False
+last2,1,0,plain-02,The day immediately after Monday is,Tuesday," Tuesday.
+
+### Question 2
+**",True
+last2,2,2,plain-02,The day immediately after Monday is,Tuesday,":
+
+\ceptAAAAA",False
+last2,4,6,plain-02,The day immediately after Monday is,Tuesday,"ots, If To The Gooduting Good",False
+last2,8,14,plain-02,The day immediately after Monday is,Tuesday,uting Howots Howotsuting Howots,False
+last2,10,18,plain-02,The day immediately after Monday is,Tuesday," How, Howots, Decabus63",False
+last2,16,30,plain-02,The day immediately after Monday is,Tuesday, ‎abus ‎ftyfty Howthagfty,False
+last2,22,42,plain-02,The day immediately after Monday is,Tuesday,thagfracfracfracthagftyfracfrac,False
+last2,32,62,plain-02,The day immediately after Monday is,Tuesday,thagfracfracfracfrac Howfracfrac,False
+last2,46,90,plain-02,The day immediately after Monday is,Tuesday,thagfracfracfracfrac ‎fracfrac,False
+last2,64,126,plain-02,The day immediately after Monday is,Tuesday,thagfracfracfracfracorem Examplefrac,False
+last2,94,186,plain-02,The day immediately after Monday is,Tuesday,thagfracfracfracfracorem Examplefrac,False
+last2,128,254,plain-02,The day immediately after Monday is,Tuesday,thagfracfracfracfracthag Examplefrac,False
+last2,190,378,plain-02,The day immediately after Monday is,Tuesday,thagfracfracfracfracthag Examplefrac,False
+last2,382,762,plain-02,The day immediately after Monday is,Tuesday,thagfracfracfracfracthag Examplefrac,False
+last6,1,0,plain-02,The day immediately after Monday is,Tuesday," Tuesday.
+
+### Question 2
+**",True
+last6,2,6,plain-02,The day immediately after Monday is,Tuesday," Tuesday, therefore, the day immediately before",True
+last6,4,18,plain-02,The day immediately after Monday is,Tuesday,", thereforeotsilateralutingilateral{{",False
+last6,8,42,plain-02,The day immediately after Monday is,Tuesday,", therefore To Messsecond To early morning",False
+last6,16,90,plain-02,The day immediately after Monday is,Tuesday, (-uckfracmatrix)-fracproduffed,False
+last6,32,186,plain-02,The day immediately after Monday is,Tuesday, (-uckfracfracfracfracfracfrac,False
+last6,64,378,plain-02,The day immediately after Monday is,Tuesday,ots�����frac�,False
+last6,128,762,plain-02,The day immediately after Monday is,Tuesday,ots�����34�,False
+middle1,1,0,plain-02,The day immediately after Monday is,Tuesday," Tuesday.
+
+### Question 2
+**",True
+middle1,2,1,plain-02,The day immediately after Monday is,Tuesday, Tuesday.,True
+middle1,4,3,plain-02,The day immediately after Monday is,Tuesday,":
+
+\[ 1 + 1 =",False
+middle1,7,6,plain-02,The day immediately after Monday is,Tuesday,":
+
+:
+
+:
+
+- 2nd term",False
+middle1,8,7,plain-02,The day immediately after Monday is,Tuesday,":
+
+:
+
+:
+
+- 2nd in",False
+middle1,16,15,plain-02,The day immediately after Monday is,Tuesday,":
+
+:
+
+:
+
+ Symbol: "" Lawilot",False
+middle1,19,18,plain-02,The day immediately after Monday is,Tuesday,":
+
+:
+
+:
+
+ sam AS burstT burst",False
+middle1,32,31,plain-02,The day immediately after Monday is,Tuesday,":
+
+:
+
+:
+
+ sameliaarge",False
+middle1,43,42,plain-02,The day immediately after Monday is,Tuesday,":
+
+:
+
+:
+
+ sameliaarge",False
+middle1,64,63,plain-02,The day immediately after Monday is,Tuesday,":
+
+:
+
+:
+
+ sameliaarge",False
+middle1,91,90,plain-02,The day immediately after Monday is,Tuesday,":
+
+:
+
+:
+
+ sameliaarge",False
+middle1,128,127,plain-02,The day immediately after Monday is,Tuesday,":
+
+:
+
+:
+
+ sameliaarge",False
+middle1,187,186,plain-02,The day immediately after Monday is,Tuesday, Sugarigne meaning meaning meaning meaning further thereof,False
+middle1,379,378,plain-02,The day immediately after Monday is,Tuesday, Sugarsteamara meaning meaning meaning MadnessHall,False
+middle1,763,762,plain-02,The day immediately after Monday is,Tuesday," Sugar:
+
+:
+
+ samilt burst:
+
+:
+
+",False
+middle2,1,0,plain-02,The day immediately after Monday is,Tuesday," Tuesday.
+
+### Question 2
+**",True
+middle2,2,2,plain-02,The day immediately after Monday is,Tuesday," Tuesday. Therefore, the day immediately before",True
+middle2,4,6,plain-02,The day immediately after Monday is,Tuesday," Tuesday, which is 1 day away",True
+middle2,8,14,plain-02,The day immediately after Monday is,Tuesday,  calendar day + calendar calendar calendar calendar,False
+middle2,10,18,plain-02,The day immediately after Monday is,Tuesday, calendarically ahead of the preceding day calendar,False
+middle2,16,30,plain-02,The day immediately after Monday is,Tuesday, holiday holiday holiday Bra holiday acronym acronymuc,False
+middle2,22,42,plain-02,The day immediately after Monday is,Tuesday, holiday holiday holiday Bra holiday acronym acronymuc,False
+middle2,32,62,plain-02,The day immediately after Monday is,Tuesday, holiday holiday holiday Bra holiday acronym acronymuc,False
+middle2,46,90,plain-02,The day immediately after Monday is,Tuesday, holiday holiday holiday Bra holiday acronym acronymuc,False
+middle2,64,126,plain-02,The day immediately after Monday is,Tuesday, holiday holiday holidayoster holiday holiday holiday holiday,False
+middle2,94,186,plain-02,The day immediately after Monday is,Tuesday, holiday holiday holidayoster holiday holiday holiday holiday,False
+middle2,128,254,plain-02,The day immediately after Monday is,Tuesday, holiday holiday holidayoster holiday holiday holiday holiday,False
+middle2,190,378,plain-02,The day immediately after Monday is,Tuesday, holiday holiday holidayoster holiday holiday holiday holiday,False
+middle2,382,762,plain-02,The day immediately after Monday is,Tuesday, holiday holiday holidayoster holiday holiday holiday holiday,False
+llama4,1,0,plain-02,The day immediately after Monday is,Tuesday," Tuesday, and the day immediately after Tuesday",True
+llama4,2,6,plain-02,The day immediately after Monday is,Tuesday," Tuesday, and the day immediately before Wednesday",True
+llama4,4,18,plain-02,The day immediately after Monday is,Tuesday," Tuesday.
+
+### Question 5
+**",True
+llama4,8,42,plain-02,The day immediately after Monday is,Tuesday," Tuesday.
+
+### Question 5
+**",True
+llama4,16,90,plain-02,The day immediately after Monday is,Tuesday," Tuesday.
+
+### Question 5
+**",True
+llama4,32,186,plain-02,The day immediately after Monday is,Tuesday," Tuesday.
+
+### Question 5
+**",True
+llama4,64,378,plain-02,The day immediately after Monday is,Tuesday," Tuesday.
+
+### Question 5
+**",True
+llama4,128,762,plain-02,The day immediately after Monday is,Tuesday," Tuesday.
+
+### Question 5
+**",True
+middle6,1,0,plain-03,Mira keeps a brass key in a jar. The key is in the,jar, shape of a regular hexagon with each,False
+middle6,2,6,plain-03,Mira keeps a brass key in a jar. The key is in the,jar, shape of a rectangle with a length of,False
+middle6,4,18,plain-03,Mira keeps a brass key in a jar. The key is in the,jar, shape of a square with sides of ,False
+middle6,8,42,plain-03,Mira keeps a brass key in a jar. The key is in the,jar, left pocket with six metal pieces inside.,False
+middle6,16,90,plain-03,Mira keeps a brass key in a jar. The key is in the,jar, opening filled all year ago because weather wear,False
+middle6,32,186,plain-03,Mira keeps a brass key in a jar. The key is in the,jar, opening filled all fall spring spring spring spring,False
+middle6,64,378,plain-03,Mira keeps a brass key in a jar. The key is in the,jar, opening opening opening door door door closed opening,False
+middle6,128,762,plain-03,Mira keeps a brass key in a jar. The key is in the,jar, pockets suit pockets capacity capacity capacity capacity capacity,False
+last2,1,0,plain-03,Mira keeps a brass key in a jar. The key is in the,jar, shape of a regular hexagon with each,False
+last2,2,2,plain-03,Mira keeps a brass key in a jar. The key is in the,jar, form of a sphere of diameter 7,False
+last2,4,6,plain-03,Mira keeps a brass key in a jar. The key is in the,jar,"$
+
+ftyloorares5**us5",False
+last2,8,14,plain-03,Mira keeps a brass key in a jar. The key is in the,jar, yearsutinguting63 Solution ftyfrac,False
+last2,10,18,plain-03,Mira keeps a brass key in a jar. The key is in the,jar,fracthag33 internal{thagfracfrac,False
+last2,16,30,plain-03,Mira keeps a brass key in a jar. The key is in the,jar,fracthag33 Madridthagfracfracfrac,False
+last2,22,42,plain-03,Mira keeps a brass key in a jar. The key is in the,jar,fracthag423157)-thagfracfrac,False
+last2,32,62,plain-03,Mira keeps a brass key in a jar. The key is in the,jar,fracthag Equipthagfracfracfracfrac,False
+last2,46,90,plain-03,Mira keeps a brass key in a jar. The key is in the,jar,fracfracthag0fracfracfracfrac,False
+last2,64,126,plain-03,Mira keeps a brass key in a jar. The key is in the,jar,fracfracthag^fracfracfracfrac,False
+last2,94,186,plain-03,Mira keeps a brass key in a jar. The key is in the,jar,fracfracthag) Conclusionthagfracfrac,False
+last2,128,254,plain-03,Mira keeps a brass key in a jar. The key is in the,jar,fracfracthagfracfracfracfracfrac,False
+last2,190,378,plain-03,Mira keeps a brass key in a jar. The key is in the,jar,fracfracfracfracfracfracfracfrac,False
+last2,382,762,plain-03,Mira keeps a brass key in a jar. The key is in the,jar,fracfracfracfracfracfracfracfrac,False
+last6,1,0,plain-03,Mira keeps a brass key in a jar. The key is in the,jar, shape of a regular hexagon with each,False
+last6,2,6,plain-03,Mira keeps a brass key in a jar. The key is in the,jar," 5 o’clock position, and",False
+last6,4,18,plain-03,Mira keeps a brass key in a jar. The key is in the,jar," gro longitudinal to Gro5, gro5",False
+last6,8,42,plain-03,Mira keeps a brass key in a jar. The key is in the,jar,u0ots0242400,False
+last6,16,90,plain-03,Mira keeps a brass key in a jar. The key is in the,jar,ufracfracftyfracacentfracfrac,False
+last6,32,186,plain-03,Mira keeps a brass key in a jar. The key is in the,jar,ufracfracftyfracacentfracbin,False
+last6,64,378,plain-03,Mira keeps a brass key in a jar. The key is in the,jar,ufracfracftyfraccheck gravefrac,False
+last6,128,762,plain-03,Mira keeps a brass key in a jar. The key is in the,jar,ufracfracftybinfracbinfrac,False
+middle1,1,0,plain-03,Mira keeps a brass key in a jar. The key is in the,jar, shape of a regular hexagon with each,False
+middle1,2,1,plain-03,Mira keeps a brass key in a jar. The key is in the,jar, shape of a cylinder with a diameter of,False
+middle1,4,3,plain-03,Mira keeps a brass key in a jar. The key is in the,jar, middle of the 12 numbers in the,False
+middle1,7,6,plain-03,Mira keeps a brass key in a jar. The key is in the,jar," same243 Sat ordinal, denoted as",False
+middle1,8,7,plain-03,Mira keeps a brass key in a jar. The key is in the,jar, following following Mohuerorne decrement whose value,False
+middle1,16,15,plain-03,Mira keeps a brass key in a jar. The key is in the,jar, following followinglikilt burstesaorne Tight,False
+middle1,19,18,plain-03,Mira keeps a brass key in a jar. The key is in the,jar, Sophie sublist listened?v: letters particular Rosenberg,False
+middle1,32,31,plain-03,Mira keeps a brass key in a jar. The key is in the,jar, Sophie imp Van class under780iper Forgot,False
+middle1,43,42,plain-03,Mira keeps a brass key in a jar. The key is in the,jar, furnish luckily al limited Fouriltorne Sang,False
+middle1,64,63,plain-03,Mira keeps a brass key in a jar. The key is in the,jar, furnish luckily al limit Sit case Leather prim,False
+middle1,91,90,plain-03,Mira keeps a brass key in a jar. The key is in the,jar, furnish PWMilde,False
+middle1,128,127,plain-03,Mira keeps a brass key in a jar. The key is in the,jar, Masters Madness PLUS PLUS further furtheretc oneself,False
+middle1,187,186,plain-03,Mira keeps a brass key in a jar. The key is in the,jar, Masters Madness PLUS PLUS further furtheretc oneself,False
+middle1,379,378,plain-03,Mira keeps a brass key in a jar. The key is in the,jar, Masters Madness PLUS PLUS further furtherFurtherilt,False
+middle1,763,762,plain-03,Mira keeps a brass key in a jar. The key is in the,jar, Masters Madness PLUS PLUS further further next further,False
+middle2,1,0,plain-03,Mira keeps a brass key in a jar. The key is in the,jar, shape of a regular hexagon with each,False
+middle2,2,2,plain-03,Mira keeps a brass key in a jar. The key is in the,jar, shape of a cube with a side length,False
+middle2,4,6,plain-03,Mira keeps a brass key in a jar. The key is in the,jar, shape of a cube with a side of,False
+middle2,8,14,plain-03,Mira keeps a brass key in a jar. The key is in the,jar," left, never unused, never seldom seldom",False
+middle2,10,18,plain-03,Mira keeps a brass key in a jar. The key is in the,jar," Contents everywhere mode, symbol represented symbol name",False
+middle2,16,30,plain-03,Mira keeps a brass key in a jar. The key is in the,jar, storage exactly only when seldom seldom seldom unused,False
+middle2,22,42,plain-03,Mira keeps a brass key in a jar. The key is in the,jar, unused seldom seldom seldom probablywordsosi alphabet,False
+middle2,32,62,plain-03,Mira keeps a brass key in a jar. The key is in the,jar, unused seldom seldom seldom seldomoster bought bought,False
+middle2,46,90,plain-03,Mira keeps a brass key in a jar. The key is in the,jar, unused seldom seldom seldom seldomoster unwanted Universe,False
+middle2,64,126,plain-03,Mira keeps a brass key in a jar. The key is in the,jar, unused seldom seldom seldom seldomoster namesosi,False
+middle2,94,186,plain-03,Mira keeps a brass key in a jar. The key is in the,jar, unused seldom seldom seldom seldomoster namesosi,False
+middle2,128,254,plain-03,Mira keeps a brass key in a jar. The key is in the,jar, unused seldom seldom seldom seldomoster namesosi,False
+middle2,190,378,plain-03,Mira keeps a brass key in a jar. The key is in the,jar, unused seldom seldom seldom seldomoster holidayosi,False
+middle2,382,762,plain-03,Mira keeps a brass key in a jar. The key is in the,jar, seldom seldom seldom seldom seldom future possibility possibility,False
+llama4,1,0,plain-03,Mira keeps a brass key in a jar. The key is in the,jar, shape of a cylinder with a diameter of,False
+llama4,2,6,plain-03,Mira keeps a brass key in a jar. The key is in the,jar, shape of a cylinder with a diameter of,False
+llama4,4,18,plain-03,Mira keeps a brass key in a jar. The key is in the,jar, shape of a cylinder with a diameter of,False
+llama4,8,42,plain-03,Mira keeps a brass key in a jar. The key is in the,jar, shape of a cylinder with a diameter of,False
+llama4,16,90,plain-03,Mira keeps a brass key in a jar. The key is in the,jar, shape of a cylinder with a diameter of,False
+llama4,32,186,plain-03,Mira keeps a brass key in a jar. The key is in the,jar, shape of a cylinder with a diameter of,False
+llama4,64,378,plain-03,Mira keeps a brass key in a jar. The key is in the,jar, shape of a cylinder with a diameter of,False
+llama4,128,762,plain-03,Mira keeps a brass key in a jar. The key is in the,jar, shape of a cylinder with a diameter of,False
+middle6,1,0,plain-04,The opposite of north is,south," south.  
+The opposite of east is",True
+middle6,2,6,plain-04,The opposite of north is,south," south. So, the opposite of north",True
+middle6,4,18,plain-04,The opposite of north is,south," west, or count count count left or",False
+middle6,8,42,plain-04,The opposite of north is,south, west west west west west west west west,False
+middle6,16,90,plain-04,The opposite of north is,south, west west west west west west west west,False
+middle6,32,186,plain-04,The opposite of north is,south, west west west west west west west west,False
+middle6,64,378,plain-04,The opposite of north is,south, west west west west west west west west,False
+middle6,128,762,plain-04,The opposite of north is,south, west west west west west west west west,False
+last2,1,0,plain-04,The opposite of north is,south," south.  
+The opposite of east is",True
+last2,2,2,plain-04,The opposite of north is,south,":
+
+- (ynomials) \(****",False
+last2,4,6,plain-04,The opposite of north is,south,"ots, sum20ots, sumots",False
+last2,8,14,plain-04,The opposite of north is,south,"ots,micfty20 Solmicfrac",False
+last2,10,18,plain-04,The opposite of north is,south," For Brook How Solution,ivative How Practice",False
+last2,16,30,plain-04,The opposite of north is,south,thag -thagfracfracfracfracfrac,False
+last2,22,42,plain-04,The opposite of north is,south,thagfracfrac Codefracfracfracfty,False
+last2,32,62,plain-04,The opposite of north is,south,thagfracfrac Codefracfracfracfty,False
+last2,46,90,plain-04,The opposite of north is,south,thagfracfrac Examplefracfracfracfrac,False
+last2,64,126,plain-04,The opposite of north is,south,thagfracfrac Examplefracfracfracfrac,False
+last2,94,186,plain-04,The opposite of north is,south,thagfracfrac Howthagfracfracfrac,False
+last2,128,254,plain-04,The opposite of north is,south,thagfracfrac Howthagfracfracfrac,False
+last2,190,378,plain-04,The opposite of north is,south,thagfracfrac Howfracfracfracfrac,False
+last2,382,762,plain-04,The opposite of north is,south,frac Recommendedfracfracfracthag Examplethag,False
+last6,1,0,plain-04,The opposite of north is,south," south.  
+The opposite of east is",True
+last6,2,6,plain-04,The opposite of north is,south," south, therefore, the opposite of ",True
+last6,4,18,plain-04,The opposite of north is,south, therefore therefore S W W W W W,False
+last6,8,42,plain-04,The opposite of north is,south, Therefore) Namewick Sfty Touck,False
+last6,16,90,plain-04,The opposite of north is,south,^\’t bumperfty0^\ multiplied0,False
+last6,32,186,plain-04,The opposite of north is,south,frac70 rew viafrac70jectivefrac,False
+last6,64,378,plain-04,The opposite of north is,south,frac70 rew viafracjectivefracots,False
+last6,128,762,plain-04,The opposite of north is,south,frac reversiblefracfracfracjectivejectivefrac,False
+middle1,1,0,plain-04,The opposite of north is,south," south.  
+The opposite of east is",True
+middle1,2,1,plain-04,The opposite of north is,south," south, and the opposite of east is",True
+middle1,4,3,plain-04,The opposite of north is,south," south. So, the opposite of east",True
+middle1,7,6,plain-04,The opposite of north is,south," the same again again, and again again",False
+middle1,8,7,plain-04,The opposite of north is,south, another oneself al. meaning meaninguzzrt,False
+middle1,16,15,plain-04,The opposite of north is,south, another oneself alSouSoxp al oppos,False
+middle1,19,18,plain-04,The opposite of north is,south, anotherugg Filtersoted nerves prepaidvaluatevaluate,False
+middle1,32,31,plain-04,The opposite of north is,south, anotherugg Filtersed,False
+middle1,43,42,plain-04,The opposite of north is,south, anotherugg garg TRUE statements will start Bo,False
+middle1,64,63,plain-04,The opposite of north is,south, same couldnry,False
+middle1,91,90,plain-04,The opposite of north is,south, same couldnry,False
+middle1,128,127,plain-04,The opposite of north is,south, same couldnry,False
+middle1,187,186,plain-04,The opposite of north is,south, same couldnry,False
+middle1,379,378,plain-04,The opposite of north is,south, same couldnilt iterate meaning Madness Madness thereof,False
+middle1,763,762,plain-04,The opposite of north is,south, same couldnilt iterate meaning Madness Madness thereof,False
+middle2,1,0,plain-04,The opposite of north is,south," south.  
+The opposite of east is",True
+middle2,2,2,plain-04,The opposite of north is,south," south.  
+The opposite of east is",True
+middle2,4,6,plain-04,The opposite of north is,south," south.  
+The opposite of east is",True
+middle2,8,14,plain-04,The opposite of north is,south, called either the opposite direction or called or,False
+middle2,10,18,plain-04,The opposite of north is,south, called westwards called heading or aka abbreviated,False
+middle2,16,30,plain-04,The opposite of north is,south, shortcut shortened stands name given shortened meaning meaning,False
+middle2,22,42,plain-04,The opposite of north is,south, directed direction direction direction direction direction direction direction,False
+middle2,32,62,plain-04,The opposite of north is,south, directed direction direction direction direction direction direction direction,False
+middle2,46,90,plain-04,The opposite of north is,south, directed direction direction direction direction direction direction direction,False
+middle2,64,126,plain-04,The opposite of north is,south, directed direction direction direction direction direction direction direction,False
+middle2,94,186,plain-04,The opposite of north is,south, directed direction direction direction direction direction direction direction,False
+middle2,128,254,plain-04,The opposite of north is,south, instead mean Madness name name abbreviated abbreviated stands,False
+middle2,190,378,plain-04,The opposite of north is,south, instead mean Madness name name abbreviated abbreviated stands,False
+middle2,382,762,plain-04,The opposite of north is,south, instead mean Madness suffix suffixliter pressliter,False
+llama4,1,0,plain-04,The opposite of north is,south," south, and the opposite of east is",True
+llama4,2,6,plain-04,The opposite of north is,south," south, so the direction of the resultant",True
+llama4,4,18,plain-04,The opposite of north is,south," south, so the direction is south.
+
+",True
+llama4,8,42,plain-04,The opposite of north is,south," south, so the direction is south.
+
+",True
+llama4,16,90,plain-04,The opposite of north is,south," south, so the direction is south.
+
+",True
+llama4,32,186,plain-04,The opposite of north is,south," south, so the direction is south.
+
+",True
+llama4,64,378,plain-04,The opposite of north is,south," south, so the direction is south.
+
+",True
+llama4,128,762,plain-04,The opposite of north is,south," south, so the direction is south.
+
+",True
+middle6,1,0,plain-05,A triangle has how many sides? Answer in words:,three," three.
+
+### Question 2
+What",True
+middle6,2,6,plain-05,A triangle has how many sides? Answer in words:,three," 3 sides.
+
+**Question 2",False
+middle6,4,18,plain-05,A triangle has how many sides? Answer in words:,three," 3 sides, 3 sides,",False
+middle6,8,42,plain-05,A triangle has how many sides? Answer in words:,three, 3 sides. Each sides of a,False
+middle6,16,90,plain-05,A triangle has how many sides? Answer in words:,three, rectangle shape shape shape shape shape shape shape,False
+middle6,32,186,plain-05,A triangle has how many sides? Answer in words:,three, rectangle shape shape shape shape shape shape shape,False
+middle6,64,378,plain-05,A triangle has how many sides? Answer in words:,three, yes yes yes yes yes yes yes yes,False
+middle6,128,762,plain-05,A triangle has how many sides? Answer in words:,three, yes yes yes yes yes yes yes yes,False
+last2,1,0,plain-05,A triangle has how many sides? Answer in words:,three," three.
+
+### Question 2
+What",True
+last2,2,2,plain-05,A triangle has how many sides? Answer in words:,three," three.
+
+## Step-by-p-",True
+last2,4,6,plain-05,A triangle has how many sides? Answer in words:,three,"ots.”
+
+## Lines, Plan,,",False
+last2,8,14,plain-05,A triangle has how many sides? Answer in words:,three,utinguting0ots0ots0ots,False
+last2,10,18,plain-05,A triangle has how many sides? Answer in words:,three, How750ots00ots0,False
+last2,16,30,plain-05,A triangle has how many sides? Answer in words:,three, ‎0frac Solution609. How Question,False
+last2,22,42,plain-05,A triangle has how many sides? Answer in words:,three,thag00fracfracfracfracfrac,False
+last2,32,62,plain-05,A triangle has how many sides? Answer in words:,three,thag00fracfracfracfracfrac,False
+last2,46,90,plain-05,A triangle has how many sides? Answer in words:,three,thag00fracfracfracfracfrac,False
+last2,64,126,plain-05,A triangle has how many sides? Answer in words:,three,thag00fracfracfracfracfrac,False
+last2,94,186,plain-05,A triangle has how many sides? Answer in words:,three,thag00fracfracfracfracfrac,False
+last2,128,254,plain-05,A triangle has how many sides? Answer in words:,three,thag00fracfracfracfracfrac,False
+last2,190,378,plain-05,A triangle has how many sides? Answer in words:,three,thag00fracfracfracfracfrac,False
+last2,382,762,plain-05,A triangle has how many sides? Answer in words:,three,thag incl Howfracfracfracfracfrac,False
+last6,1,0,plain-05,A triangle has how many sides? Answer in words:,three," three.
+
+### Question 2
+What",True
+last6,2,6,plain-05,A triangle has how many sides? Answer in words:,three," three.
+
+# Answers
+
+1. **",True
+last6,4,18,plain-05,A triangle has how many sides? Answer in words:,three,(n inclusive marked ✓ marked none marked none,False
+last6,8,42,plain-05,A triangle has how many sides? Answer in words:,three," Johnston Nick Duck Dastcran,",False
+last6,16,90,plain-05,A triangle has how many sides? Answer in words:,three,624 alone02424 alone24 alone24,False
+last6,32,186,plain-05,A triangle has how many sides? Answer in words:,three,24 alone solo campfracfracfracfrac,False
+last6,64,378,plain-05,A triangle has how many sides? Answer in words:,three,2424grow -|m Att -.,False
+last6,128,762,plain-05,A triangle has how many sides? Answer in words:,three,..grow anywhere Orient T Combination Div,False
+middle1,1,0,plain-05,A triangle has how many sides? Answer in words:,three," three.
+
+### Question 2
+What",True
+middle1,2,1,plain-05,A triangle has how many sides? Answer in words:,three," three sides.
+
+### 2. Triangle",True
+middle1,4,3,plain-05,A triangle has how many sides? Answer in words:,three," ""two."" The triangle is a triangle",False
+middle1,7,6,plain-05,A triangle has how many sides? Answer in words:,three," "" meaning that it has 3 letters",False
+middle1,8,7,plain-05,A triangle has how many sides? Answer in words:,three,"-(Hallwhal tread, Top of",False
+middle1,16,15,plain-05,A triangle has how many sides? Answer in words:,three, meaningprefer speakingcontext limited limited fashion Tight,False
+middle1,19,18,plain-05,A triangle has how many sides? Answer in words:,three, meaning Madness unfamiliar multis Madness693 NSF next,False
+middle1,32,31,plain-05,A triangle has how many sides? Answer in words:,three, meaning Madness unfamiliar))* then then further further,False
+middle1,43,42,plain-05,A triangle has how many sides? Answer in words:,three, meaning Madness unfamiliar))* then further furtheretc,False
+middle1,64,63,plain-05,A triangle has how many sides? Answer in words:,three, meaning Madness terminology infinite infinite Bathroom spelling graph,False
+middle1,91,90,plain-05,A triangle has how many sides? Answer in words:,three, meaning Madness spelling but nevertheless nevertheless hall ,False
+middle1,128,127,plain-05,A triangle has how many sides? Answer in words:,three, meaning Madness spelling but nevertheless nevertheless hall ,False
+middle1,187,186,plain-05,A triangle has how many sides? Answer in words:,three, meaning Madness spelling but basically Simply surround enclosing,False
+middle1,379,378,plain-05,A triangle has how many sides? Answer in words:,three, meaning Madness spelling but basicallyNeither pts-a,False
+middle1,763,762,plain-05,A triangle has how many sides? Answer in words:,three, meaning Madness spelling but basicallyNeither ptsdouble,False
+middle2,1,0,plain-05,A triangle has how many sides? Answer in words:,three," three.
+
+### Question 2
+What",True
+middle2,2,2,plain-05,A triangle has how many sides? Answer in words:,three, three. How many angles? Answer in,True
+middle2,4,6,plain-05,A triangle has how many sides? Answer in words:,three, 3 sides. It is called a,False
+middle2,8,14,plain-05,A triangle has how many sides? Answer in words:,three," ""3"" or abbreviated shortened shortened shortened",False
+middle2,10,18,plain-05,A triangle has how many sides? Answer in words:,three, all four corners of the triangle that are,False
+middle2,16,30,plain-05,A triangle has how many sides? Answer in words:,three, exactly four corners referred referred referred called fresh,False
+middle2,22,42,plain-05,A triangle has how many sides? Answer in words:,three, exactly number evenlyadeicient wordbsp mark,False
+middle2,32,62,plain-05,A triangle has how many sides? Answer in words:,three, exactly number evenlyadepeerer vice,False
+middle2,46,90,plain-05,A triangle has how many sides? Answer in words:,three, exactly number evenly mon Madness dynamic595 Twitter,False
+middle2,64,126,plain-05,A triangle has how many sides? Answer in words:,three, total number shortened meaningliter stands meaningliter,False
+middle2,94,186,plain-05,A triangle has how many sides? Answer in words:,three, total symbol symbol symbol symbol symbol symbol symbol,False
+middle2,128,254,plain-05,A triangle has how many sides? Answer in words:,three, total symbol symbol symbol symbol symbol symbol symbol,False
+middle2,190,378,plain-05,A triangle has how many sides? Answer in words:,three, total symbol symbol symbol symbol symbol symbol symbol,False
+middle2,382,762,plain-05,A triangle has how many sides? Answer in words:,three, total symbol symbol symbol symbol symbol symbol symbol,False
+llama4,1,0,plain-05,A triangle has how many sides? Answer in words:,three," ""three sides.""
+
+**Answer:** A",False
+llama4,2,6,plain-05,A triangle has how many sides? Answer in words:,three," ""three.""
+
+**Question 2:**",False
+llama4,4,18,plain-05,A triangle has how many sides? Answer in words:,three," ""A triangle has three sides.""
+
+###",False
+llama4,8,42,plain-05,A triangle has how many sides? Answer in words:,three," ""A triangle has three sides.""
+
+###",False
+llama4,16,90,plain-05,A triangle has how many sides? Answer in words:,three," ""A triangle has three sides.""
+
+###",False
+llama4,32,186,plain-05,A triangle has how many sides? Answer in words:,three," ""A triangle has three sides.""
+
+###",False
+llama4,64,378,plain-05,A triangle has how many sides? Answer in words:,three," ""A triangle has three sides.""
+
+###",False
+llama4,128,762,plain-05,A triangle has how many sides? Answer in words:,three," ""A triangle has three sides.""
+
+###",False
+middle6,1,0,plain-06,The first month of the calendar year is,January," January, the second month is February,",True
+middle6,2,6,plain-06,The first month of the calendar year is,January," January, which is the first month of",True
+middle6,4,18,plain-06,The first month of the calendar year is,January," January, which is also International Day International",True
+middle6,8,42,plain-06,The first month of the calendar year is,January," January, January Day number  calendar year",True
+middle6,16,90,plain-06,The first month of the calendar year is,January, January202202202202202202202,False
+middle6,32,186,plain-06,The first month of the calendar year is,January, January date calendar month calendar month calendar month,True
+middle6,64,378,plain-06,The first month of the calendar year is,January, fall fall fall fall fall fall fall fall,False
+middle6,128,762,plain-06,The first month of the calendar year is,January,fall fall fall fall fall fall fall fall,False
+last2,1,0,plain-06,The first month of the calendar year is,January," January, the second month is February,",True
+last2,2,2,plain-06,The first month of the calendar year is,January," January.ots., The first day of",True
+last2,4,6,plain-06,The first month of the calendar year is,January," inclusive, so:
+
+$$otsabus9",False
+last2,8,14,plain-06,The first month of the calendar year is,January," We0**
+
+ftyots0fracfrac",False
+last2,10,18,plain-06,The first month of the calendar year is,January, Early How (otsfracthagfracots,False
+last2,16,30,plain-06,The first month of the calendar year is,January, Early ‎fty0fracftyfrac0,False
+last2,22,42,plain-06,The first month of the calendar year is,January, Early ‎ftyfracfracftyfracfty,False
+last2,32,62,plain-06,The first month of the calendar year is,January, Earlythag00 Codefracthagfrac,False
+last2,46,90,plain-06,The first month of the calendar year is,January, Earlythag00 Codefracfracfrac,False
+last2,64,126,plain-06,The first month of the calendar year is,January, How ‎abusfracfracfrac Examplefrac,False
+last2,94,186,plain-06,The first month of the calendar year is,January, Thomasthagfracfracthagfracfrac ‎,False
+last2,128,254,plain-06,The first month of the calendar year is,January,57fracfrac Examplefracfracfracorem,False
+last2,190,378,plain-06,The first month of the calendar year is,January,57fracfrac Examplefracfracfracthag,False
+last2,382,762,plain-06,The first month of the calendar year is,January,57fracfrac Howthag�fracfrac,False
+last6,1,0,plain-06,The first month of the calendar year is,January," January, the second month is February,",True
+last6,2,6,plain-06,The first month of the calendar year is,January," January, followed by February.
+
+## What",True
+last6,4,18,plain-06,The first month of the calendar year is,January, Dec5850 BCE BCE BEots It,False
+last6,8,42,plain-06,The first month of the calendar year is,January, PD0ivative979017FB017962,False
+last6,16,90,plain-06,The first month of the calendar year is,January,ards wet Eots wet Early Bank35,False
+last6,32,186,plain-06,The first month of the calendar year is,January,ards wet^frac wet(standard wet,False
+last6,64,378,plain-06,The first month of the calendar year is,January,akk�� wetfracfrac0frac,False
+last6,128,762,plain-06,The first month of the calendar year is,January,akk�� wetfracfrac0frac,False
+middle1,1,0,plain-06,The first month of the calendar year is,January," January, the second month is February,",True
+middle1,2,1,plain-06,The first month of the calendar year is,January," January, the second month is February,",True
+middle1,4,3,plain-06,The first month of the calendar year is,January," the first day of the calendar year,",False
+middle1,7,6,plain-06,The first month of the calendar year is,January, the meanuer means meaning meaning motivate meaning,False
+middle1,8,7,plain-06,The first month of the calendar year is,January," usually either either EITHER:
+:
+:
+-",False
+middle1,16,15,plain-06,The first month of the calendar year is,January, starts start start Everywhereinnade,False
+middle1,19,18,plain-06,The first month of the calendar year is,January, startsays means Meaning Madness,False
+middle1,32,31,plain-06,The first month of the calendar year is,January, defaultsed defaults Caldwellinn JUST note mind,False
+middle1,43,42,plain-06,The first month of the calendar year is,January, defaultsed defaults further another little fresh al,False
+middle1,64,63,plain-06,The first month of the calendar year is,January, default default default thereof Effect: competing conflicting,False
+middle1,91,90,plain-06,The first month of the calendar year is,January, default default default thereof Effect: competing conflicting,False
+middle1,128,127,plain-06,The first month of the calendar year is,January, default default default thereof Effect: competing conflicting,False
+middle1,187,186,plain-06,The first month of the calendar year is,January, default default default thereof Effect: competing conflicting,False
+middle1,379,378,plain-06,The first month of the calendar year is,January, default default default thereof reach prim Meaning Madness,False
+middle1,763,762,plain-06,The first month of the calendar year is,January, default default default thereof total total Carpetati,False
+middle2,1,0,plain-06,The first month of the calendar year is,January," January, the second month is February,",True
+middle2,2,2,plain-06,The first month of the calendar year is,January," January, the second month is February,",True
+middle2,4,6,plain-06,The first month of the calendar year is,January," January, which is the first month of",True
+middle2,8,14,plain-06,The first month of the calendar year is,January," January, the month calendar makes the following",True
+middle2,10,18,plain-06,The first month of the calendar year is,January," January, month's month calendar day of",True
+middle2,16,30,plain-06,The first month of the calendar year is,January, January month calendar holiday holiday holiday holiday holiday,True
+middle2,22,42,plain-06,The first month of the calendar year is,January, holiday holiday holiday holiday holiday holiday holiday holiday,False
+middle2,32,62,plain-06,The first month of the calendar year is,January, holiday holiday holiday holiday holiday holiday holiday holiday,False
+middle2,46,90,plain-06,The first month of the calendar year is,January, holiday holiday holiday holiday holiday holiday holiday holiday,False
+middle2,64,126,plain-06,The first month of the calendar year is,January, holiday holiday holiday holiday holiday holiday holiday holiday,False
+middle2,94,186,plain-06,The first month of the calendar year is,January, holiday holiday holiday holiday holiday holiday holiday holiday,False
+middle2,128,254,plain-06,The first month of the calendar year is,January, holiday holiday holiday holiday holiday holiday holiday holiday,False
+middle2,190,378,plain-06,The first month of the calendar year is,January, holiday holiday holiday holiday holiday holiday holiday holiday,False
+middle2,382,762,plain-06,The first month of the calendar year is,January, holiday holiday holiday holiday holiday holiday holiday holiday,False
+llama4,1,0,plain-06,The first month of the calendar year is,January, January 1. The first day of,True
+llama4,2,6,plain-06,The first month of the calendar year is,January," January 1, and the last month",True
+llama4,4,18,plain-06,The first month of the calendar year is,January," January 1, and the last month",True
+llama4,8,42,plain-06,The first month of the calendar year is,January," January 1, and the last month",True
+llama4,16,90,plain-06,The first month of the calendar year is,January," January 1, and the last month",True
+llama4,32,186,plain-06,The first month of the calendar year is,January," January 1, and the last month",True
+llama4,64,378,plain-06,The first month of the calendar year is,January," January 1, and the last month",True
+llama4,128,762,plain-06,The first month of the calendar year is,January," January 1, and the last month",True
+middle6,1,0,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, not replaced. What is the probability that,False
+middle6,2,6,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, chosen at random. What is the probability,False
+middle6,4,18,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, randomly selected from a large bag containing ,False
+middle6,8,42,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, randomly randomly randomly likely to be either a,False
+middle6,16,90,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, coin decide based random selection randomly selecting either,False
+middle6,32,186,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, draws selection draws randomly inside box half half,False
+middle6,64,378,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, draws six symbols draws drawings draws among symbols,False
+middle6,128,762,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, draws six symbols draws drawings draws nine nine,False
+last2,1,0,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, not replaced. What is the probability that,False
+last2,2,2,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, not replaced when she washes a neighbor,False
+last2,4,6,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red," not ready good notice.
+
+ftyots The",False
+last2,8,14,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, ready^ots\)utingutingutingots,False
+last2,10,18,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, readyfracfracfracfracfracfracfrac,False
+last2,16,30,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, ditch hottest Q Rightthag^\ Finding0,False
+last2,22,42,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, ditch Q Rightfracfracfracfracfrac,False
+last2,32,62,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, ditch Wfracfracfracfracfracfrac,False
+last2,46,90,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red,825fracfracfracfracfracfracfrac,False
+last2,64,126,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red,825fracfracfracfracfracfracfrac,False
+last2,94,186,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, profilefracfracfracfracfracfracfrac,False
+last2,128,254,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, profilefracfracfracfracfracfracfrac,False
+last2,190,378,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, profilefracfracfracfracfracfracfrac,False
+last2,382,762,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red,/|fracthagfracfracfracfracfrac,False
+last6,1,0,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, not replaced. What is the probability that,False
+last6,2,6,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red," not replaced, therefore, when she randomly",False
+last6,4,18,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red," empty, therefore empty ash ash tabued",False
+last6,8,42,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red," empty, incurring, wet a dry",False
+last6,16,90,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, Deep819u{frac{acentfrac,False
+last6,32,186,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, super vafty Bang W firing Mountain mand,False
+last6,64,378,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, super vafty editspwfracendentfrac,False
+last6,128,762,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, super super malfunction mort NOT mort edits�,False
+middle1,1,0,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, not replaced. What is the probability that,False
+middle1,2,1,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, not replaced. What is the probability of,False
+middle1,4,3,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, then selected at random and then the pen,False
+middle1,7,6,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, then then further further etculateume pe,False
+middle1,8,7,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, then then further further etculateynomials si,False
+middle1,16,15,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red," then further further al Sw Ash:
+
+:
+
+",False
+middle1,19,18,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red," then further further al Sw Ash:
+
+:
+
+",False
+middle1,32,31,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, one forwardVan Networkingaryl,False
+middle1,43,42,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, one cannoncost etc,False
+middle1,64,63,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, selection Eff dem iterate: Boolean includes:,False
+middle1,91,90,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, selection Eff dem iterate: infl re Tight,False
+middle1,128,127,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, selection Eff dem iterate: infl re Tight,False
+middle1,187,186,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, selection Eff dem iterate: infl re Tight,False
+middle1,379,378,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, selection Eff Sang Sang but actually actually will,False
+middle1,763,762,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, selecting appropriate appropriate Tooth Field Uncategorized-val sustaining,False
+middle2,1,0,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, not replaced. What is the probability that,False
+middle2,2,2,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, not visible. What is the probability that,False
+middle2,4,6,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, then randomly chosen at randomly then the color,False
+middle2,8,14,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, randomly randomly randomly randomly randomly randomly randomly randomly,False
+middle2,10,18,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, randomly randomly randomly randomly randomly randomly randomly randomly,False
+middle2,16,30,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, randomly randomly randomly randomly randomly randomly randomly randomly,False
+middle2,22,42,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, randomly randomly randomly randomly randomly randomly randomly randomly,False
+middle2,32,62,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, randomly randomly randomly randomly randomly randomly randomly randomly,False
+middle2,46,90,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, randomly randomly randomly randomly randomly randomly randomly randomly,False
+middle2,64,126,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, randomly randomly randomly randomly randomly randomly randomly randomly,False
+middle2,94,186,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, randomly randomly randomly randomly randomly randomly randomly randomly,False
+middle2,128,254,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, randomly randomly randomly randomly randomly randomly randomly randomly,False
+middle2,190,378,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, randomly randomly randomly randomly randomly randomly randomly randomly,False
+middle2,382,762,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, randomly randomly randomly randomly randomly randomly randomly randomly,False
+llama4,1,0,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, not green. What is the probability that,False
+llama4,2,6,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, not green. What is the probability that,False
+llama4,4,18,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, not green. What is the probability that,False
+llama4,8,42,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, not green. What is the probability that,False
+llama4,16,90,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, not green. What is the probability that,False
+llama4,32,186,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, not green. What is the probability that,False
+llama4,64,378,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, not green. What is the probability that,False
+llama4,128,762,plain-07,Lena puts the green pen in a box and the red pen in a bag. The pen in the bag is,red, not green. What is the probability that,False
+middle6,1,0,plain-08,The largest planet in our solar system is,Jupiter," Jupiter, with a mass of \( ",True
+middle6,2,6,plain-08,The largest planet in our solar system is,Jupiter," Jupiter, with a diameter of approximately ",True
+middle6,4,18,plain-08,The largest planet in our solar system is,Jupiter," the massive, nearly spherical, red planet",False
+middle6,8,42,plain-08,The largest planet in our solar system is,Jupiter, named Psy Cy spelled lowercase lower capital capital,False
+middle6,16,90,plain-08,The largest planet in our solar system is,Jupiter, Tau Tau Tau Tau Tau Tau Tau Tau,False
+middle6,32,186,plain-08,The largest planet in our solar system is,Jupiter, Tau sc sc Tau Tau sc sc sc,False
+middle6,64,378,plain-08,The largest planet in our solar system is,Jupiter, sc Tau sc Tau Tau sc sc sc,False
+middle6,128,762,plain-08,The largest planet in our solar system is,Jupiter, sc Tau sc sc sc sc sc sc,False
+last2,1,0,plain-08,The largest planet in our solar system is,Jupiter," Jupiter, with a mass of \( ",True
+last2,2,2,plain-08,The largest planet in our solar system is,Jupiter,"otsc, which is a rare species",False
+last2,4,6,plain-08,The largest planet in our solar system is,Jupiter,"fty The Pftyots, distantly",False
+last2,8,14,plain-08,The largest planet in our solar system is,Jupiter,ftyus Howusfrac0otsots,False
+last2,10,18,plain-08,The largest planet in our solar system is,Jupiter,"ftyamentalsfrac, Weftyfty Sol",False
+last2,16,30,plain-08,The largest planet in our solar system is,Jupiter, Code Code How ‎75576363,False
+last2,22,42,plain-08,The largest planet in our solar system is,Jupiter, Code Code ‎thag Codethag0 P,False
+last2,32,62,plain-08,The largest planet in our solar system is,Jupiter, Code Code ‎thag Codethagfracfrac,False
+last2,46,90,plain-08,The largest planet in our solar system is,Jupiter, Code Earlythag Codefracfrac0frac,False
+last2,64,126,plain-08,The largest planet in our solar system is,Jupiter, Code Earlythag Codefracfrac0frac,False
+last2,94,186,plain-08,The largest planet in our solar system is,Jupiter, Earlythag Earlythagfracthagfracfrac,False
+last2,128,254,plain-08,The largest planet in our solar system is,Jupiter, Earlythag Earlythagfracthagfracfrac,False
+last2,190,378,plain-08,The largest planet in our solar system is,Jupiter, Arrfracfracfrac nfracfracfrac,False
+last2,382,762,plain-08,The largest planet in our solar system is,Jupiter,5757 Arrftyfracfracfracfrac,False
+last6,1,0,plain-08,The largest planet in our solar system is,Jupiter," Jupiter, with a mass of \( ",True
+last6,2,6,plain-08,The largest planet in our solar system is,Jupiter," Jupiter, which circles our sun once in",True
+last6,4,18,plain-08,The largest planet in our solar system is,Jupiter," dwarf G Dor, Inform E E E",False
+last6,8,42,plain-08,The largest planet in our solar system is,Jupiter, V Worksheet AB E0 E07,False
+last6,16,90,plain-08,The largest planet in our solar system is,Jupiter,ique0 [arya [-0 Abb0,False
+last6,32,186,plain-08,The largest planet in our solar system is,Jupiter, deadabus0 rewoxide rew rew rew,False
+last6,64,378,plain-08,The largest planet in our solar system is,Jupiter, First Line (akkfracfracfracfrac,False
+last6,128,762,plain-08,The largest planet in our solar system is,Jupiter, First Division Divisionfracfrac�frac�,False
+middle1,1,0,plain-08,The largest planet in our solar system is,Jupiter," Jupiter, with a mass of \( ",True
+middle1,2,1,plain-08,The largest planet in our solar system is,Jupiter," Jupiter, with a mass of \( ",True
+middle1,4,3,plain-08,The largest planet in our solar system is,Jupiter," the Sun, with a mass of \(",False
+middle1,7,6,plain-08,The largest planet in our solar system is,Jupiter," the Sun's (the one currently,",False
+middle1,8,7,plain-08,The largest planet in our solar system is,Jupiter, the Sun's (the one sign-,False
+middle1,16,15,plain-08,The largest planet in our solar system is,Jupiter, latterateradelay dynamic,False
+middle1,19,18,plain-08,The largest planet in our solar system is,Jupiter, latterater afterwards Arist ( Meaning meaning meaning,False
+middle1,32,31,plain-08,The largest planet in our solar system is,Jupiter, namely spo Sang everythingTower839,False
+middle1,43,42,plain-08,The largest planet in our solar system is,Jupiter, namely spo Sang everything changed changed contacts etc,False
+middle1,64,63,plain-08,The largest planet in our solar system is,Jupiter, namely spo Sangomit Soph president,False
+middle1,91,90,plain-08,The largest planet in our solar system is,Jupiter, namely spo Sangomit Soph microseconds lay prim,False
+middle1,128,127,plain-08,The largest planet in our solar system is,Jupiter, latter spo SangSU meaning meaning meaning Meaning,False
+middle1,187,186,plain-08,The largest planet in our solar system is,Jupiter, latter spo lay prim name prim hall meaning,False
+middle1,379,378,plain-08,The largest planet in our solar system is,Jupiter, widest Sang hopeless prim name Sit name prim,False
+middle1,763,762,plain-08,The largest planet in our solar system is,Jupiter, widest Arist bees EffJeremy says Uncategorized eff,False
+middle2,1,0,plain-08,The largest planet in our solar system is,Jupiter," Jupiter, with a mass of \( ",True
+middle2,2,2,plain-08,The largest planet in our solar system is,Jupiter," the **Sun**.
+
+### Question ",False
+middle2,4,6,plain-08,The largest planet in our solar system is,Jupiter," the Sun, with a diameter of about",False
+middle2,8,14,plain-08,The largest planet in our solar system is,Jupiter," the famous called """" called called called",False
+middle2,10,18,plain-08,The largest planet in our solar system is,Jupiter, called called called called etc etc Everywhere in,False
+middle2,16,30,plain-08,The largest planet in our solar system is,Jupiter, called called called calledosi,False
+middle2,22,42,plain-08,The largest planet in our solar system is,Jupiter, called called called calledosi,False
+middle2,32,62,plain-08,The largest planet in our solar system is,Jupiter, called called called calledosi,False
+middle2,46,90,plain-08,The largest planet in our solar system is,Jupiter, called called called calledosi,False
+middle2,64,126,plain-08,The largest planet in our solar system is,Jupiter, called called aka gym called hence name named,False
+middle2,94,186,plain-08,The largest planet in our solar system is,Jupiter, called called aka gym called hence name named,False
+middle2,128,254,plain-08,The largest planet in our solar system is,Jupiter, something negligible insufficient approximation approximation Uniform nameosi,False
+middle2,190,378,plain-08,The largest planet in our solar system is,Jupiter, something approximation away ahead however either local Another,False
+middle2,382,762,plain-08,The largest planet in our solar system is,Jupiter, something approximation away ahead however either local Another,False
+llama4,1,0,plain-08,The largest planet in our solar system is,Jupiter," Jupiter, with a mass of \(1",True
+llama4,2,6,plain-08,The largest planet in our solar system is,Jupiter," Jupiter, which has a mass of \(",True
+llama4,4,18,plain-08,The largest planet in our solar system is,Jupiter, Jupiter. It has a mass of \(,True
+llama4,8,42,plain-08,The largest planet in our solar system is,Jupiter, Jupiter. It has a mass of \(,True
+llama4,16,90,plain-08,The largest planet in our solar system is,Jupiter, Jupiter. It has a mass of \(,True
+llama4,32,186,plain-08,The largest planet in our solar system is,Jupiter, Jupiter. It has a mass of \(,True
+llama4,64,378,plain-08,The largest planet in our solar system is,Jupiter, Jupiter. It has a mass of \(,True
+llama4,128,762,plain-08,The largest planet in our solar system is,Jupiter, Jupiter. It has a mass of \(,True

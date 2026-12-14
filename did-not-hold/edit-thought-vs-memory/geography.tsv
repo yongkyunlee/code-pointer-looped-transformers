@@ -1,0 +1,137 @@
+# country|capital|continent|one nationally official language (- to omit)|distinctive city or landmark inside the country
+France|Paris|Europe|French|the Eiffel Tower
+Japan|Tokyo|Asia|-|Mount Fuji
+Italy|Rome|Europe|Italian|the Leaning Tower of Pisa
+Germany|Berlin|Europe|German|the Brandenburg Gate
+Spain|Madrid|Europe|Spanish|the Sagrada Familia
+Portugal|Lisbon|Europe|Portuguese|the Belém Tower
+Austria|Vienna|Europe|German|Schönbrunn Palace
+Greece|Athens|Europe|Greek|the Parthenon
+China|Beijing|Asia|Mandarin|the Forbidden City
+Egypt|Cairo|Africa|Arabic|the Great Sphinx of Giza
+Ireland|Dublin|Europe|Irish|the Cliffs of Moher
+Canada|Ottawa|North America|English|the CN Tower
+Norway|Oslo|Europe|Norwegian|Bergen
+Sweden|Stockholm|Europe|Swedish|Gothenburg
+Finland|Helsinki|Europe|Finnish|Tampere
+Denmark|Copenhagen|Europe|Danish|Aarhus
+Poland|Warsaw|Europe|Polish|Kraków
+Hungary|Budapest|Europe|Hungarian|Lake Balaton
+Thailand|Bangkok|Asia|Thai|Chiang Mai
+Belgium|Brussels|Europe|Dutch|Bruges
+Mexico|Mexico City|North America|-|Chichén Itzá
+Argentina|Buenos Aires|South America|-|the Perito Moreno Glacier
+Chile|Santiago|South America|-|Valparaíso
+Cuba|Havana|North America|Spanish|Varadero
+Peru|Lima|South America|Spanish|Machu Picchu
+Kenya|Nairobi|Africa|Swahili|Mombasa
+Iraq|Baghdad|Asia|Arabic|Mosul
+Iran|Tehran|Asia|Persian|Persepolis
+India|New Delhi|Asia|Hindi|the Taj Mahal
+Australia|Canberra|Oceania|-|the Sydney Opera House
+Brazil|Brasília|South America|Portuguese|Rio de Janeiro
+Colombia|Bogotá|South America|Spanish|Medellín
+Venezuela|Caracas|South America|Spanish|Angel Falls
+Ecuador|Quito|South America|Spanish|the Galápagos Islands
+Uruguay|Montevideo|South America|-|Punta del Este
+Paraguay|Asunción|South America|Spanish|Ciudad del Este
+Panama|Panama City|North America|Spanish|the Panama Canal
+Costa Rica|San José|North America|Spanish|Arenal Volcano
+Guatemala|Guatemala City|North America|Spanish|the ruins of Tikal
+Dominican Republic|Santo Domingo|North America|Spanish|Punta Cana
+Jamaica|Kingston|North America|English|Montego Bay
+Haiti|Port-au-Prince|North America|French|Cap-Haïtien
+Bahamas|Nassau|North America|English|Freeport on Grand Bahama
+Barbados|Bridgetown|North America|English|Bathsheba Beach
+Belize|Belmopan|North America|English|the Great Blue Hole
+Guyana|Georgetown|South America|English|Kaieteur Falls
+Suriname|Paramaribo|South America|Dutch|Fort Zeelandia in Paramaribo
+Trinidad and Tobago|Port of Spain|North America|English|Scarborough on Tobago
+United Kingdom|London|Europe|-|Stonehenge
+Netherlands|Amsterdam|Europe|Dutch|Rotterdam
+Switzerland|Bern|Europe|German|Lucerne
+Czechia|Prague|Europe|Czech|Brno
+Slovakia|Bratislava|Europe|Slovak|Košice
+Croatia|Zagreb|Europe|Croatian|Dubrovnik
+Slovenia|Ljubljana|Europe|Slovene|Lake Bled
+Bulgaria|Sofia|Europe|Bulgarian|Plovdiv
+Romania|Bucharest|Europe|Romanian|Bran Castle
+Serbia|Belgrade|Europe|Serbian|Novi Sad
+Albania|Tirana|Europe|Albanian|Durrës
+North Macedonia|Skopje|Europe|Macedonian|the city of Ohrid
+Montenegro|Podgorica|Europe|Montenegrin|Kotor
+Ukraine|Kyiv|Europe|Ukrainian|Lviv
+Belarus|Minsk|Europe|Belarusian|Gomel
+Lithuania|Vilnius|Europe|Lithuanian|Kaunas
+Latvia|Riga|Europe|Latvian|Jūrmala
+Estonia|Tallinn|Europe|Estonian|Tartu
+Iceland|Reykjavík|Europe|Icelandic|Akureyri
+Malta|Valletta|Europe|Maltese|Mdina
+Luxembourg|Luxembourg|Europe|French|Vianden Castle
+Andorra|Andorra la Vella|Europe|Catalan|the town of Encamp
+Liechtenstein|Vaduz|Europe|German|the town of Schaan
+South Korea|Seoul|Asia|Korean|Busan
+North Korea|Pyongyang|Asia|Korean|the Juche Tower
+Vietnam|Hanoi|Asia|Vietnamese|Hạ Long Bay
+Cambodia|Phnom Penh|Asia|Khmer|Angkor Wat
+Laos|Vientiane|Asia|Lao|Luang Prabang
+Myanmar|Naypyidaw|Asia|Burmese|the Shwedagon Pagoda
+Malaysia|Kuala Lumpur|Asia|Malay|the Petronas Towers
+Philippines|Manila|Asia|Filipino|Cebu City
+Bangladesh|Dhaka|Asia|Bengali|Chattogram
+Pakistan|Islamabad|Asia|Urdu|Lahore
+Nepal|Kathmandu|Asia|Nepali|Pokhara
+Bhutan|Thimphu|Asia|Dzongkha|Paro Taktsang
+Sri Lanka|Sri Jayawardenepura Kotte|Asia|Sinhala|Sigiriya
+Afghanistan|Kabul|Asia|Pashto|Kandahar
+Mongolia|Ulaanbaatar|Asia|Mongolian|the city of Erdenet
+Uzbekistan|Tashkent|Asia|Uzbek|Samarkand
+Kyrgyzstan|Bishkek|Asia|Kyrgyz|the city of Osh
+Tajikistan|Dushanbe|Asia|Tajik|Khujand
+Turkmenistan|Ashgabat|Asia|Turkmen|the Darvaza gas crater
+Saudi Arabia|Riyadh|Asia|Arabic|Mecca
+Jordan|Amman|Asia|Arabic|Petra
+Lebanon|Beirut|Asia|Arabic|Baalbek
+Oman|Muscat|Asia|Arabic|Salalah
+Qatar|Doha|Asia|Arabic|the city of Lusail
+Bahrain|Manama|Asia|Arabic|the Bahrain International Circuit
+United Arab Emirates|Abu Dhabi|Asia|Arabic|the Burj Khalifa
+Morocco|Rabat|Africa|Arabic|Marrakesh
+Algeria|Algiers|Africa|Arabic|Oran
+Tunisia|Tunis|Africa|Arabic|the ruins of Carthage
+Libya|Tripoli|Africa|Arabic|Leptis Magna
+Senegal|Dakar|Africa|French|Gorée Island
+Ghana|Accra|Africa|English|Kumasi
+Nigeria|Abuja|Africa|English|Lagos
+Ethiopia|Addis Ababa|Africa|-|Lalibela
+Uganda|Kampala|Africa|English|Entebbe
+Tanzania|Dodoma|Africa|-|Mount Kilimanjaro
+Rwanda|Kigali|Africa|Kinyarwanda|the town of Musanze
+Burundi|Gitega|Africa|Kirundi|Bujumbura
+Angola|Luanda|Africa|Portuguese|Benguela
+Mozambique|Maputo|Africa|Portuguese|the city of Beira
+Madagascar|Antananarivo|Africa|Malagasy|the Avenue of the Baobabs
+Botswana|Gaborone|Africa|English|the Okavango Delta
+Namibia|Windhoek|Africa|English|Swakopmund
+Zambia|Lusaka|Africa|English|Kitwe
+Zimbabwe|Harare|Africa|Shona|Bulawayo
+Cameroon|Yaoundé|Africa|French|Douala
+Gabon|Libreville|Africa|French|Port-Gentil
+Republic of the Congo|Brazzaville|Africa|French|Pointe-Noire
+Democratic Republic of the Congo|Kinshasa|Africa|French|Lubumbashi
+Ivory Coast|Yamoussoukro|Africa|French|Abidjan
+Togo|Lomé|Africa|French|the Togolese city of Sokodé
+Benin|Porto-Novo|Africa|French|Cotonou
+Sierra Leone|Freetown|Africa|English|the Tacugama Chimpanzee Sanctuary
+Liberia|Monrovia|Africa|English|the Liberian city of Gbarnga
+Guinea|Conakry|Africa|French|the Guinean city of Kankan
+Guinea-Bissau|Bissau|Africa|Portuguese|the Bijagós Islands
+Cabo Verde|Praia|Africa|Portuguese|the island of São Vicente in Cabo Verde
+Djibouti|Djibouti|Africa|French|the Djiboutian town of Tadjoura
+Somalia|Mogadishu|Africa|Somali|Kismayo
+Lesotho|Maseru|Africa|English|the Sani Top village
+New Zealand|Wellington|Oceania|Māori|Auckland
+Fiji|Suva|Oceania|English|Nadi
+Papua New Guinea|Port Moresby|Oceania|English|Lae
+Samoa|Apia|Oceania|Samoan|the island of Upolu
+Tonga|Nukuʻalofa|Oceania|Tongan|the island of Tongatapu

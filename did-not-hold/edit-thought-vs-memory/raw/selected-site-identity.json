@@ -1,0 +1,10 @@
+{
+  "fact": "capital/France",
+  "layer": 1,
+  "span": [
+    3,
+    4
+  ],
+  "thought_exact": true,
+  "weight_exact": true
+}

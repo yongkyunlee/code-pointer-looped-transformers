@@ -1,0 +1,86 @@
+{
+  "model": "ggml-org/TML-d24-varloop-research-GGUF:IQ4_NL",
+  "prompt_template": "Solve the last maze. Move one square per letter: U up, D down, L left, R right. S is the start, G is the goal, # is a wall, and . is open. Use the fewest moves. Return just the uppercase letters of the route as one string.\n\nExample maze:\n#####\n#S#.#\n#.#G#\n#...#\n#####\nExample answer:\nDDRRU\n\nMaze to solve:\n{ascii}\n\nAnswer:",
+  "prompt_sha256": "2ccb544d374934d26cd22149c85c241a644275f714d8ce523340fc318ab69db4",
+  "request_with_prompt_placeholder": {
+    "model": "ggml-org/TML-d24-varloop-research-GGUF:IQ4_NL",
+    "messages": [
+      {
+        "role": "user",
+        "content": "{rendered_prompt}"
+      }
+    ],
+    "temperature": 0.0,
+    "top_k": 1,
+    "samplers": [
+      "top_k",
+      "temperature"
+    ],
+    "repeat_penalty": 1.0,
+    "seed": 0,
+    "max_tokens": 768,
+    "reasoning_effort": "none",
+    "reasoning_budget_tokens": 512,
+    "cache_prompt": false,
+    "stream": false
+  },
+  "pilot": {
+    "split": "pilot",
+    "indices": [
+      0
+    ],
+    "sizes": [
+      9,
+      17
+    ],
+    "depth": 3,
+    "candidates": [
+      "Solve the last maze. Move one square per letter: U up, D down, L left, R right. S is the start, G is the goal, # is a wall, and . is open. Use the fewest moves. Return just the uppercase letters of the route as one string.\n\nExample maze:\n#####\n#S#.#\n#.#G#\n#...#\n#####\nExample answer:\nDDRRU\n\nMaze to solve:\n{ascii}\n\nAnswer:",
+      "Find the shortest route from S to G in this maze. # is a wall and . is open. Move one cell at a time: U = up the page, D = down, L = left, R = right. Reply with only one unbroken string of uppercase move letters, with no spaces, punctuation or explanation.\n\n{ascii}",
+      "Maze:\n{ascii}\n\nWalk from S to G using the fewest moves. You may cross . cells but never # walls. U means one row up, D one row down, L one column left, and R one column right. Return the move sequence alone, e.g. UURD. Use only U, D, L, R."
+    ],
+    "format_passes": [
+      1,
+      1,
+      1
+    ],
+    "selected": 1,
+    "rule": "First prompt with 2/2 well-formed replies; otherwise highest format count, first on ties. Stop if no candidate gives a well-formed reply. Ignore route accuracy."
+  },
+  "test": {
+    "split": "test",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "sizes": [
+      9,
+      17
+    ],
+    "seed": 0,
+    "depths": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "data_sha256": "cac5e6226966805ca52e427bb3599064a666a9e7cca28f928012345336c50b26",
+  "invalid": "After trimming outer whitespace the final answer must match [UDLR]+. A wall or out-of-bounds move anywhere invalidates the entire route.",
+  "f1": "Unique visited cells including start vs reference cells, macro-averaged. Invalid outputs receive zero. Legal off-goal walks get their observed F1."
+}
