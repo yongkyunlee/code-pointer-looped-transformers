@@ -16,6 +16,10 @@ DISPLAY_SEED = 17
 DISPLAY_BOARDS = ("glider", "blinker", "random_00")
 ARMS = ("regular_every", "tied_every", "tied_gate")
 NAMES = ("Regular", "Looped", "Looped, gated")
+# The post compares only the plain loop with the regular stack, so the film leaves out the gated arm.
+FILM_ARMS = ARMS[:2]
+FILM_NAMES = NAMES[:2]
+FILM_W = 762
 END = 32
 TRAIN_END = 8
 
@@ -119,19 +123,19 @@ def board_panel(draw, x, y, target, predicted, step=11):
 
 
 def film_frame(generation, truth, model, counts):
-    im = Image.new("RGB", (980, 1010), PAPER)
+    im = Image.new("RGB", (FILM_W, 940), PAPER)
     d = ImageDraw.Draw(im)
-    text(d, 28, 22, "Game of Life inside three Transformers", 43, style="title")
+    text(d, 28, 22, "Game of Life inside two Transformers", 43, style="title")
     text(d, 29, 81, "Training scored each loop or layer on a target board, up to generation 8.", 23, SUB)
-    d.line((28, 125, 952, 125), fill=LINE, width=2)
+    d.line((28, 125, FILM_W - 28, 125), fill=LINE, width=2)
     text(d, 28, 143, f"Generation {generation} of {END}", 29, style="bold")
     past = generation > TRAIN_END
     phase = "Beyond training depth" if past else "Within training depth"
-    text(d, 952, 148, phase, 24, ERROR if past else LIVE, "bold", "rt")
-    starts = (148, 353, 558, 763)
-    for left, heading, action in zip(starts, ("Life rule", *NAMES), (
+    text(d, FILM_W - 28, 148, phase, 24, ERROR if past else LIVE, "bold", "rt")
+    starts = (148, 353, 558)
+    for left, heading, action in zip(starts, ("Life rule", *FILM_NAMES), (
             "Correct board", "Repeat layer 8" if past else f"Layer {generation} of 8",
-            f"Loop {generation}", f"Loop {generation}")):
+            f"Loop {generation}")):
         text(d, left, 197, heading, 26, style="bold")
         text(d, left, 231, action, 20, ERROR if past and heading == "Regular" else SUB)
     for i, (board, name) in enumerate(zip(DISPLAY_BOARDS, ("Glider", "Blinker", "Random"))):
@@ -141,19 +145,17 @@ def film_frame(generation, truth, model, counts):
         if i == 2:
             text(d, 28, y + 47, "Board 1", 19, SUB)
         board_panel(d, starts[0], y, target, target)
-        for left, arm in zip(starts[1:], ARMS):
+        for left, arm in zip(starts[1:], FILM_ARMS):
             predicted = model[board, arm, DISPLAY_SEED, generation]
             board_panel(d, left, y, target, predicted)
             n = counts[board][arm]["exact_seeds"][generation - 1]
             text(d, left + 88, y + 180, f"Right in {n} of 4 runs", 19, anchor="mt")
-    d.line((28, 893, 952, 893), fill=LINE, width=2)
+    d.line((28, 893, FILM_W - 28, 893), fill=LINE, width=2)
     for x, name, target, pred in (
             (28, "Correct live", True, True), (217, "Missed live", True, False),
             (405, "Extra live", False, True)):
         cell(d, x, 906, 17, target, pred)
         text(d, x + 27, 905, name, 19)
-    text(d, 28, 944, "Each model was trained 4 separate times. A board is right only if every cell matches.", 19, SUB)
-    text(d, 28, 970, "Boards drawn are from run 1. The gated loop learns how much of each loop's update to keep.", 19, SUB)
     return im
 
 
