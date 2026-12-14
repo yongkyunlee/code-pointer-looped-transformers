@@ -26,6 +26,14 @@ Can a looped block learn a rule and keep applying it past its training depth? Sm
 |---|---|
 | [life-loop](life/life-loop/) | Does one shared block run T times learn Life and keep advancing a board, compared with eight separate layers? |
 
+### [trained-range](trained-range/)
+
+Past the depth a looped model was trained at, does it keep its answers, and does its state settle?
+
+| Folder | Question |
+|---|---|
+| [growth-and-break](trained-range/growth-and-break/) | Does a 0.1% change to the carried state shrink or grow over 64 loops, and does growth predict where answers break? |
+
 ## Setup
 
 ```sh

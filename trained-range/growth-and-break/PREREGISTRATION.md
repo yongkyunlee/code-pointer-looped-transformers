@@ -1,0 +1,35 @@
+# Carried-state growth and answer loss
+
+Session M5, 25 November 2026. Does the first depth at which a small change exceeds its injected size predict where a clean model loses answers? The ten checkpoints are independent arms. The mock curves in P3 supplied no observations.
+
+## Fixed inputs
+
+[models.json](models.json) records the ten full repository names, revision SHAs, native depths, Python environments, and the separate Parcae tokenizer. M0's READY commit is `2d3af489b4a53b5ebb9aca6e0a3da315a8332e1a`. Use its default local Hub cache, math attention, FP32 weights and carried states for the 0.1% measurement. This precision choice avoids rounding the intervention away. Load one checkpoint at a time in a fresh process. Run alone whenever the model or its working set exceeds 10 GB. Otherwise only M6 may share the GPU. Run with frozen parameters and without a KV cache.
+
+[prompts.jsonl](prompts.jsonl) contains the 20 original 00zi clozes followed by all 80 W4 questions in 00zv file order. SHA-256 `dd2590f9eab486ef7ce602ce034afcc55c867684e86b2e82e8915c605732bbe9`. No accuracy selection. Use released tokenizers without added special tokens. Nanbeige wraps every question in its released user template with thinking disabled. For each model use the same 100 strings, one independent isotropic Gaussian direction from a CPU FP32 generator seeded with 51000 plus the zero-based row index. Draw only real token positions. For models with random initial states, draw once at seed 17 on MPS with the fixed 512-position shape and take the needed prefix every time. JVP examples are rows 0, 10, …, 90. The native and numerical gate probes are separate strings, “The red box holds a pear. It holds a” and “Four plus six equals”, with direction seeds 51900 and 51901.
+
+## Boundaries and controls
+
+After the first complete shared core, perturb the whole carried state, including every real prompt position. Ouro and Nanbeige carry the post-pass normalized state. Huginn and the four recurrent Llamas carry the core output before their exit stack. Parcae carries the core output before the next input injection. Dory carries the last recurrent layer output before the next normalization and input addition. For the regular sibling, run layers 0–5 once, repeat 6–11, then use 12–15 and the native head for an answer. The input, positional tensors and all recurrent conditioning stay fixed within a pair. Right padding is excluded from all state norms. Use identical batch shapes for the two trajectories.
+
+For each checkpoint first check native-depth logits on the two separate probes (same initial state). Require finite reference and replay logits, equal greedy token and relative L2 error at most 0.001. Require identical loop-two states for independent clean and zero-nudge executions, a realized injection within 1% of 0.001 times the state norm, and a nonzero, finite JVP at loop two whose norm differs from the one-step finite displacement by at most 10%. Attempt the equivalent reverse-over-reverse autograd JVP if forward-mode lacks a kernel. An implementation error can be repaired and the gate rerun. A reproducible numerical or parity failure stops that checkpoint before the main run. Preserve failed measurements. Independent checkpoints retain their own gates.
+
+## Measurements
+
+Let D(t) be the Frobenius distance between the finite-perturbation and clean full-sequence states. Record D(t), D(1) and the original state norm per prompt. G(t) is exp(mean(log(D(t)/D(1)))) across the 100 prompts. A zero makes the geometric mean zero. Flag nonfinite data and an incomplete panel separately. Measure every integer from 1 through 64 except Dory and Nanbeige, which end at 4. Never renormalize the finite perturbation. Bootstrap complete prompt trajectories 2,000 times with seed 51017 for pointwise 95% intervals. Set C to the first integer t ≥ 2 with G(t) strictly greater than one.
+
+For the 10 fixed rows propagate the same realized direction with the Jacobian of each successive loop evaluated on the clean trajectory. Rescale the tangent to unit norm between loops and accumulate the log multipliers. Report the directional rate log(G_JVP(H))/(H−1), same-ten finite curve and the difference at the horizon H, with late divergence and precision floors visible. One direction and finite amplitudes need not recover the largest Lyapunov exponent. Compare signs and magnitudes at loop 64 with Kiwitt, Irwin, Ali and Liò, *Lyapunov Spectral Analysis of Loop Transformer Dynamics*, ICML 2026 Mechanistic Interpretability Workshop. Their 50-direction spectrum over 20 prompts spans approximately −0.04 to +0.17 for Ouro and −0.33 to −0.21 for Huginn. [Paper](https://openreview.net/pdf?id=enDyNuSD3L)
+
+## Clean answer loss
+
+Keep the requested historical markers fixed. Ouro's 23 marks the first loss of “ Paris” on the France prompt in 00zi. Regular Llama's 8 is an observed sampled pass with “Nice” on France and 12/80 correct W4 openings in 00zv. Nanbeige's 3 is the first post-training pass with zero exact bookings in 00zx. Their tasks and endpoints differ.
+
+For the remaining seven checkpoints, run clean greedy generation on the 20 original 00zi prompts at native depth and at every following integer until the first break or the limit. Use the archived eight-token budget, EOS stop and leading-answer classifier in [clozes.py](clozes.py). B is the first post-native depth retaining **at most half** of the prompts correct at native depth. Score retention within that fixed set. Record which prompts passed at baseline, the raw token IDs and decoded outputs. If the native model answers zero correctly, B is undefined. If retention stays above half to the final tested loop, B is right-censored. Batched scoring may share identical token prefixes and intermediate clean depths.
+
+## Primary test
+
+Preregister a symmetric window of **two loops or passes**, inclusive. A hit requires both a crossing and an observed break with |B−C| ≤ 2. A pair farther apart is a miss. A lone event is a miss once its entire remaining window has been observed. A lone event closer than two loops to the right boundary is unresolved, as is a model with neither event, an undefined baseline or a failed gate. Report hits, misses and unresolved arms individually, and separate historical from newly scored markers. The panel supports the timing prediction if at least six of the ten arms are adjudicable and a strict majority of those hit. A tie or fewer hits than misses with six adjudicable arms refutes it. Otherwise the panel is inconclusive. Report checkpoint-level evidence even when the panel is inconclusive.
+
+## Sources and receipts
+
+The prompt files, M0 offline loader, 00zv schedule and M1 adapter are copied or adapted from checkout `65ac029554d97004de277f2074c8d8bf143177c5`. Keep raw values, gate evidence, tokenizer inputs, package versions, hardware, sampled Metal driver allocation, peak RSS and elapsed time. Audit from the raw ZIP and prepare a static overlay with separate markers for censored endpoints.
