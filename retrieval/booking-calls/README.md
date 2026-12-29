@@ -49,8 +49,6 @@ The two worked examples raised Ouro-2.6B at 4 loops from 0 to 92 of 96 prompts (
 
 [results/policy-checks.csv](results/policy-checks.csv) holds the pass or fail for each rule. On error prompts, Ouro-1.4B went from 17 exact calls at 2 loops to 27 at 4 and 25 at 8, and Ouro-2.6B from 24 to 44 to 37. On success prompts the counts were 22, 52 and 32, and 12, 48 and 46.
 
-![Tool calls at different loop counts](results/tool-call-depth.png)
-
 - `results/estimates.csv`, every score, cost and paired contrast by model, loop count and prompt condition, with per-seed values and intervals
 - `results/policy-checks.csv`, the routing rules against fixed depth
 - `results/pilot-counts.csv`, the 12-prompt pilot each checkpoint ran before its sweep
@@ -58,18 +56,16 @@ The two worked examples raised Ouro-2.6B at 4 loops from 0 to 92 of 96 prompts (
 - `results/rows.jsonl.gz`, all 4,608 generated calls with prompts, outputs, token IDs and costs
 - `results/pilot.jsonl.gz`, the 84 pilot calls
 - `results/provenance.json`, the Kaggle runs, source hashes and the hashes of the two row files
-- `results/tool-call-depth.png`, `results/tool-call-components.png` and `results/tool-call-conditions.png`, the figures
 
 ## Run
 
-From saved outputs, with Python and Pillow (installed with matplotlib from `requirements.txt`).
+From saved outputs, with Python alone.
 
 ```sh
 python rebuild.py --stage /tmp/booking-raw          # rescores every call, writes results/*.csv except reference-checks.csv
-python figure.py /tmp/booking-raw/rows.jsonl --out results   # writes the three figures
 ```
 
-`rebuild.py` checks the row files against the hashes in `provenance.json`. Both commands reproduce the saved files byte for byte.
+`rebuild.py` checks the row files against the hashes in `provenance.json` and reproduces the saved files byte for byte.
 
 The model run needs Kaggle with two T4 GPUs and internet.
 
@@ -78,7 +74,7 @@ python build.py               # writes agent-tool-depth.ipynb for all seven chec
 python build.py --retry-ouro  # writes the Ouro-only notebook that ran as Kaggle version 3
 ```
 
-The notebook in this folder is the version 3 notebook. It embeds `models.py`, `tasks.py`, `audit.py`, `worker.py` and the preregistration, and starts one `worker.py` process per checkpoint. `models.py` holds the pinned checkpoint revisions and the decoders, and refuses to run outside Kaggle on a T4. `build.py` imports the notebook setup from [../common/build_notebook.py](../common/build_notebook.py). The files keep the experiment's working name, agent-tool-depth.
+The notebook in this folder is the version 3 notebook. It embeds `models.py`, `tasks.py`, `audit.py`, `worker.py` and the preregistration, and starts one `worker.py` process per checkpoint. `models.py` holds the pinned checkpoint revisions and the decoders, and refuses to run outside Kaggle on a T4. `build.py` imports the notebook setup from [../../common/build_notebook.py](../../common/build_notebook.py). The files keep the experiment's working name, agent-tool-depth.
 
 ## Limits
 

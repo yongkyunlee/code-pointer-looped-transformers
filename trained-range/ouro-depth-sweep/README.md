@@ -18,7 +18,6 @@ The design and predictions were written in [PREREGISTRATION.md](PREREGISTRATION.
 - `build.py`, writes `ouro-depth-sweep.ipynb`, which embeds the sources and runs the three workers on two T4s
 - `audit.py`, rescores the archived generations and rebuilds `summary.json` with bootstrap intervals
 - `reader.csv`, the blinded second-reader labels for each distinct prompt and completion
-- `figure.py`, draws `answer-depth-grid.png` and `state-trajectories.png`
 - `summary.json`, accuracy by model and depth, the drift comparisons, the run record and the second-reader audit
 
 ## Run
@@ -27,12 +26,11 @@ The design and predictions were written in [PREREGISTRATION.md](PREREGISTRATION.
 PYTHONPATH=../../common python build.py      # writes ouro-depth-sweep.ipynb
 python worker.py ouro OUT                    # inside the notebook, one process per model
 python audit.py ouro-depth-sweep-results.zip summary.json --review reader.csv
-python figure.py ouro-depth-sweep-results.zip .
 ```
 
-`build.py` imports `build_notebook.py` from its parent folder in the original working tree. That file now lives in [../../common/](../../common/build_notebook.py), hence the `PYTHONPATH`. `worker.py` needs a CUDA GPU. `audit.py` and `figure.py` need NumPy and Pillow, plus the results archive.
+`build.py` imports `build_notebook.py` from its parent folder in the original working tree. That file now lives in [../../common/](../../common/build_notebook.py), hence the `PYTHONPATH`. `worker.py` needs a CUDA GPU. `audit.py` needs NumPy and the results archive.
 
 ## Not included
 
-- `ouro-depth-sweep-results.zip` (about 87 MB), the Kaggle output with every generation, raw state and receipt. It stays out because of its size, so `audit.py` and `figure.py` cannot be rerun from this folder.
+- `ouro-depth-sweep-results.zip` (about 87 MB), the Kaggle output with every generation, raw state and receipt. It stays out because of its size, so `audit.py` cannot be rerun from this folder.
 - `kaggle-version-1.jpg`, a screenshot of the Kaggle run.

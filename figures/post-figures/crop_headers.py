@@ -8,7 +8,7 @@ figure shows, so its copies start at the first content below the header.
 from pathlib import Path
 
 import numpy as np
-from PIL import Image, ImageSequence
+from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT.parent.parent / "posts" / "2026" / "images" / "40_loop_transformers"
@@ -16,18 +16,9 @@ MARGIN = 36  # pixels of background above the first content row
 
 # post name: (source figure, last pixel row of the header in the source)
 FIGURES = {
-    "13_layer_choice.png": ("regular-layer-choice/layer-choice.png", 150),
-    "14_repeat_control.png": ("repeat-control/repeat-control.png", 185),
     "19_nanbeige_depth_limit.png": ("nanbeige-passes/results/depth-limit.png", 192),
-    "24_reread_growth.png": ("reread-intervention/growth.png", 118),
-    "26_life_fair.gif": ("life-fair/life-fair.gif", 132),
-    "31_life_seed_analysis.png": ("life-seed-analysis/life-seed-analysis.png", 38),
     "32_tracing_attention.png": ("tracing-inside/tracing-attention.png", 70),
-    "23_question_swap.png": ("post-figures/question-swap.png", 134),
-    "39_moe_settle.png": ("post-figures/moe-settle.png", 135),
-    "40_moe_freeze.png": ("post-figures/moe-freeze.png", 139),
 }
-
 
 
 def strip_header(frame, header_end):
@@ -46,15 +37,7 @@ def strip_header(frame, header_end):
 def main():
     for name, (source, header_end) in FIGURES.items():
         image = Image.open(ROOT / source)
-        if name.endswith(".gif"):
-            frames, durations = [], []
-            for frame in ImageSequence.Iterator(image):
-                durations.append(frame.info.get("duration", 100))
-                frames.append(strip_header(frame, header_end))
-            frames[0].save(OUT / name, save_all=True, append_images=frames[1:], duration=durations,
-                           loop=image.info.get("loop", 0), optimize=False)
-        else:
-            strip_header(image, header_end).save(OUT / name)
+        strip_header(image, header_end).save(OUT / name)
         print(f"{name}: header through row {header_end} removed from {source}")
 
 

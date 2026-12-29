@@ -18,7 +18,6 @@ The design and predictions were written in [PREREGISTRATION.md](PREREGISTRATION.
 - `launch.py`, runs the six rules across two T4s and packs the results archive
 - `prepare.py`, `build.py`, `regular-layer-choice.ipynb`, `kernel-metadata.json`, freeze the prompts and write the Kaggle notebook
 - `audit.py`, rebuilds every CSV and `summary.json` from the results archive
-- `figures.py`, draws `layer-choice.png`, `by-passes.png` and `by-task.png`
 - `estimates.csv`, correct counts, kept, gained and lost answers by panel, rule, depth, seed and task
 - `paired-survival.csv`, the preregistered retention gaps against the recurrent model with 99% intervals
 - `plain-completions.csv`, the literal completions of the eight plain-language questions
@@ -33,10 +32,9 @@ python prepare.py                              # checks the frozen prompt bytes
 python build.py                                # writes regular-layer-choice.ipynb
 python launch.py                               # inside the notebook; calls worker.py RULE RAW per rule
 python audit.py regular-layer-choice-results.zip --out .
-python figures.py .
 ```
 
-These scripts read sibling folders by their old relative paths. `prepare.py`, `build.py` and `audit.py` read `../trained-depth-sweep/` (an earlier Llama depth sweep whose prompts and adapter `mcleish.py` this run reuses) and `../sibling-completions/` (the earlier completion panel, its worker and its scorer). Both resolve here, to [trained-range/trained-depth-sweep](../trained-depth-sweep/) and [trained-range/sibling-completions](../sibling-completions/). `figures.py` loads its fonts from `../sibling-completions/figures.py`. `build.py` also checks `../build_notebook.py` by hash, which now lives at [../../common/build_notebook.py](../../common/build_notebook.py). The CSVs, `summary.json` and the figures in this folder are the saved outputs.
+These scripts read sibling folders by their old relative paths. `prepare.py`, `build.py` and `audit.py` read `../trained-depth-sweep/` (an earlier Llama depth sweep whose prompts and adapter `mcleish.py` this run reuses) and `../sibling-completions/` (the earlier completion panel, its worker and its scorer). Both resolve here, to [trained-range/trained-depth-sweep](../trained-depth-sweep/) and [trained-range/sibling-completions](../sibling-completions/). `build.py` also checks `../build_notebook.py` by hash, which now lives at [../../common/build_notebook.py](../../common/build_notebook.py). The CSVs and `summary.json` in this folder are the saved outputs.
 
 ## Not included
 

@@ -1,8 +1,5 @@
-"""Native-depth panels for W4 digits and the archived board twins."""
-import gzip
-import io
+"""Native-depth panels for W4 digits."""
 import json
-from zipfile import ZipFile
 
 import numpy as np
 import torch
@@ -10,7 +7,7 @@ from torch.nn import functional as F
 from transformers import AutoTokenizer
 from transformers.masking_utils import create_causal_mask
 
-from setup_inputs import archive, MODELS, sha
+from setup_inputs import MODELS
 
 
 class Digits:
@@ -106,78 +103,3 @@ class Digits:
 
     def unit(self):
         self.logits(self.batches[0]).cpu()
-
-
-class Boards:
-    def __init__(self, key, tied, seed, raw):
-        from data import batch
-        from life_net import LifeTransformer, life_step
-        from maze_net import Net
-        self.key, self.tied = key, tied
-        if key == "maze":
-            arm = "tied" if tied else "regular_middle"
-            root = f"fits/maze/{seed}/{arm}/"
-            with ZipFile(archive("repeat-control")) as z:
-                payload = z.read(root + "checkpoint.pt")
-                assert sha(payload) == json.loads(z.read(root+"fit.json"))["checkpoint_sha256"]
-                ck = torch.load(io.BytesIO(payload), map_location="cpu", weights_only=True)
-                inputs, self.gold = batch(9, "recipe-robustness-test", 0, 128, seed=0)
-                rows = [r for l in gzip.decompress(z.read(root+"predictions.jsonl.gz")).splitlines()
-                        if (r := json.loads(l))["tier"] == "native" and r["loops"] == 4]
-                rows.sort(key=lambda r: r["item"])
-                assert len(rows) == 128
-                for i, r in enumerate(rows):
-                    assert r["item"] == i and r["grid_sha256"] == sha(inputs[i].tobytes())
-                    assert r["truth"] == np.packbits(self.gold[i]).tobytes().hex()
-                bits = np.stack([np.frombuffer(bytes.fromhex(r["pred"]), np.uint8) for r in rows])
-                self.reference = np.unpackbits(bits, axis=1)[:, :81].reshape(-1, 9, 9)
-            self.model = Net(ck["kind"], ck["width"])
-            self.model.load_state_dict(ck["state"], strict=True)
-            self.visits = 4 if tied else 1
-        else:
-            arm = "tied_final" if tied else "regular_final"
-            root = f"jobs/{seed}-{arm}/"
-            with ZipFile(archive("life-loop")) as z:
-                payload = z.read(root+"checkpoint.pt")
-                assert sha(payload) == json.loads(z.read(root+"train.json"))["checkpoint_sha256"]
-                ck = torch.load(io.BytesIO(payload), map_location="cpu", weights_only=True)
-                with np.load(io.BytesIO(z.read(root+"eval.npz"))) as f:
-                    inputs = f["soup_input"]
-                    self.reference = np.unpackbits(f["soup_native"][7], axis=1).reshape(-1, 16, 16)
-            self.gold = inputs
-            for _ in range(8):
-                self.gold = life_step(self.gold)
-            self.model = LifeTransformer(arm)
-            self.model.load_state_dict(ck["weights"], strict=True)
-            self.visits = 8 if tied else 1
-        self.checkpoint = sha(payload)
-        self.model = self.model.to("mps").eval().requires_grad_(False)
-        self.blocks = self.model.blocks
-        self.input_hash = sha(inputs.tobytes())
-        self.inputs = torch.as_tensor(inputs, device="mps", dtype=torch.long)
-        self.batch_count = 1
-
-    def logits(self, inputs):
-        if self.key == "maze":
-            h = x = self.model.embed(inputs)
-            for i in range(8):
-                h = self.model.step(h, x, i)
-        else:
-            h = self.model.start(inputs, 8)
-            for i in range(1, 9):
-                h = self.model.advance(h, i)
-        return self.model.read(h)
-
-    def predictions(self):
-        scores = self.logits(self.inputs).cpu().numpy()
-        assert np.isfinite(scores).all()
-        return scores >= 0, scores
-
-    def pilot(self, scores):
-        inputs = self.inputs[:8]
-        native = self.model(inputs) if self.key == "maze" else self.model(inputs, 8)
-        return torch.equal(native, self.logits(inputs))
-
-    def unit(self):
-        self.logits(self.inputs[:8]).cpu()
-

@@ -1,4 +1,4 @@
-"""Kaggle launcher for A1-A4: two GPU queues, time-budgeted, one evidence ZIP at the end."""
+"""Kaggle launcher for A1: two GPU queues, time-budgeted, one evidence ZIP at the end."""
 import os
 from pathlib import Path
 import shutil
@@ -11,26 +11,24 @@ import torch
 
 HERE = Path(__file__).resolve().parent
 WORK = Path("/kaggle/working")
-TOTAL_HOURS = 10.3
-# (model, {experiment: reserved hours}) in run order per GPU.
+TOTAL_HOURS = 4
+# (model, reserved hours) in run order per GPU.
 QUEUES = {
-    0: [("ouro14", dict(a1=1.4, a2=1.4, a3=1.6)), ("r4", dict(a1=0.8, a2=0.8, a3=0.6)),
-        ("regular", dict(a1=0.35, a2=0.35, a3=0.35)), ("qwen", dict(a1=0.35, a2=0.35, a3=0.35))],
-    1: [("ouro26", dict(a1=1.8, a2=1.8, a3=2.0)), ("huginn", dict(a1=1.2, a2=2.0))],
+    0: [("ouro14", 1.4), ("r4", 0.8), ("regular", 0.35), ("qwen", 0.35)],
+    1: [("ouro26", 1.8)],
 }
 
 
 def queue(card, jobs, out, end):
     env = dict(os.environ, CUDA_VISIBLE_DEVICES=str(card), TOKENIZERS_PARALLELISM="false")
     log = (out / f"gpu{card}.log").open("a")
-    for i, (model, budget) in enumerate(jobs):
-        later = sum(sum(b.values()) for _, b in jobs[i + 1:]) * 3600
+    for i, (model, _) in enumerate(jobs):
+        later = sum(b for _, b in jobs[i + 1:]) * 3600
         deadline = end - later
         if time.time() > deadline:
             log.write(f"skip {model}: no time left\n")
             continue
-        args = [sys.executable, "-u", str(HERE / "worker.py"), str(out), model, "--exps", ",".join(budget),
-                "--budgets", ",".join(f"{k}={v}" for k, v in budget.items()), "--deadline", str(deadline)]
+        args = [sys.executable, "-u", str(HERE / "worker.py"), str(out), model, "--deadline", str(deadline)]
         log.write(f"start {model} {time.strftime('%H:%M:%S')} deadline in {round((deadline - time.time()) / 60)} min\n")
         log.flush()
         subprocess.run(args, cwd=HERE, env=env, stdout=log, stderr=subprocess.STDOUT)

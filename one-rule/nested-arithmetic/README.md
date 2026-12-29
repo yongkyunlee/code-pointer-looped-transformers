@@ -17,7 +17,6 @@ The design and predictions were written in PREREGISTRATION.md before measurement
 - `run.py`, the gate, training and measurement phases, writing to `raw/`
 - `measure.py`, root accuracy at every loop and the per-loop bracket probes
 - `audit.py`, rebuilds `summary.json` and `node-readability.csv` from `raw/`
-- `figure.py`, draws `looped-accuracy.png`, `regular-accuracy.png`, `tree.png` and `tree.gif` from `summary.json`
 - `summary.json`, accuracy by depth, loop and seed, and the probe results
 - `node-readability.csv`, the first readable loop of every bracket position
 - `nested-arithmetic-results.zip`, the `raw/` tree with weights, predictions, probes and step logs for all eight fits
@@ -30,9 +29,8 @@ python run.py train
 python run.py measure
 unzip nested-arithmetic-results.zip
 python audit.py --raw raw --out .
-python figure.py
 ```
 
-`run.py` records the current Git commit and checks the source digests saved by the gate. To audit the saved run, unzip the archive in this folder, which restores `raw/`. `figure.py` reads `summary.json` from the working directory and writes its figures there.
+`run.py` records the current Git commit and checks the source digests saved by the gate. To audit the saved run, unzip the archive in this folder, which restores `raw/`.
 
 This folder does not read other folders.

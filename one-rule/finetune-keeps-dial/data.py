@@ -12,7 +12,7 @@ RAW = ROOT / "raw"
 MODELS = ("llama4", "regular", "llama32")
 SEEDS = (61011, 61012, 61013)
 DEPTHS = (1, 2, 4, 8, 16, 32)
-SPECS = json.loads((ROOT.parent / "mac-setup/models.json").read_text()) if not (ROOT / "models.json").exists() else json.loads((ROOT / "models.json").read_text())
+SPECS = json.loads((ROOT / "models.json").read_text())
 
 
 def sha(path):

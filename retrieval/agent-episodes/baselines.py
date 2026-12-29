@@ -9,8 +9,8 @@ import random
 from collections import defaultdict
 from pathlib import Path
 
-from envs import A1KB, A1Episode, A2Episode, A3Episode, a1_points, norm, random_policy, run_policy
-from worker import A1_DISTRACTORS, A2_CELLS
+from envs import A1KB, A1Episode, a1_points, norm, random_policy, run_policy
+from worker import A1_DISTRACTORS
 
 HERE = Path(__file__).resolve().parent
 ROLLOUTS = 20
@@ -44,33 +44,7 @@ def a1():
                 episode_success={k: mean(v) for k, v in sorted(success.items())})
 
 
-def a2(per=64):
-    out = {}
-    for h, m in A2_CELLS:
-        rows = []
-        for k in range(per):
-            seed = 10000 * h + 1000 * m + k
-            for r in range(ROLLOUTS):
-                rows.append(run_policy(A2Episode(h, m, seed), random_policy, random.Random(seed * 100 + r)))
-        out[f"h={h} m={m}"] = {f: mean([float(x[f]) for x in rows if x[f] is not None])
-                               for f in ("success", "first_booking", "redundant", "premature", "calls")}
-    return out
-
-
-def a3(per=48):
-    out = {}
-    for T in (1, 2, 4, 8):
-        rows = []
-        for k in range(per):
-            seed = 100 * T + k
-            for r in range(ROLLOUTS):
-                rows.append(run_policy(A3Episode(T, seed), random_policy, random.Random(seed * 100 + r)))
-        out[f"T={T}"] = {f: mean([float(x[f]) for x in rows if x.get(f) is not None])
-                         for f in ("success", "errors", "recovered_next", "stopped_early", "calls", "shipped")}
-    return out
-
-
 if __name__ == "__main__":
-    res = dict(rollouts=ROLLOUTS, a1=a1(), a2=a2(), a3=a3())
+    res = dict(rollouts=ROLLOUTS, a1=a1())
     (HERE / "results" / "baselines.json").write_text(json.dumps(res, indent=1))
     print(json.dumps(res, indent=1))

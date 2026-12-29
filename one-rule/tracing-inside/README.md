@@ -16,7 +16,7 @@ The design and predictions were written in PREREGISTRATION.md before measurement
 - `figure.py`, draws the four figures from `summary.json`
 - `summary.json`, all four views for all eight models
 - `weights/*.json`, the training receipt and hop scores of each refit
-- `tracing-attention.png`, `tracing-line-probes.png`, `tracing-patching.png`, `tracing-long.png`, the figures
+- `tracing-attention.png`, the figure
 
 ## Run
 

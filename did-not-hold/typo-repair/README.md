@@ -13,7 +13,6 @@ The design and predictions were written in [PREREGISTRATION.md](PREREGISTRATION.
 - `stimuli.py`, generates `prompts.json` from `/usr/share/dict/words`
 - `run.py`, the gate, calibration and test runs for one model per process
 - `audit.py`, recomputes `summary.json` and `items.csv` from `raw/` or the results archive
-- `figures.py`, draws `similarity-depth.png` and `repair-sentence.png` from `summary.json`
 - `summary.json`, cutoffs, first repairs, control crossings and yes-or-no accuracy by loop
 - `items.csv`, the first crossing and every forced-choice answer per item
 - `typo-repair-results.zip`, raw states, receipts and the executed source, with its SHA-256 in `typo-repair-results.zip.sha256`
@@ -25,7 +24,6 @@ python run.py ouro gate
 python run.py ouro calibration
 python run.py ouro test       # also qwen
 python audit.py typo-repair-results.zip --out summary.json --items items.csv
-python figures.py summary.json --out .
 ```
 
-`run.py` expects an Apple Silicon Mac and the pinned checkpoints in the local Hugging Face cache, and writes to `raw/`. Every phase first checks with `git show` that `PREREGISTRATION.md` matches its committed copy at `experiments/loop-transformer/typo-repair/`, a path in the original working tree, so `run.py` fails here as written. Calibration and test also need a passed gate for both models. `audit.py` and `figures.py` need only NumPy and Matplotlib.
+`run.py` expects an Apple Silicon Mac and the pinned checkpoints in the local Hugging Face cache, and writes to `raw/`. Every phase first checks with `git show` that `PREREGISTRATION.md` matches its committed copy at `experiments/loop-transformer/typo-repair/`, a path in the original working tree, so `run.py` fails here as written. Calibration and test also need a passed gate for both models. `audit.py` needs only NumPy.

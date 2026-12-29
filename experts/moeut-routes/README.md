@@ -2,7 +2,7 @@
 
 When does a MoEUT token settle on its experts, does the model need fresh expert choices on later visits, and how far does a small change in one hidden state spread through later routes?
 
-The code runs the released MoEUT C4 checkpoints on two Kaggle T4s: 44M as a development gate, then 244M and 1.04B. `route_hooks.py` records every router's expert IDs, scores and gate weights at each visit to the shared layers. `measure.py` compares each visit's expert set with the final one and uses fitted tuned lenses to find the visit where the next-token prediction settles. It also nudges one input token's state after the first layer and tracks later route and answer changes. `freeze_tasks.py` freezes each token's experts from visit v onward and scores copying and key lookup. The post's figure `40_moe_freeze.png` (1.04B, `set` arm) is drawn from `summary.json` by [figures/post-figures](../../figures/post-figures), which also draws `39_moe_settle.png` from it. The current post does not show figure 39.
+The code runs the released MoEUT C4 checkpoints on two Kaggle T4s: 44M as a development gate, then 244M and 1.04B. `route_hooks.py` records every router's expert IDs, scores and gate weights at each visit to the shared layers. `measure.py` compares each visit's expert set with the final one and uses fitted tuned lenses to find the visit where the next-token prediction settles. It also nudges one input token's state after the first layer and tracks later route and answer changes. `freeze_tasks.py` freezes each token's experts from visit v onward and scores copying and key lookup.
 
 The checkpoints, training code, standalone release, C4 shard and tokenizer are pinned by commit and SHA-256 in `spec.py`. The gate requires each checkpoint's C4 validation loss to be within 0.025 nats per token of the published perplexity.
 
@@ -19,9 +19,7 @@ The design and predictions were written in PREREGISTRATION.md before measurement
 - `launch.py`, `recovery.py`, `bootstrap.py`, run order, the resumed freeze sweep and the pinned PyTorch 2.3.1 and Triton 2.3.1 install
 - `build.py`, `moeut-routes.ipynb`, `kernel-metadata.json`, the private Kaggle notebook and its builder
 - `audit.py`, recomputes `summary.json` from the results archive on CPU
-- `figures.py`, the per-checkpoint panels in `244M/` and `1040M/`
-- `route_change_curve.json`, the 1.04B route-change curve by relative depth, a copy of `1040M/route_change_curve.json`
-- `moeut-routes-preflight.zip`, the local preflight run with status `awaiting_kaggle`
+- `figures.py`, draws per-checkpoint panels, called by `launch.py` at the end of a run
 - `moeut-routes-results.zip.sha256`, the checksum of the full results archive
 
 The first Kaggle run stopped during the 1.04B freeze sweep when FP16 logits became nonfinite. `recovery.py` verifies that run's archive and reruns the freeze sweep. The combined archive keeps both runs.

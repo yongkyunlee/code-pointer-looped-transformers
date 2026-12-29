@@ -15,6 +15,7 @@ LEVELS = (.001, .003, .01, .03, .1, .3)
 SEEDS = (7101, 7102, 7103, 7104, 7105)
 TYPES = ("q", "k", "v", "o", "up", "gate", "down")
 GROUPS = ("shared", "one", "six", "first")
+FITS = {"llama4": True, "regular": False}   # fit: tied
 HERE = Path(__file__).resolve().parent
 
 
@@ -23,25 +24,11 @@ def require(ok, label):
         raise ValueError(label)
 
 
-def unpack(data, shape):
+def unpack(data, size):
     a = np.frombuffer(base64.b64decode(data, validate=True), dtype=np.uint8)
-    size = int(np.prod(shape))
-    if len(shape) == 1:
-        require(a.size == size and a.max() <= 9, "digit vector")
-        return a
-    require(a.size == (size+7)//8, "board vector")
-    return np.unpackbits(a)[:size].reshape(shape)
+    require(a.size == size and a.max() <= 9, "digit vector")
+    return a
 
-
-def hits(pred, gold):
-    correct = pred == gold
-    if pred.ndim == 1:
-        return {"digit": correct}
-    return {"exact": correct.reshape(len(pred), -1).all(1), "cell": correct}
-
-
-def metrics(pred, gold):
-    return {ep: (int(h.sum()), h.size) for ep,h in hits(pred,gold).items()}
 
 def metadata(z):
     manifest = json.loads(z.read("manifest.json"))
@@ -57,22 +44,7 @@ def metadata(z):
     for phase in ("gate","sweep"):
         for name, digest in obj(phase+"-env")["runner_sha256"].items():
             require(manifest["runner/"+name] == digest, name)
-    require(obj("life-audit")["verified_weight_bytes"] and obj("maze-audit")["comparison_complete"], "archive audits")
-    require(manifest["raw/life-audit.json"] ==
-            "60c1a1311bfc9dc2d21588b4e615578936818b182c2f4702adbeb5d1febfbf65", "Life published audit")
-    if "raw/maze-full-audit.json" in manifest:
-        require(manifest["raw/maze-full-audit.json"] ==
-                "861b290a30b7ecf6dc446f7fc9fb25b5eb74ca2d8b443a7efd25b728fa688a43", "maze full training replay")
     return obj, inputs
-
-
-def fits():
-    yield "llama4", "digits", True
-    yield "regular", "digits", False
-    for domain, seeds in [("maze", range(1729, 1737)), ("life", (17,29,43,71))]:
-        for seed in seeds:
-            for arch in ["tied", "regular"]:
-                yield f"{domain}-{seed}-{arch}", domain, arch == "tied"
 
 
 def mean(values):
@@ -84,8 +56,6 @@ def band(curves):
     for group in GROUPS:
         points[group] = sorted((r["exposure"], r["retention"]) for r in curves if r["group"] == group)
         require(len(points[group]) == 6, "incomplete curve")
-    if any(y is None for group in ("one","six","shared") for _, y in points[group]):
-        return dict(verdict="undefined clean denominator", points=[], interpolated=[])
     controls = [points[g] for g in ("one", "six")]
     results = []
     for x, y in points["shared"]:
@@ -124,41 +94,31 @@ def band(curves):
 
 def summarize(z):
     obj, inputs = metadata(z)
-    pooled = defaultdict(lambda: np.zeros(7, np.float64))
+    pooled = {}
     gates, clean_totals = {}, {}
     driver_peak = rss_peak = count = wall = 0
-    expected_files = set()
-    for fit, task, tied in fits():
+    for fit, tied in FITS.items():
         gate = obj("gate-"+fit)
-        shape = gate["shape"]
-        visits = (8 if task == "life" else 4) if tied else 1
-        expected_shape = {"digits":[320], "maze":[128,9,9], "life":[64,16,16]}[task]
-        require(shape == expected_shape and gate["visits"] == visits and gate["passed"], fit)
-        gold, clean, ref = [unpack(gate[k], shape) for k in ("gold","clean","reference")]
-        if task == "digits":
-            w4 = obj(fit+"-w4")
-            require(np.array_equal([r["gold"] for r in w4],gold)
-                    and np.array_equal(np.argmax([r["digit_logits"] for r in w4], axis=1),ref)
-                    and np.array_equal(np.argmax(gate["digit_logits"],axis=1),clean)
-                    and max(r["gap"] for r in gate["native"]) <= .05 and len(gate["native"]) == 16, fit)
-        else:
-            require(gate["native"] and np.mean(clean == ref) >= .98, fit)
+        visits = 4 if tied else 1
+        require(gate["shape"] == [320] and gate["visits"] == visits and gate["passed"], fit)
+        gold, clean, ref = [unpack(gate[k], 320) for k in ("gold","clean","reference")]
+        w4 = obj(fit+"-w4")
+        require(np.array_equal([r["gold"] for r in w4],gold)
+                and np.array_equal(np.argmax([r["digit_logits"] for r in w4], axis=1),ref)
+                and np.array_equal(np.argmax(gate["digit_logits"],axis=1),clean)
+                and max(r["gap"] for r in gate["native"]) <= .05 and len(gate["native"]) == 16, fit)
         require(np.mean(clean == ref) == gate["archive_agreement"], fit)
-        clean_hits = hits(clean,gold)
-        clean_counts = metrics(clean,gold)
-        gates[fit] = dict(archive_agreement=gate["archive_agreement"], clean=clean_counts,
-                          reference=metrics(ref,gold), elapsed_s=gate["elapsed_s"])
-        for endpoint, pair in clean_counts.items():
-            key = (task, tied, endpoint)
-            clean_totals[key] = clean_totals.get(key, np.zeros(2, int)) + pair
-        matrices = TYPES if task == "digits" else tuple(t for t in TYPES if t != "gate")
-        for matrix in matrices:
+        clean_hits = clean == gold
+        clean_count = int(clean_hits.sum())
+        gates[fit] = dict(archive_agreement=gate["archive_agreement"], clean={"digit":(clean_count,320)},
+                          reference={"digit":(int((ref == gold).sum()),320)}, elapsed_s=gate["elapsed_s"])
+        clean_totals[f"digits-{'tied' if tied else 'regular'}-digit"] = [clean_count,320]
+        for matrix in TYPES:
             for group in ("shared","first") if tied else ("one","six"):
                 uses = {"shared":visits,"first":1,"one":1,"six":6}[group]
                 check = gate["groups"][group]
                 require(check["restored"] and check["uses"] == uses and check["calls"] == max(visits,uses), "pilot "+fit)
                 path = f"raw/rows-{fit}-{matrix}-{group}.jsonl.gz"
-                expected_files.add(path)
                 present = set()
                 for line in gzip.decompress(z.read(path)).splitlines():
                     r = json.loads(line)
@@ -171,44 +131,32 @@ def summarize(z):
                     if seed:
                         # FP16 storage rounds small FP32 changes. Use actual values in the secondary export.
                         require(all(abs(v-frac) <= max(.00025, .002*frac) for v in norms), "realized norm "+path)
-                    pred = unpack(r["pred"],shape)
-                    for ep, success in hits(pred,gold).items():
-                        pooled[task,ep,group,matrix,seed,frac] += [
-                            success.sum(),success.size,clean_counts[ep][0],mean(norms),
-                            uses*mean(norms),1,(success & clean_hits[ep]).sum()]
+                    success = unpack(r["pred"],320) == gold
+                    pooled[group,matrix,seed,frac] = [
+                        success.sum(),320,clean_count,mean(norms),uses*mean(norms),(success & clean_hits).sum()]
                     count += 1
                     wall += r["elapsed_s"]
                     driver_peak = max(driver_peak,r["driver_bytes"])
                     rss_peak = max(rss_peak,r["peak_rss"])
                 require(present == {(s,l) for s in SEEDS for l in LEVELS}|{(0,None)}, "design "+path)
-    require(expected_files == {f for f in z.namelist() if f.startswith("raw/rows-")}, "fit grid")
     points = defaultdict(list)
     curves = []
-    for (task,ep,group,mat,seed,frac),(hit,n,base,norm,exposure,models,kept) in pooled.items():
+    for (group,mat,seed,frac),(hit,n,base,norm,exposure,kept) in pooled.items():
         for label in (mat,"average"):
             for s in ([seed,"mean"] if seed else ["rtn"]):
-                points[task,ep,group,label,s,frac].append((hit/n,hit/base if base else None,norm/models,exposure/models,
-                                                           kept/base if base else None))
-    for (task,ep,group,mat,s,frac),values in points.items():
-        uses = {"shared":8 if task=="life" else 4, "first":1,"one":1,"six":6}[group]
+                points[group,label,s,frac].append((hit/n,hit/base,norm,exposure,kept/base))
+    for (group,mat,s,frac),values in points.items():
+        uses = {"shared":4,"first":1,"one":1,"six":6}[group]
         actual = mean([p[2] for p in values])
-        curves.append(dict(task=task,endpoint=ep,group=group,matrix=mat,seed=s,
+        curves.append(dict(task="digits",endpoint="digit",group=group,matrix=mat,seed=s,
                            fraction=frac,uses=uses,exposure=frac*uses if frac else mean([p[3] for p in values]),
                            realized_fraction=actual,realized_exposure=mean([p[3] for p in values]),
                            accuracy=mean([p[0] for p in values]),
-                           baseline_correct_survival=None if values[0][4] is None else mean([p[4] for p in values]),
-                           retention=None if values[0][1] is None else mean([p[1] for p in values])))
-    bands, matrix_bands = {}, {}
-    for task,ep in (("digits","digit"),("maze","exact"),("maze","cell"),("life","exact"),("life","cell")):
-        panel_key = task+"-"+ep
-        matrix_bands[panel_key] = {m: band([r for r in curves if r["task"]==task and r["endpoint"]==ep
-                                            and r["matrix"]==m and r["seed"]=="mean"])
-                                  for m in TYPES if task=="digits" or m!="gate"}
-        bands[panel_key] = {}
-        for s in (*SEEDS,"mean"):
-            bands[task+"-"+ep][str(s)] = band([r for r in curves if r["task"]==task and r["endpoint"]==ep
-                                                and r["seed"]==s and r["matrix"]=="average"])
-    totals = {f"{t}-{'tied' if tied else 'regular'}-{ep}":v.tolist() for (t,tied,ep),v in clean_totals.items()}
+                           baseline_correct_survival=mean([p[4] for p in values]),
+                           retention=mean([p[1] for p in values])))
+    matrix_bands = {"digits-digit": {m: band([r for r in curves if r["matrix"]==m and r["seed"]=="mean"]) for m in TYPES}}
+    bands = {"digits-digit": {str(s): band([r for r in curves if r["seed"]==s and r["matrix"]=="average"])
+                              for s in (*SEEDS,"mean")}}
     zero = None
     if "raw/zero-noise.json" in z.namelist():
         sham = obj("zero-noise")
@@ -221,7 +169,7 @@ def summarize(z):
                     {(m,g) for m in TYPES for g in groups}, "zero-noise coverage")
             zero[fit] = {"changed_digits":sum(r["changed_digits"] for r in checks),
                          "max_abs_logit":max(r["max_abs_logit"] for r in checks)}
-    return dict(inputs=inputs,zero_noise=zero,environment=obj("sweep-env"),conditions=count,clean_counts=totals,gates=gates,
+    return dict(inputs=inputs,zero_noise=zero,environment=obj("sweep-env"),conditions=count,clean_counts=clean_totals,gates=gates,
                 phase_timing=json.loads(z.read("timing.json")),condition_seconds=wall,peak_rss_bytes=rss_peak,peak_sampled_driver_bytes=driver_peak,
                 bands=bands,matrix_bands=matrix_bands,curves=curves)
 

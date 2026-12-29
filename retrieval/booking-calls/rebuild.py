@@ -6,7 +6,7 @@ policy-checks.csv and pilot-counts.csv. reference-checks.csv needs the reference
 which are not in this repo, so it is kept as saved.
 
     python rebuild.py                          # writes results/*.csv
-    python rebuild.py --stage /tmp/booking-raw # also keeps the unzipped rows for figure.py
+    python rebuild.py --stage /tmp/booking-raw # also keeps the unzipped rows
 """
 import argparse
 import gzip

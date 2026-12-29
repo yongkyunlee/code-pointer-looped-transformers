@@ -19,7 +19,7 @@ import zipfile
 
 from audit import summarize, validated_rows, write_csv
 from build import FILES
-from figure import depth_figure, load, sensitivity_figure, task_figure
+from figure import depth_figure, load
 from reference_audit import audit_reference, PROBES
 
 HERE = Path(__file__).resolve().parent
@@ -165,8 +165,7 @@ def prepare(archive, out, revision, run_url):
             format_diagnostics(stage, dest)
             write_csv(dest / "reference-checks.csv", refs)
             stats = load(dest / "estimates.csv")
-            for plot in (depth_figure, sensitivity_figure, task_figure):
-                plot(stats, dest)
+            depth_figure(stats, dest)
             provenance = dict(archive=archive.name, archive_bytes=archive.stat().st_size,
                               archive_sha256=sha256(archive), run_url=run_url,
                               executed_revision=revision, checkpoint=pin["REPO"],

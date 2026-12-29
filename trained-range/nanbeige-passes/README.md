@@ -19,7 +19,7 @@ The design and predictions were written in [PREREGISTRATION.md](PREREGISTRATION.
 - `launch.py`, installs the pinned packages, runs both workers and packs the archive
 - `build.py`, writes `nanbeige-passes.ipynb`, which embeds the sources and runs `launch.py`
 - `audit.py`, checks the full prompt-by-depth grid and writes `estimates.csv` and `per-seed.csv`
-- `figure.py`, draws `depth-limit.png`, `harder-calls.png` and `prompt-sensitivity.png`
+- `figure.py`, draws `depth-limit.png`
 - `prepare_evidence.py`, checks the archive against the executed revision and writes everything in `results/`
 - `results/estimates.csv`, `results/per-seed.csv`, rates and paired contrasts with seed values and t intervals
 - `results/format-diagnostics.csv`, how the failed lines start and stop at each pass count

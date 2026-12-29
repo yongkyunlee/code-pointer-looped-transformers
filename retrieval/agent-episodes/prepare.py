@@ -9,7 +9,7 @@ import random
 from collections import defaultdict
 from pathlib import Path
 
-from envs import A1KB, A1Episode, fmt, js
+from envs import A1KB, A1Episode, fmt
 
 HERE = Path(__file__).resolve().parent
 FIELDS = {"birthplace_callingcode": "calling_code", "birthplace_capital": "capital", "birthplace_ccn3": "numeric_code",

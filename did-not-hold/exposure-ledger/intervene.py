@@ -3,7 +3,6 @@ from contextlib import contextmanager
 import torch
 
 TYPES = ("q", "k", "v", "o", "up", "gate", "down")
-SMALL = tuple(t for t in TYPES if t != "gate")
 LEVELS = (.001, .003, .01, .03, .1, .3)
 SEEDS = tuple(range(7101, 7106))
 
@@ -12,20 +11,14 @@ def target(block, key, matrix):
     if key == "regular":
         layer = block.self_attn if matrix in ("q", "k", "v", "o") else block.mlp
         return getattr(layer, matrix + "_proj"), slice(None)
-    if key == "llama4":
-        if matrix in ("q", "k", "v"):
-            chunks = block.attn.chunks
-            i = ("q", "k", "v").index(matrix)
-            return block.attn.Wqkv, slice(sum(chunks[:i]), sum(chunks[:i+1]))
-        if matrix in ("up", "gate"):
-            n = block.mlp.fc.out_features // 2
-            return block.mlp.fc, slice(0, n) if matrix == "gate" else slice(n, 2*n)
-        return (block.attn.proj if matrix == "o" else block.mlp.proj), slice(None)
     if matrix in ("q", "k", "v"):
-        n = block.qkv.out_features // 3
+        chunks = block.attn.chunks
         i = ("q", "k", "v").index(matrix)
-        return block.qkv, slice(i*n, (i+1)*n)
-    return {"o": block.out, "up": block.ff[0], "down": block.ff[2]}[matrix], slice(None)
+        return block.attn.Wqkv, slice(sum(chunks[:i]), sum(chunks[:i+1]))
+    if matrix in ("up", "gate"):
+        n = block.mlp.fc.out_features // 2
+        return block.mlp.fc, slice(0, n) if matrix == "gate" else slice(n, 2*n)
+    return (block.attn.proj if matrix == "o" else block.mlp.proj), slice(None)
 
 
 class Damage:

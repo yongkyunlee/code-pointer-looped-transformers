@@ -6,9 +6,9 @@ Can MoEUT's router tell a token when to stop, how often does a looped MoE ask ag
 
 E3 backs the post's claim that a 5% cache served about half of MoEUT's expert requests while the regular MoEs hit none. `expert-cache.png` is the post's figure `42_expert_cache.png`, byte for byte. E2 backs the "Router confidence tells a MoEUT token when to stop" item in the post's list of claims that did not hold.
 
-Checkpoints, training code, C4 shard and tokenizer use the same pins as [moeut-routes](../moeut-routes/spec.py). The gate requires the native NLL of validation windows 0 and 1 to equal the archived values from [moeut-depth](../../trained-range/moeut-depth), which are written into `cell.py`.
+Checkpoints, training code, C4 shard and tokenizer use the same pins as [moeut-routes](../moeut-routes/spec.py). The gate requires the native NLL of validation windows 0 and 1 to equal archived values from an earlier run, which are written into `cell.py`.
 
-The design and predictions were written in PREREGISTRATION.md before measurement. Its session names and references to earlier result write-ups point into the original working tree and do not resolve here. Its link to `../moeut-depth` now lives at `../../trained-range/moeut-depth`.
+The design and predictions were written in PREREGISTRATION.md before measurement. Its session names and references to earlier result write-ups point into the original working tree and do not resolve here. Its link to `../moeut-depth` does not resolve either, because that run is not part of this repo.
 
 ## Files
 
@@ -16,9 +16,7 @@ The design and predictions were written in PREREGISTRATION.md before measurement
 - `e2-244M.json`, `e2-1040M.json`, per-checkpoint gate values and E2, E3 and E4 results
 - `e3-regular.json`, cache results for Granite and OLMoE
 - `plot.py`, draws the four figures from the JSON files beside it
-- `exit-signals.png`, mean passes against mean NLL for each exit rule
 - `expert-cache.png`, hit rate against cache size, and distinct experts per token
-- `domain-pass-accuracy.png`, `domain-expert-map.png`, E4 accuracy by pass and the first layer's preferred domain per expert
 
 ## Run
 

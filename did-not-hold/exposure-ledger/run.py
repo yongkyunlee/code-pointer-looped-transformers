@@ -21,31 +21,17 @@ import torch
 import transformers
 from torch.nn.attention import SDPBackend, sdpa_kernel
 
-from intervene import TYPES, SMALL, LEVELS, SEEDS, Damage
+from intervene import TYPES, LEVELS, SEEDS, Damage
 from setup_inputs import MODELS, sha, write
-from panels import Digits, Boards
-
-
-def fits():
-    yield "llama4", True, 0
-    yield "regular", False, 0
-    for key, seeds in [("maze", range(1729, 1737)), ("life", [17, 29, 43, 71])]:
-        for seed in seeds:
-            for tied in (True, False):
-                yield key, tied, seed
+from panels import Digits
 
 
 def groups(tied):
     return ("shared", "first") if tied else ("one", "six")
 
 
-def name(key, tied, seed):
-    return key if key in MODELS else f"{key}-{seed}-{'tied' if tied else 'regular'}"
-
-
-def pack(a, digits):
-    a = np.asarray(a, dtype=np.uint8)
-    return base64.b64encode(a.tobytes() if digits else np.packbits(a).tobytes()).decode()
+def pack(a):
+    return base64.b64encode(np.asarray(a, dtype=np.uint8).tobytes()).decode()
 
 
 def memory():
@@ -55,12 +41,11 @@ def memory():
 
 def gate(panel, raw, fit):
     start = time.monotonic()
-    digits = panel.key in MODELS
     preds, scores = panel.predictions()
     ref = panel.reference
     parity = panel.pilot(scores)
     agreement = float((preds == ref).mean())
-    pilot_ok = all(np.isfinite(r["gap"]) and r["gap"] <= .05 for r in parity) if digits else parity and agreement >= .98
+    pilot_ok = all(np.isfinite(r["gap"]) and r["gap"] <= .05 for r in parity)
     controls = {}
     for group in groups(panel.tied):
         damage = Damage(panel, "q", group, SEEDS[0])
@@ -74,25 +59,21 @@ def gate(panel, raw, fit):
         assert controls[group]["restored"] and all(abs(e - .3) < .0002 for e in errors)
     receipt = dict(fit=fit, key=panel.key, tied=panel.tied, visits=panel.visits,
                    passed=bool(pilot_ok), native=parity, archive_agreement=agreement,
-                   shape=list(preds.shape), gold=pack(panel.gold, digits), clean=pack(preds, digits),
-                   reference=pack(ref, digits), groups=controls, elapsed_s=time.monotonic()-start, **memory())
-    if digits:
-        receipt.update(repo=MODELS[panel.key][0], revision=MODELS[panel.key][1],
-                       digit_logits=scores.tolist(), corpus_sha256=sha((raw/"corpus.jsonl").read_bytes()))
-    else:
-        receipt.update(checkpoint_sha256=panel.checkpoint, fixture_sha256=panel.input_hash)
+                   shape=list(preds.shape), gold=pack(panel.gold), clean=pack(preds),
+                   reference=pack(ref), groups=controls, elapsed_s=time.monotonic()-start, **memory())
+    receipt.update(repo=MODELS[panel.key][0], revision=MODELS[panel.key][1],
+                   digit_logits=scores.tolist(), corpus_sha256=sha((raw/"corpus.jsonl").read_bytes()))
     write(raw / ("gate-"+fit+".json"), receipt)
     print("gate", fit, "pass" if pilot_ok else "FAIL", f"archive agreement {agreement:.4f}", flush=True)
     return bool(pilot_ok)
 
 
 def sweep(panel, raw, fit):
-    digits = panel.key in MODELS
     gate_result = json.loads((raw / ("gate-"+fit+".json")).read_text())
     assert gate_result["passed"]
     clean, _ = panel.predictions()
-    assert pack(clean, digits) == gate_result["clean"], "Reloaded predictions differ from gate"
-    for matrix in TYPES if digits else SMALL:
+    assert pack(clean) == gate_result["clean"], "Reloaded predictions differ from gate"
+    for matrix in TYPES:
         for group in groups(panel.tied):
             path = raw / f"rows-{fit}-{matrix}-{group}.jsonl.gz"
             if path.exists():
@@ -110,7 +91,7 @@ def sweep(panel, raw, fit):
                         assert counts == dict(calls=max(panel.visits, uses)*panel.batch_count, uses=uses*panel.batch_count)
                         row = dict(fit=fit, key=panel.key, group=group, matrix=matrix, seed=seed,
                                    fraction=fraction if seed else None, uses=uses, norms=errors,
-                                   pred=pack(pred, digits), elapsed_s=time.monotonic()-tick, **memory())
+                                   pred=pack(pred), elapsed_s=time.monotonic()-tick, **memory())
                         f.write(json.dumps(row, allow_nan=False) + "\n")
                 del damage
             tmp.replace(path)
@@ -135,15 +116,14 @@ def main():
                platform=platform.platform(), batch=args.batch, prereg=git("log","-1","--format=%H","--","PREREGISTRATION.md"),
                runner_sha256={p.name:sha(p.read_bytes()) for p in Path(__file__).parent.glob("*.py")})
     if args.phase == "sweep":
-        for spec in fits():
-            assert json.loads((raw/("gate-"+name(*spec)+".json")).read_text())["passed"]
+        for fit in MODELS:
+            assert json.loads((raw/("gate-"+fit+".json")).read_text())["passed"]
     write(raw/(args.phase+"-env.json"), env)
-    for key, tied, seed in fits():
-        fit = name(key, tied, seed)
+    for fit in MODELS:
         if args.fit and fit != args.fit:
             continue
-        with torch.inference_mode(), sdpa_kernel(SDPBackend.MATH), fp32_attention() if key == "llama4" else nullcontext():
-            panel = Digits(key, raw, args.batch) if key in MODELS else Boards(key, tied, seed, raw)
+        with torch.inference_mode(), sdpa_kernel(SDPBackend.MATH), fp32_attention() if fit == "llama4" else nullcontext():
+            panel = Digits(fit, raw, args.batch)
             if args.phase == "gate":
                 if not gate(panel, raw, fit):
                     return 2

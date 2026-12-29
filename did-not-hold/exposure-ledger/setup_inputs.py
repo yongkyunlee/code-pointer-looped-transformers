@@ -4,15 +4,12 @@ import hashlib
 import json
 from pathlib import Path
 import subprocess
-import sys
 from zipfile import ZipFile
 
 HERE = Path(__file__).resolve().parent
 BASE = HERE.parent
 ARCHIVES = {
     "trained-depth-sweep": "6a6fb992127f6bd865ee088c15c1e4a3de40a47d703170102da395794ca3ecd8",
-    "repeat-control": "b5bb899f87787c7306b527e5ee8b813b6cbab1ac09b0b41f04ed50c13d7c16a8",
-    "life-loop": "6dd480ee3346dfdef040678db0e570639b837e12de01ad9a3e97b7e587ff3d50",
 }
 MODELS = {
     "llama4": ("smcleish/Recurrent-Llama-3.2-train-recurrence-4", "c466903f9ab35d827438d6a3fffcca95c47a5c1e"),
@@ -40,21 +37,8 @@ def prepare(raw):
     raw.mkdir(exist_ok=True, parents=True)
     for study, digest in ARCHIVES.items():
         assert sha(archive(study).read_bytes()) == digest, study
-    for study, name in [("repeat-control", "maze"), ("life-loop", "life")]:
-        out = raw / (name + "-audit.json")
-        args = ["--expect-commit", "8e1060ef65d2554a675b6881fc108f3d7d61ae31", "--out", str(out)] if name == "maze" else [str(out)]
-        with (raw / (name + "-audit.log")).open("w") as log:
-            subprocess.run([sys.executable, "audit.py", str(archive(study)), *args],
-                           cwd=BASE / study, stdout=log, stderr=subprocess.STDOUT, check=True)
-        obj = json.loads(out.read_text())
-        assert obj["comparison_complete"] if name == "maze" else obj["verified_weight_bytes"]
     lib = raw / "source"
     lib.mkdir(exist_ok=True)
-    with ZipFile(archive("repeat-control")) as z:
-        for file, dest in [("source/train.py", "maze_net.py"), ("source/data.py", "data.py")]:
-            (lib / dest).write_bytes(z.read(file))
-    with ZipFile(archive("life-loop")) as z:
-        (lib / "life_net.py").write_bytes(z.read("source/train.py"))
     for name in ["attention.py", "sibling_adapter.py"]:
         data = subprocess.check_output(["git", "show", f"{SHA}:experiments/loop-transformer/mac-setup/{name}"], cwd=HERE)
         (lib / name).write_bytes(data)
