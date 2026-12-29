@@ -1,0 +1,320 @@
+{"id": "calibration-113-addition-00", "seed": 113, "task": "addition", "split": "calibration", "prompt": "What is the last digit of 49 + 64?\nAnswer: ", "answer": "3"}
+{"id": "calibration-113-addition-01", "seed": 113, "task": "addition", "split": "calibration", "prompt": "What is the last digit of 99 + 58?\nAnswer: ", "answer": "7"}
+{"id": "calibration-113-addition-02", "seed": 113, "task": "addition", "split": "calibration", "prompt": "What is the last digit of 10 + 60?\nAnswer: ", "answer": "0"}
+{"id": "calibration-113-addition-03", "seed": 113, "task": "addition", "split": "calibration", "prompt": "What is the last digit of 78 + 57?\nAnswer: ", "answer": "5"}
+{"id": "calibration-113-addition-04", "seed": 113, "task": "addition", "split": "calibration", "prompt": "What is the last digit of 99 + 22?\nAnswer: ", "answer": "1"}
+{"id": "calibration-113-addition-05", "seed": 113, "task": "addition", "split": "calibration", "prompt": "What is the last digit of 95 + 14?\nAnswer: ", "answer": "9"}
+{"id": "calibration-113-addition-06", "seed": 113, "task": "addition", "split": "calibration", "prompt": "What is the last digit of 94 + 18?\nAnswer: ", "answer": "2"}
+{"id": "calibration-113-addition-07", "seed": 113, "task": "addition", "split": "calibration", "prompt": "What is the last digit of 63 + 83?\nAnswer: ", "answer": "6"}
+{"id": "calibration-113-addition-08", "seed": 113, "task": "addition", "split": "calibration", "prompt": "What is the last digit of 26 + 98?\nAnswer: ", "answer": "4"}
+{"id": "calibration-113-addition-09", "seed": 113, "task": "addition", "split": "calibration", "prompt": "What is the last digit of 31 + 57?\nAnswer: ", "answer": "8"}
+{"id": "test-113-addition-00", "seed": 113, "task": "addition", "split": "test", "prompt": "What is the last digit of 94 + 53?\nAnswer: ", "answer": "7"}
+{"id": "test-113-addition-01", "seed": 113, "task": "addition", "split": "test", "prompt": "What is the last digit of 75 + 32?\nAnswer: ", "answer": "7"}
+{"id": "test-113-addition-02", "seed": 113, "task": "addition", "split": "test", "prompt": "What is the last digit of 23 + 68?\nAnswer: ", "answer": "1"}
+{"id": "test-113-addition-03", "seed": 113, "task": "addition", "split": "test", "prompt": "What is the last digit of 40 + 40?\nAnswer: ", "answer": "0"}
+{"id": "test-113-addition-04", "seed": 113, "task": "addition", "split": "test", "prompt": "What is the last digit of 36 + 53?\nAnswer: ", "answer": "9"}
+{"id": "test-113-addition-05", "seed": 113, "task": "addition", "split": "test", "prompt": "What is the last digit of 75 + 41?\nAnswer: ", "answer": "6"}
+{"id": "test-113-addition-06", "seed": 113, "task": "addition", "split": "test", "prompt": "What is the last digit of 43 + 30?\nAnswer: ", "answer": "3"}
+{"id": "test-113-addition-07", "seed": 113, "task": "addition", "split": "test", "prompt": "What is the last digit of 61 + 80?\nAnswer: ", "answer": "1"}
+{"id": "test-113-addition-08", "seed": 113, "task": "addition", "split": "test", "prompt": "What is the last digit of 37 + 27?\nAnswer: ", "answer": "4"}
+{"id": "test-113-addition-09", "seed": 113, "task": "addition", "split": "test", "prompt": "What is the last digit of 92 + 33?\nAnswer: ", "answer": "5"}
+{"id": "test-113-addition-10", "seed": 113, "task": "addition", "split": "test", "prompt": "What is the last digit of 29 + 39?\nAnswer: ", "answer": "8"}
+{"id": "test-113-addition-11", "seed": 113, "task": "addition", "split": "test", "prompt": "What is the last digit of 52 + 55?\nAnswer: ", "answer": "7"}
+{"id": "test-113-addition-12", "seed": 113, "task": "addition", "split": "test", "prompt": "What is the last digit of 33 + 66?\nAnswer: ", "answer": "9"}
+{"id": "test-113-addition-13", "seed": 113, "task": "addition", "split": "test", "prompt": "What is the last digit of 48 + 26?\nAnswer: ", "answer": "4"}
+{"id": "test-113-addition-14", "seed": 113, "task": "addition", "split": "test", "prompt": "What is the last digit of 37 + 39?\nAnswer: ", "answer": "6"}
+{"id": "test-113-addition-15", "seed": 113, "task": "addition", "split": "test", "prompt": "What is the last digit of 90 + 50?\nAnswer: ", "answer": "0"}
+{"id": "test-113-addition-16", "seed": 113, "task": "addition", "split": "test", "prompt": "What is the last digit of 82 + 69?\nAnswer: ", "answer": "1"}
+{"id": "test-113-addition-17", "seed": 113, "task": "addition", "split": "test", "prompt": "What is the last digit of 92 + 52?\nAnswer: ", "answer": "4"}
+{"id": "test-113-addition-18", "seed": 113, "task": "addition", "split": "test", "prompt": "What is the last digit of 84 + 89?\nAnswer: ", "answer": "3"}
+{"id": "test-113-addition-19", "seed": 113, "task": "addition", "split": "test", "prompt": "What is the last digit of 46 + 82?\nAnswer: ", "answer": "8"}
+{"id": "test-113-addition-20", "seed": 113, "task": "addition", "split": "test", "prompt": "What is the last digit of 54 + 65?\nAnswer: ", "answer": "9"}
+{"id": "test-113-addition-21", "seed": 113, "task": "addition", "split": "test", "prompt": "What is the last digit of 92 + 30?\nAnswer: ", "answer": "2"}
+{"id": "test-113-addition-22", "seed": 113, "task": "addition", "split": "test", "prompt": "What is the last digit of 48 + 54?\nAnswer: ", "answer": "2"}
+{"id": "test-113-addition-23", "seed": 113, "task": "addition", "split": "test", "prompt": "What is the last digit of 42 + 26?\nAnswer: ", "answer": "8"}
+{"id": "test-113-addition-24", "seed": 113, "task": "addition", "split": "test", "prompt": "What is the last digit of 59 + 46?\nAnswer: ", "answer": "5"}
+{"id": "test-113-addition-25", "seed": 113, "task": "addition", "split": "test", "prompt": "What is the last digit of 28 + 95?\nAnswer: ", "answer": "3"}
+{"id": "test-113-addition-26", "seed": 113, "task": "addition", "split": "test", "prompt": "What is the last digit of 88 + 62?\nAnswer: ", "answer": "0"}
+{"id": "test-113-addition-27", "seed": 113, "task": "addition", "split": "test", "prompt": "What is the last digit of 20 + 75?\nAnswer: ", "answer": "5"}
+{"id": "test-113-addition-28", "seed": 113, "task": "addition", "split": "test", "prompt": "What is the last digit of 63 + 33?\nAnswer: ", "answer": "6"}
+{"id": "test-113-addition-29", "seed": 113, "task": "addition", "split": "test", "prompt": "What is the last digit of 34 + 68?\nAnswer: ", "answer": "2"}
+{"id": "calibration-113-lookup-00", "seed": 113, "task": "lookup", "split": "calibration", "prompt": "larch=9, elm=3, birch=7, willow=6, cedar=0. What digit is assigned to elm?\nAnswer: ", "answer": "3"}
+{"id": "calibration-113-lookup-01", "seed": 113, "task": "lookup", "split": "calibration", "prompt": "birch=6, larch=5, ash=1, elm=2, yew=8. What digit is assigned to yew?\nAnswer: ", "answer": "8"}
+{"id": "calibration-113-lookup-02", "seed": 113, "task": "lookup", "split": "calibration", "prompt": "birch=4, oak=1, cedar=7, larch=3, yew=9. What digit is assigned to birch?\nAnswer: ", "answer": "4"}
+{"id": "calibration-113-lookup-03", "seed": 113, "task": "lookup", "split": "calibration", "prompt": "maple=9, larch=1, ash=7, birch=4, pine=0. What digit is assigned to pine?\nAnswer: ", "answer": "0"}
+{"id": "calibration-113-lookup-04", "seed": 113, "task": "lookup", "split": "calibration", "prompt": "birch=9, holly=5, ash=2, spruce=0, oak=4. What digit is assigned to ash?\nAnswer: ", "answer": "2"}
+{"id": "calibration-113-lookup-05", "seed": 113, "task": "lookup", "split": "calibration", "prompt": "ash=9, willow=4, yew=7, pine=2, birch=1. What digit is assigned to yew?\nAnswer: ", "answer": "7"}
+{"id": "calibration-113-lookup-06", "seed": 113, "task": "lookup", "split": "calibration", "prompt": "ash=9, oak=6, birch=0, elm=5, spruce=1. What digit is assigned to spruce?\nAnswer: ", "answer": "1"}
+{"id": "calibration-113-lookup-07", "seed": 113, "task": "lookup", "split": "calibration", "prompt": "holly=1, fir=4, pine=6, willow=7, larch=0. What digit is assigned to pine?\nAnswer: ", "answer": "6"}
+{"id": "calibration-113-lookup-08", "seed": 113, "task": "lookup", "split": "calibration", "prompt": "elm=4, cedar=9, plum=1, pine=6, willow=2. What digit is assigned to cedar?\nAnswer: ", "answer": "9"}
+{"id": "calibration-113-lookup-09", "seed": 113, "task": "lookup", "split": "calibration", "prompt": "oak=9, plum=6, holly=8, yew=5, willow=0. What digit is assigned to yew?\nAnswer: ", "answer": "5"}
+{"id": "test-113-lookup-00", "seed": 113, "task": "lookup", "split": "test", "prompt": "plum=6, spruce=8, yew=9, maple=7, elm=3. What digit is assigned to maple?\nAnswer: ", "answer": "7"}
+{"id": "test-113-lookup-01", "seed": 113, "task": "lookup", "split": "test", "prompt": "holly=3, birch=0, cedar=2, pine=9, maple=1. What digit is assigned to birch?\nAnswer: ", "answer": "0"}
+{"id": "test-113-lookup-02", "seed": 113, "task": "lookup", "split": "test", "prompt": "pine=5, willow=6, oak=2, maple=8, cedar=9. What digit is assigned to cedar?\nAnswer: ", "answer": "9"}
+{"id": "test-113-lookup-03", "seed": 113, "task": "lookup", "split": "test", "prompt": "oak=4, ash=7, fir=1, holly=6, elm=8. What digit is assigned to elm?\nAnswer: ", "answer": "8"}
+{"id": "test-113-lookup-04", "seed": 113, "task": "lookup", "split": "test", "prompt": "elm=6, ash=1, pine=9, birch=4, oak=5. What digit is assigned to elm?\nAnswer: ", "answer": "6"}
+{"id": "test-113-lookup-05", "seed": 113, "task": "lookup", "split": "test", "prompt": "fir=7, cedar=8, willow=0, holly=1, pine=4. What digit is assigned to holly?\nAnswer: ", "answer": "1"}
+{"id": "test-113-lookup-06", "seed": 113, "task": "lookup", "split": "test", "prompt": "yew=6, cedar=5, elm=3, maple=7, fir=8. What digit is assigned to cedar?\nAnswer: ", "answer": "5"}
+{"id": "test-113-lookup-07", "seed": 113, "task": "lookup", "split": "test", "prompt": "maple=0, elm=7, pine=4, oak=8, birch=2. What digit is assigned to pine?\nAnswer: ", "answer": "4"}
+{"id": "test-113-lookup-08", "seed": 113, "task": "lookup", "split": "test", "prompt": "holly=0, elm=8, yew=7, ash=9, fir=5. What digit is assigned to ash?\nAnswer: ", "answer": "9"}
+{"id": "test-113-lookup-09", "seed": 113, "task": "lookup", "split": "test", "prompt": "birch=1, spruce=0, fir=8, maple=4, pine=7. What digit is assigned to maple?\nAnswer: ", "answer": "4"}
+{"id": "test-113-lookup-10", "seed": 113, "task": "lookup", "split": "test", "prompt": "ash=3, oak=9, maple=5, elm=7, birch=1. What digit is assigned to ash?\nAnswer: ", "answer": "3"}
+{"id": "test-113-lookup-11", "seed": 113, "task": "lookup", "split": "test", "prompt": "yew=5, plum=9, fir=0, birch=1, pine=7. What digit is assigned to pine?\nAnswer: ", "answer": "7"}
+{"id": "test-113-lookup-12", "seed": 113, "task": "lookup", "split": "test", "prompt": "pine=0, elm=5, larch=7, spruce=4, holly=2. What digit is assigned to pine?\nAnswer: ", "answer": "0"}
+{"id": "test-113-lookup-13", "seed": 113, "task": "lookup", "split": "test", "prompt": "pine=3, spruce=8, willow=1, birch=9, plum=5. What digit is assigned to plum?\nAnswer: ", "answer": "5"}
+{"id": "test-113-lookup-14", "seed": 113, "task": "lookup", "split": "test", "prompt": "fir=4, elm=5, holly=3, pine=9, cedar=2. What digit is assigned to pine?\nAnswer: ", "answer": "9"}
+{"id": "test-113-lookup-15", "seed": 113, "task": "lookup", "split": "test", "prompt": "larch=9, yew=6, plum=1, fir=8, pine=2. What digit is assigned to pine?\nAnswer: ", "answer": "2"}
+{"id": "test-113-lookup-16", "seed": 113, "task": "lookup", "split": "test", "prompt": "spruce=8, maple=0, willow=3, cedar=9, holly=5. What digit is assigned to willow?\nAnswer: ", "answer": "3"}
+{"id": "test-113-lookup-17", "seed": 113, "task": "lookup", "split": "test", "prompt": "fir=6, cedar=5, holly=0, ash=8, pine=4. What digit is assigned to holly?\nAnswer: ", "answer": "0"}
+{"id": "test-113-lookup-18", "seed": 113, "task": "lookup", "split": "test", "prompt": "birch=4, elm=5, larch=3, willow=8, ash=2. What digit is assigned to willow?\nAnswer: ", "answer": "8"}
+{"id": "test-113-lookup-19", "seed": 113, "task": "lookup", "split": "test", "prompt": "plum=7, pine=9, larch=1, fir=8, cedar=0. What digit is assigned to larch?\nAnswer: ", "answer": "1"}
+{"id": "test-113-lookup-20", "seed": 113, "task": "lookup", "split": "test", "prompt": "elm=9, birch=4, spruce=5, holly=8, oak=7. What digit is assigned to oak?\nAnswer: ", "answer": "7"}
+{"id": "test-113-lookup-21", "seed": 113, "task": "lookup", "split": "test", "prompt": "pine=7, fir=0, maple=5, plum=1, cedar=8. What digit is assigned to maple?\nAnswer: ", "answer": "5"}
+{"id": "test-113-lookup-22", "seed": 113, "task": "lookup", "split": "test", "prompt": "birch=2, oak=8, spruce=1, plum=3, cedar=5. What digit is assigned to spruce?\nAnswer: ", "answer": "1"}
+{"id": "test-113-lookup-23", "seed": 113, "task": "lookup", "split": "test", "prompt": "maple=4, cedar=2, fir=0, yew=9, ash=5. What digit is assigned to maple?\nAnswer: ", "answer": "4"}
+{"id": "test-113-lookup-24", "seed": 113, "task": "lookup", "split": "test", "prompt": "yew=2, plum=7, cedar=6, spruce=4, maple=9. What digit is assigned to yew?\nAnswer: ", "answer": "2"}
+{"id": "test-113-lookup-25", "seed": 113, "task": "lookup", "split": "test", "prompt": "cedar=6, maple=5, plum=4, larch=7, ash=3. What digit is assigned to cedar?\nAnswer: ", "answer": "6"}
+{"id": "test-113-lookup-26", "seed": 113, "task": "lookup", "split": "test", "prompt": "birch=4, holly=6, oak=9, elm=2, fir=5. What digit is assigned to elm?\nAnswer: ", "answer": "2"}
+{"id": "test-113-lookup-27", "seed": 113, "task": "lookup", "split": "test", "prompt": "plum=1, birch=6, elm=3, spruce=7, willow=0. What digit is assigned to birch?\nAnswer: ", "answer": "6"}
+{"id": "test-113-lookup-28", "seed": 113, "task": "lookup", "split": "test", "prompt": "maple=9, holly=5, willow=3, spruce=4, yew=0. What digit is assigned to willow?\nAnswer: ", "answer": "3"}
+{"id": "test-113-lookup-29", "seed": 113, "task": "lookup", "split": "test", "prompt": "plum=0, elm=2, pine=5, willow=9, birch=8. What digit is assigned to birch?\nAnswer: ", "answer": "8"}
+{"id": "calibration-227-addition-00", "seed": 227, "task": "addition", "split": "calibration", "prompt": "What is the last digit of 22 + 39?\nAnswer: ", "answer": "1"}
+{"id": "calibration-227-addition-01", "seed": 227, "task": "addition", "split": "calibration", "prompt": "What is the last digit of 73 + 61?\nAnswer: ", "answer": "4"}
+{"id": "calibration-227-addition-02", "seed": 227, "task": "addition", "split": "calibration", "prompt": "What is the last digit of 39 + 48?\nAnswer: ", "answer": "7"}
+{"id": "calibration-227-addition-03", "seed": 227, "task": "addition", "split": "calibration", "prompt": "What is the last digit of 99 + 83?\nAnswer: ", "answer": "2"}
+{"id": "calibration-227-addition-04", "seed": 227, "task": "addition", "split": "calibration", "prompt": "What is the last digit of 59 + 86?\nAnswer: ", "answer": "5"}
+{"id": "calibration-227-addition-05", "seed": 227, "task": "addition", "split": "calibration", "prompt": "What is the last digit of 92 + 36?\nAnswer: ", "answer": "8"}
+{"id": "calibration-227-addition-06", "seed": 227, "task": "addition", "split": "calibration", "prompt": "What is the last digit of 29 + 17?\nAnswer: ", "answer": "6"}
+{"id": "calibration-227-addition-07", "seed": 227, "task": "addition", "split": "calibration", "prompt": "What is the last digit of 16 + 84?\nAnswer: ", "answer": "0"}
+{"id": "calibration-227-addition-08", "seed": 227, "task": "addition", "split": "calibration", "prompt": "What is the last digit of 66 + 33?\nAnswer: ", "answer": "9"}
+{"id": "calibration-227-addition-09", "seed": 227, "task": "addition", "split": "calibration", "prompt": "What is the last digit of 14 + 69?\nAnswer: ", "answer": "3"}
+{"id": "test-227-addition-00", "seed": 227, "task": "addition", "split": "test", "prompt": "What is the last digit of 60 + 50?\nAnswer: ", "answer": "0"}
+{"id": "test-227-addition-01", "seed": 227, "task": "addition", "split": "test", "prompt": "What is the last digit of 93 + 95?\nAnswer: ", "answer": "8"}
+{"id": "test-227-addition-02", "seed": 227, "task": "addition", "split": "test", "prompt": "What is the last digit of 49 + 95?\nAnswer: ", "answer": "4"}
+{"id": "test-227-addition-03", "seed": 227, "task": "addition", "split": "test", "prompt": "What is the last digit of 10 + 55?\nAnswer: ", "answer": "5"}
+{"id": "test-227-addition-04", "seed": 227, "task": "addition", "split": "test", "prompt": "What is the last digit of 91 + 90?\nAnswer: ", "answer": "1"}
+{"id": "test-227-addition-05", "seed": 227, "task": "addition", "split": "test", "prompt": "What is the last digit of 97 + 99?\nAnswer: ", "answer": "6"}
+{"id": "test-227-addition-06", "seed": 227, "task": "addition", "split": "test", "prompt": "What is the last digit of 10 + 29?\nAnswer: ", "answer": "9"}
+{"id": "test-227-addition-07", "seed": 227, "task": "addition", "split": "test", "prompt": "What is the last digit of 57 + 20?\nAnswer: ", "answer": "7"}
+{"id": "test-227-addition-08", "seed": 227, "task": "addition", "split": "test", "prompt": "What is the last digit of 38 + 16?\nAnswer: ", "answer": "4"}
+{"id": "test-227-addition-09", "seed": 227, "task": "addition", "split": "test", "prompt": "What is the last digit of 93 + 79?\nAnswer: ", "answer": "2"}
+{"id": "test-227-addition-10", "seed": 227, "task": "addition", "split": "test", "prompt": "What is the last digit of 77 + 78?\nAnswer: ", "answer": "5"}
+{"id": "test-227-addition-11", "seed": 227, "task": "addition", "split": "test", "prompt": "What is the last digit of 14 + 33?\nAnswer: ", "answer": "7"}
+{"id": "test-227-addition-12", "seed": 227, "task": "addition", "split": "test", "prompt": "What is the last digit of 73 + 71?\nAnswer: ", "answer": "4"}
+{"id": "test-227-addition-13", "seed": 227, "task": "addition", "split": "test", "prompt": "What is the last digit of 12 + 81?\nAnswer: ", "answer": "3"}
+{"id": "test-227-addition-14", "seed": 227, "task": "addition", "split": "test", "prompt": "What is the last digit of 45 + 77?\nAnswer: ", "answer": "2"}
+{"id": "test-227-addition-15", "seed": 227, "task": "addition", "split": "test", "prompt": "What is the last digit of 22 + 45?\nAnswer: ", "answer": "7"}
+{"id": "test-227-addition-16", "seed": 227, "task": "addition", "split": "test", "prompt": "What is the last digit of 74 + 36?\nAnswer: ", "answer": "0"}
+{"id": "test-227-addition-17", "seed": 227, "task": "addition", "split": "test", "prompt": "What is the last digit of 47 + 38?\nAnswer: ", "answer": "5"}
+{"id": "test-227-addition-18", "seed": 227, "task": "addition", "split": "test", "prompt": "What is the last digit of 59 + 11?\nAnswer: ", "answer": "0"}
+{"id": "test-227-addition-19", "seed": 227, "task": "addition", "split": "test", "prompt": "What is the last digit of 83 + 73?\nAnswer: ", "answer": "6"}
+{"id": "test-227-addition-20", "seed": 227, "task": "addition", "split": "test", "prompt": "What is the last digit of 90 + 93?\nAnswer: ", "answer": "3"}
+{"id": "test-227-addition-21", "seed": 227, "task": "addition", "split": "test", "prompt": "What is the last digit of 11 + 78?\nAnswer: ", "answer": "9"}
+{"id": "test-227-addition-22", "seed": 227, "task": "addition", "split": "test", "prompt": "What is the last digit of 42 + 17?\nAnswer: ", "answer": "9"}
+{"id": "test-227-addition-23", "seed": 227, "task": "addition", "split": "test", "prompt": "What is the last digit of 38 + 48?\nAnswer: ", "answer": "6"}
+{"id": "test-227-addition-24", "seed": 227, "task": "addition", "split": "test", "prompt": "What is the last digit of 94 + 37?\nAnswer: ", "answer": "1"}
+{"id": "test-227-addition-25", "seed": 227, "task": "addition", "split": "test", "prompt": "What is the last digit of 44 + 94?\nAnswer: ", "answer": "8"}
+{"id": "test-227-addition-26", "seed": 227, "task": "addition", "split": "test", "prompt": "What is the last digit of 25 + 48?\nAnswer: ", "answer": "3"}
+{"id": "test-227-addition-27", "seed": 227, "task": "addition", "split": "test", "prompt": "What is the last digit of 52 + 79?\nAnswer: ", "answer": "1"}
+{"id": "test-227-addition-28", "seed": 227, "task": "addition", "split": "test", "prompt": "What is the last digit of 59 + 89?\nAnswer: ", "answer": "8"}
+{"id": "test-227-addition-29", "seed": 227, "task": "addition", "split": "test", "prompt": "What is the last digit of 54 + 48?\nAnswer: ", "answer": "2"}
+{"id": "calibration-227-lookup-00", "seed": 227, "task": "lookup", "split": "calibration", "prompt": "oak=2, fir=6, cedar=5, holly=8, yew=7. What digit is assigned to oak?\nAnswer: ", "answer": "2"}
+{"id": "calibration-227-lookup-01", "seed": 227, "task": "lookup", "split": "calibration", "prompt": "yew=7, pine=2, cedar=6, fir=4, holly=0. What digit is assigned to holly?\nAnswer: ", "answer": "0"}
+{"id": "calibration-227-lookup-02", "seed": 227, "task": "lookup", "split": "calibration", "prompt": "willow=7, pine=4, plum=1, ash=0, fir=9. What digit is assigned to fir?\nAnswer: ", "answer": "9"}
+{"id": "calibration-227-lookup-03", "seed": 227, "task": "lookup", "split": "calibration", "prompt": "cedar=7, birch=2, elm=9, holly=8, pine=3. What digit is assigned to holly?\nAnswer: ", "answer": "8"}
+{"id": "calibration-227-lookup-04", "seed": 227, "task": "lookup", "split": "calibration", "prompt": "larch=3, cedar=4, plum=8, oak=7, holly=6. What digit is assigned to cedar?\nAnswer: ", "answer": "4"}
+{"id": "calibration-227-lookup-05", "seed": 227, "task": "lookup", "split": "calibration", "prompt": "yew=3, maple=1, cedar=6, pine=5, ash=7. What digit is assigned to cedar?\nAnswer: ", "answer": "6"}
+{"id": "calibration-227-lookup-06", "seed": 227, "task": "lookup", "split": "calibration", "prompt": "cedar=2, ash=7, birch=8, pine=3, yew=1. What digit is assigned to pine?\nAnswer: ", "answer": "3"}
+{"id": "calibration-227-lookup-07", "seed": 227, "task": "lookup", "split": "calibration", "prompt": "cedar=3, spruce=8, maple=5, pine=0, holly=7. What digit is assigned to maple?\nAnswer: ", "answer": "5"}
+{"id": "calibration-227-lookup-08", "seed": 227, "task": "lookup", "split": "calibration", "prompt": "oak=6, ash=3, larch=8, plum=1, maple=0. What digit is assigned to plum?\nAnswer: ", "answer": "1"}
+{"id": "calibration-227-lookup-09", "seed": 227, "task": "lookup", "split": "calibration", "prompt": "spruce=7, ash=4, holly=9, pine=2, willow=0. What digit is assigned to spruce?\nAnswer: ", "answer": "7"}
+{"id": "test-227-lookup-00", "seed": 227, "task": "lookup", "split": "test", "prompt": "fir=7, cedar=2, yew=1, holly=6, larch=8. What digit is assigned to yew?\nAnswer: ", "answer": "1"}
+{"id": "test-227-lookup-01", "seed": 227, "task": "lookup", "split": "test", "prompt": "larch=3, elm=5, holly=2, plum=8, oak=9. What digit is assigned to plum?\nAnswer: ", "answer": "8"}
+{"id": "test-227-lookup-02", "seed": 227, "task": "lookup", "split": "test", "prompt": "maple=0, birch=3, cedar=8, spruce=6, ash=4. What digit is assigned to maple?\nAnswer: ", "answer": "0"}
+{"id": "test-227-lookup-03", "seed": 227, "task": "lookup", "split": "test", "prompt": "plum=3, willow=4, oak=8, maple=9, spruce=7. What digit is assigned to willow?\nAnswer: ", "answer": "4"}
+{"id": "test-227-lookup-04", "seed": 227, "task": "lookup", "split": "test", "prompt": "larch=4, fir=2, holly=1, cedar=3, elm=6. What digit is assigned to elm?\nAnswer: ", "answer": "6"}
+{"id": "test-227-lookup-05", "seed": 227, "task": "lookup", "split": "test", "prompt": "holly=5, oak=2, willow=8, birch=3, pine=1. What digit is assigned to pine?\nAnswer: ", "answer": "1"}
+{"id": "test-227-lookup-06", "seed": 227, "task": "lookup", "split": "test", "prompt": "spruce=4, fir=5, ash=6, yew=8, plum=7. What digit is assigned to yew?\nAnswer: ", "answer": "8"}
+{"id": "test-227-lookup-07", "seed": 227, "task": "lookup", "split": "test", "prompt": "willow=8, elm=4, holly=7, larch=0, fir=5. What digit is assigned to fir?\nAnswer: ", "answer": "5"}
+{"id": "test-227-lookup-08", "seed": 227, "task": "lookup", "split": "test", "prompt": "elm=7, willow=6, pine=9, larch=1, maple=0. What digit is assigned to maple?\nAnswer: ", "answer": "0"}
+{"id": "test-227-lookup-09", "seed": 227, "task": "lookup", "split": "test", "prompt": "elm=4, pine=8, plum=1, yew=0, fir=6. What digit is assigned to yew?\nAnswer: ", "answer": "0"}
+{"id": "test-227-lookup-10", "seed": 227, "task": "lookup", "split": "test", "prompt": "willow=4, fir=3, pine=8, elm=1, ash=7. What digit is assigned to ash?\nAnswer: ", "answer": "7"}
+{"id": "test-227-lookup-11", "seed": 227, "task": "lookup", "split": "test", "prompt": "cedar=9, spruce=8, willow=2, birch=5, ash=1. What digit is assigned to willow?\nAnswer: ", "answer": "2"}
+{"id": "test-227-lookup-12", "seed": 227, "task": "lookup", "split": "test", "prompt": "larch=5, pine=2, birch=9, cedar=1, yew=7. What digit is assigned to larch?\nAnswer: ", "answer": "5"}
+{"id": "test-227-lookup-13", "seed": 227, "task": "lookup", "split": "test", "prompt": "spruce=5, maple=1, holly=6, oak=2, cedar=9. What digit is assigned to oak?\nAnswer: ", "answer": "2"}
+{"id": "test-227-lookup-14", "seed": 227, "task": "lookup", "split": "test", "prompt": "plum=8, willow=7, oak=6, elm=4, yew=1. What digit is assigned to oak?\nAnswer: ", "answer": "6"}
+{"id": "test-227-lookup-15", "seed": 227, "task": "lookup", "split": "test", "prompt": "larch=0, ash=3, spruce=8, birch=2, fir=5. What digit is assigned to ash?\nAnswer: ", "answer": "3"}
+{"id": "test-227-lookup-16", "seed": 227, "task": "lookup", "split": "test", "prompt": "holly=3, yew=1, ash=2, pine=8, maple=7. What digit is assigned to ash?\nAnswer: ", "answer": "2"}
+{"id": "test-227-lookup-17", "seed": 227, "task": "lookup", "split": "test", "prompt": "elm=7, willow=9, fir=6, maple=1, birch=3. What digit is assigned to willow?\nAnswer: ", "answer": "9"}
+{"id": "test-227-lookup-18", "seed": 227, "task": "lookup", "split": "test", "prompt": "holly=1, birch=6, fir=9, ash=5, spruce=7. What digit is assigned to ash?\nAnswer: ", "answer": "5"}
+{"id": "test-227-lookup-19", "seed": 227, "task": "lookup", "split": "test", "prompt": "maple=3, fir=0, plum=5, ash=1, yew=7. What digit is assigned to maple?\nAnswer: ", "answer": "3"}
+{"id": "test-227-lookup-20", "seed": 227, "task": "lookup", "split": "test", "prompt": "fir=1, larch=5, elm=6, willow=9, holly=0. What digit is assigned to elm?\nAnswer: ", "answer": "6"}
+{"id": "test-227-lookup-21", "seed": 227, "task": "lookup", "split": "test", "prompt": "holly=9, larch=2, birch=1, ash=7, yew=6. What digit is assigned to ash?\nAnswer: ", "answer": "7"}
+{"id": "test-227-lookup-22", "seed": 227, "task": "lookup", "split": "test", "prompt": "ash=7, elm=2, holly=8, oak=1, birch=3. What digit is assigned to ash?\nAnswer: ", "answer": "7"}
+{"id": "test-227-lookup-23", "seed": 227, "task": "lookup", "split": "test", "prompt": "pine=7, oak=9, larch=2, yew=1, plum=8. What digit is assigned to oak?\nAnswer: ", "answer": "9"}
+{"id": "test-227-lookup-24", "seed": 227, "task": "lookup", "split": "test", "prompt": "spruce=1, willow=0, holly=9, pine=6, yew=2. What digit is assigned to holly?\nAnswer: ", "answer": "9"}
+{"id": "test-227-lookup-25", "seed": 227, "task": "lookup", "split": "test", "prompt": "maple=1, ash=3, cedar=4, oak=9, birch=5. What digit is assigned to maple?\nAnswer: ", "answer": "1"}
+{"id": "test-227-lookup-26", "seed": 227, "task": "lookup", "split": "test", "prompt": "elm=5, holly=8, cedar=0, spruce=6, plum=2. What digit is assigned to holly?\nAnswer: ", "answer": "8"}
+{"id": "test-227-lookup-27", "seed": 227, "task": "lookup", "split": "test", "prompt": "yew=7, spruce=1, holly=6, cedar=4, larch=2. What digit is assigned to cedar?\nAnswer: ", "answer": "4"}
+{"id": "test-227-lookup-28", "seed": 227, "task": "lookup", "split": "test", "prompt": "oak=2, willow=4, yew=7, maple=1, larch=8. What digit is assigned to willow?\nAnswer: ", "answer": "4"}
+{"id": "test-227-lookup-29", "seed": 227, "task": "lookup", "split": "test", "prompt": "maple=4, elm=0, oak=7, ash=3, fir=2. What digit is assigned to ash?\nAnswer: ", "answer": "3"}
+{"id": "calibration-349-addition-00", "seed": 349, "task": "addition", "split": "calibration", "prompt": "What is the last digit of 45 + 52?\nAnswer: ", "answer": "7"}
+{"id": "calibration-349-addition-01", "seed": 349, "task": "addition", "split": "calibration", "prompt": "What is the last digit of 70 + 60?\nAnswer: ", "answer": "0"}
+{"id": "calibration-349-addition-02", "seed": 349, "task": "addition", "split": "calibration", "prompt": "What is the last digit of 11 + 51?\nAnswer: ", "answer": "2"}
+{"id": "calibration-349-addition-03", "seed": 349, "task": "addition", "split": "calibration", "prompt": "What is the last digit of 13 + 18?\nAnswer: ", "answer": "1"}
+{"id": "calibration-349-addition-04", "seed": 349, "task": "addition", "split": "calibration", "prompt": "What is the last digit of 45 + 34?\nAnswer: ", "answer": "9"}
+{"id": "calibration-349-addition-05", "seed": 349, "task": "addition", "split": "calibration", "prompt": "What is the last digit of 28 + 67?\nAnswer: ", "answer": "5"}
+{"id": "calibration-349-addition-06", "seed": 349, "task": "addition", "split": "calibration", "prompt": "What is the last digit of 47 + 77?\nAnswer: ", "answer": "4"}
+{"id": "calibration-349-addition-07", "seed": 349, "task": "addition", "split": "calibration", "prompt": "What is the last digit of 42 + 81?\nAnswer: ", "answer": "3"}
+{"id": "calibration-349-addition-08", "seed": 349, "task": "addition", "split": "calibration", "prompt": "What is the last digit of 41 + 95?\nAnswer: ", "answer": "6"}
+{"id": "calibration-349-addition-09", "seed": 349, "task": "addition", "split": "calibration", "prompt": "What is the last digit of 91 + 67?\nAnswer: ", "answer": "8"}
+{"id": "test-349-addition-00", "seed": 349, "task": "addition", "split": "test", "prompt": "What is the last digit of 12 + 62?\nAnswer: ", "answer": "4"}
+{"id": "test-349-addition-01", "seed": 349, "task": "addition", "split": "test", "prompt": "What is the last digit of 75 + 11?\nAnswer: ", "answer": "6"}
+{"id": "test-349-addition-02", "seed": 349, "task": "addition", "split": "test", "prompt": "What is the last digit of 42 + 32?\nAnswer: ", "answer": "4"}
+{"id": "test-349-addition-03", "seed": 349, "task": "addition", "split": "test", "prompt": "What is the last digit of 38 + 93?\nAnswer: ", "answer": "1"}
+{"id": "test-349-addition-04", "seed": 349, "task": "addition", "split": "test", "prompt": "What is the last digit of 37 + 50?\nAnswer: ", "answer": "7"}
+{"id": "test-349-addition-05", "seed": 349, "task": "addition", "split": "test", "prompt": "What is the last digit of 28 + 75?\nAnswer: ", "answer": "3"}
+{"id": "test-349-addition-06", "seed": 349, "task": "addition", "split": "test", "prompt": "What is the last digit of 66 + 42?\nAnswer: ", "answer": "8"}
+{"id": "test-349-addition-07", "seed": 349, "task": "addition", "split": "test", "prompt": "What is the last digit of 78 + 15?\nAnswer: ", "answer": "3"}
+{"id": "test-349-addition-08", "seed": 349, "task": "addition", "split": "test", "prompt": "What is the last digit of 51 + 60?\nAnswer: ", "answer": "1"}
+{"id": "test-349-addition-09", "seed": 349, "task": "addition", "split": "test", "prompt": "What is the last digit of 63 + 59?\nAnswer: ", "answer": "2"}
+{"id": "test-349-addition-10", "seed": 349, "task": "addition", "split": "test", "prompt": "What is the last digit of 74 + 25?\nAnswer: ", "answer": "9"}
+{"id": "test-349-addition-11", "seed": 349, "task": "addition", "split": "test", "prompt": "What is the last digit of 81 + 59?\nAnswer: ", "answer": "0"}
+{"id": "test-349-addition-12", "seed": 349, "task": "addition", "split": "test", "prompt": "What is the last digit of 30 + 28?\nAnswer: ", "answer": "8"}
+{"id": "test-349-addition-13", "seed": 349, "task": "addition", "split": "test", "prompt": "What is the last digit of 34 + 15?\nAnswer: ", "answer": "9"}
+{"id": "test-349-addition-14", "seed": 349, "task": "addition", "split": "test", "prompt": "What is the last digit of 93 + 42?\nAnswer: ", "answer": "5"}
+{"id": "test-349-addition-15", "seed": 349, "task": "addition", "split": "test", "prompt": "What is the last digit of 74 + 51?\nAnswer: ", "answer": "5"}
+{"id": "test-349-addition-16", "seed": 349, "task": "addition", "split": "test", "prompt": "What is the last digit of 33 + 73?\nAnswer: ", "answer": "6"}
+{"id": "test-349-addition-17", "seed": 349, "task": "addition", "split": "test", "prompt": "What is the last digit of 40 + 61?\nAnswer: ", "answer": "1"}
+{"id": "test-349-addition-18", "seed": 349, "task": "addition", "split": "test", "prompt": "What is the last digit of 83 + 69?\nAnswer: ", "answer": "2"}
+{"id": "test-349-addition-19", "seed": 349, "task": "addition", "split": "test", "prompt": "What is the last digit of 18 + 31?\nAnswer: ", "answer": "9"}
+{"id": "test-349-addition-20", "seed": 349, "task": "addition", "split": "test", "prompt": "What is the last digit of 44 + 23?\nAnswer: ", "answer": "7"}
+{"id": "test-349-addition-21", "seed": 349, "task": "addition", "split": "test", "prompt": "What is the last digit of 11 + 61?\nAnswer: ", "answer": "2"}
+{"id": "test-349-addition-22", "seed": 349, "task": "addition", "split": "test", "prompt": "What is the last digit of 16 + 52?\nAnswer: ", "answer": "8"}
+{"id": "test-349-addition-23", "seed": 349, "task": "addition", "split": "test", "prompt": "What is the last digit of 29 + 91?\nAnswer: ", "answer": "0"}
+{"id": "test-349-addition-24", "seed": 349, "task": "addition", "split": "test", "prompt": "What is the last digit of 33 + 11?\nAnswer: ", "answer": "4"}
+{"id": "test-349-addition-25", "seed": 349, "task": "addition", "split": "test", "prompt": "What is the last digit of 92 + 21?\nAnswer: ", "answer": "3"}
+{"id": "test-349-addition-26", "seed": 349, "task": "addition", "split": "test", "prompt": "What is the last digit of 48 + 27?\nAnswer: ", "answer": "5"}
+{"id": "test-349-addition-27", "seed": 349, "task": "addition", "split": "test", "prompt": "What is the last digit of 50 + 97?\nAnswer: ", "answer": "7"}
+{"id": "test-349-addition-28", "seed": 349, "task": "addition", "split": "test", "prompt": "What is the last digit of 90 + 76?\nAnswer: ", "answer": "6"}
+{"id": "test-349-addition-29", "seed": 349, "task": "addition", "split": "test", "prompt": "What is the last digit of 98 + 72?\nAnswer: ", "answer": "0"}
+{"id": "calibration-349-lookup-00", "seed": 349, "task": "lookup", "split": "calibration", "prompt": "maple=6, yew=5, cedar=4, oak=2, holly=3. What digit is assigned to maple?\nAnswer: ", "answer": "6"}
+{"id": "calibration-349-lookup-01", "seed": 349, "task": "lookup", "split": "calibration", "prompt": "larch=8, elm=5, cedar=0, pine=3, spruce=4. What digit is assigned to spruce?\nAnswer: ", "answer": "4"}
+{"id": "calibration-349-lookup-02", "seed": 349, "task": "lookup", "split": "calibration", "prompt": "larch=3, ash=7, willow=5, yew=4, cedar=9. What digit is assigned to cedar?\nAnswer: ", "answer": "9"}
+{"id": "calibration-349-lookup-03", "seed": 349, "task": "lookup", "split": "calibration", "prompt": "ash=4, spruce=7, yew=2, cedar=9, plum=6. What digit is assigned to spruce?\nAnswer: ", "answer": "7"}
+{"id": "calibration-349-lookup-04", "seed": 349, "task": "lookup", "split": "calibration", "prompt": "holly=5, ash=1, plum=8, yew=6, fir=2. What digit is assigned to holly?\nAnswer: ", "answer": "5"}
+{"id": "calibration-349-lookup-05", "seed": 349, "task": "lookup", "split": "calibration", "prompt": "fir=8, pine=9, oak=0, willow=4, yew=7. What digit is assigned to oak?\nAnswer: ", "answer": "0"}
+{"id": "calibration-349-lookup-06", "seed": 349, "task": "lookup", "split": "calibration", "prompt": "fir=4, spruce=9, maple=3, cedar=0, yew=6. What digit is assigned to maple?\nAnswer: ", "answer": "3"}
+{"id": "calibration-349-lookup-07", "seed": 349, "task": "lookup", "split": "calibration", "prompt": "plum=9, maple=2, fir=1, elm=6, cedar=5. What digit is assigned to maple?\nAnswer: ", "answer": "2"}
+{"id": "calibration-349-lookup-08", "seed": 349, "task": "lookup", "split": "calibration", "prompt": "willow=1, cedar=4, elm=5, pine=6, birch=8. What digit is assigned to willow?\nAnswer: ", "answer": "1"}
+{"id": "calibration-349-lookup-09", "seed": 349, "task": "lookup", "split": "calibration", "prompt": "spruce=9, plum=4, oak=2, elm=1, holly=8. What digit is assigned to holly?\nAnswer: ", "answer": "8"}
+{"id": "test-349-lookup-00", "seed": 349, "task": "lookup", "split": "test", "prompt": "yew=3, ash=0, maple=5, cedar=4, spruce=8. What digit is assigned to maple?\nAnswer: ", "answer": "5"}
+{"id": "test-349-lookup-01", "seed": 349, "task": "lookup", "split": "test", "prompt": "larch=2, willow=7, cedar=3, holly=9, pine=1. What digit is assigned to larch?\nAnswer: ", "answer": "2"}
+{"id": "test-349-lookup-02", "seed": 349, "task": "lookup", "split": "test", "prompt": "ash=6, pine=2, cedar=1, fir=5, yew=0. What digit is assigned to pine?\nAnswer: ", "answer": "2"}
+{"id": "test-349-lookup-03", "seed": 349, "task": "lookup", "split": "test", "prompt": "birch=3, spruce=1, willow=0, holly=5, elm=7. What digit is assigned to spruce?\nAnswer: ", "answer": "1"}
+{"id": "test-349-lookup-04", "seed": 349, "task": "lookup", "split": "test", "prompt": "spruce=8, elm=9, oak=6, holly=0, birch=1. What digit is assigned to holly?\nAnswer: ", "answer": "0"}
+{"id": "test-349-lookup-05", "seed": 349, "task": "lookup", "split": "test", "prompt": "plum=3, holly=5, spruce=6, birch=2, elm=1. What digit is assigned to elm?\nAnswer: ", "answer": "1"}
+{"id": "test-349-lookup-06", "seed": 349, "task": "lookup", "split": "test", "prompt": "spruce=4, oak=0, holly=1, elm=3, larch=7. What digit is assigned to oak?\nAnswer: ", "answer": "0"}
+{"id": "test-349-lookup-07", "seed": 349, "task": "lookup", "split": "test", "prompt": "plum=4, spruce=0, birch=6, elm=7, larch=5. What digit is assigned to larch?\nAnswer: ", "answer": "5"}
+{"id": "test-349-lookup-08", "seed": 349, "task": "lookup", "split": "test", "prompt": "maple=8, oak=0, elm=3, yew=9, spruce=7. What digit is assigned to maple?\nAnswer: ", "answer": "8"}
+{"id": "test-349-lookup-09", "seed": 349, "task": "lookup", "split": "test", "prompt": "fir=5, cedar=9, birch=3, yew=0, ash=4. What digit is assigned to cedar?\nAnswer: ", "answer": "9"}
+{"id": "test-349-lookup-10", "seed": 349, "task": "lookup", "split": "test", "prompt": "cedar=6, holly=4, plum=5, spruce=0, oak=8. What digit is assigned to spruce?\nAnswer: ", "answer": "0"}
+{"id": "test-349-lookup-11", "seed": 349, "task": "lookup", "split": "test", "prompt": "yew=9, elm=7, maple=2, pine=4, cedar=3. What digit is assigned to cedar?\nAnswer: ", "answer": "3"}
+{"id": "test-349-lookup-12", "seed": 349, "task": "lookup", "split": "test", "prompt": "willow=6, elm=5, larch=3, fir=1, plum=4. What digit is assigned to elm?\nAnswer: ", "answer": "5"}
+{"id": "test-349-lookup-13", "seed": 349, "task": "lookup", "split": "test", "prompt": "holly=9, plum=3, willow=2, yew=6, ash=7. What digit is assigned to willow?\nAnswer: ", "answer": "2"}
+{"id": "test-349-lookup-14", "seed": 349, "task": "lookup", "split": "test", "prompt": "larch=2, elm=7, maple=1, birch=4, yew=5. What digit is assigned to birch?\nAnswer: ", "answer": "4"}
+{"id": "test-349-lookup-15", "seed": 349, "task": "lookup", "split": "test", "prompt": "willow=9, holly=3, cedar=0, spruce=4, pine=2. What digit is assigned to spruce?\nAnswer: ", "answer": "4"}
+{"id": "test-349-lookup-16", "seed": 349, "task": "lookup", "split": "test", "prompt": "oak=7, spruce=6, fir=1, pine=4, cedar=0. What digit is assigned to spruce?\nAnswer: ", "answer": "6"}
+{"id": "test-349-lookup-17", "seed": 349, "task": "lookup", "split": "test", "prompt": "holly=6, elm=1, yew=3, fir=2, oak=9. What digit is assigned to oak?\nAnswer: ", "answer": "9"}
+{"id": "test-349-lookup-18", "seed": 349, "task": "lookup", "split": "test", "prompt": "pine=6, ash=7, spruce=8, holly=5, cedar=9. What digit is assigned to spruce?\nAnswer: ", "answer": "8"}
+{"id": "test-349-lookup-19", "seed": 349, "task": "lookup", "split": "test", "prompt": "ash=2, spruce=4, maple=7, elm=6, yew=1. What digit is assigned to spruce?\nAnswer: ", "answer": "4"}
+{"id": "test-349-lookup-20", "seed": 349, "task": "lookup", "split": "test", "prompt": "willow=9, birch=0, oak=8, larch=3, pine=7. What digit is assigned to larch?\nAnswer: ", "answer": "3"}
+{"id": "test-349-lookup-21", "seed": 349, "task": "lookup", "split": "test", "prompt": "oak=3, yew=9, plum=5, holly=8, pine=7. What digit is assigned to pine?\nAnswer: ", "answer": "7"}
+{"id": "test-349-lookup-22", "seed": 349, "task": "lookup", "split": "test", "prompt": "fir=2, plum=7, maple=1, ash=9, cedar=4. What digit is assigned to ash?\nAnswer: ", "answer": "9"}
+{"id": "test-349-lookup-23", "seed": 349, "task": "lookup", "split": "test", "prompt": "fir=1, ash=6, yew=7, spruce=9, pine=8. What digit is assigned to yew?\nAnswer: ", "answer": "7"}
+{"id": "test-349-lookup-24", "seed": 349, "task": "lookup", "split": "test", "prompt": "cedar=9, spruce=1, holly=6, oak=5, willow=8. What digit is assigned to holly?\nAnswer: ", "answer": "6"}
+{"id": "test-349-lookup-25", "seed": 349, "task": "lookup", "split": "test", "prompt": "ash=4, willow=8, birch=1, oak=3, fir=7. What digit is assigned to willow?\nAnswer: ", "answer": "8"}
+{"id": "test-349-lookup-26", "seed": 349, "task": "lookup", "split": "test", "prompt": "cedar=7, fir=3, ash=0, spruce=1, holly=6. What digit is assigned to spruce?\nAnswer: ", "answer": "1"}
+{"id": "test-349-lookup-27", "seed": 349, "task": "lookup", "split": "test", "prompt": "ash=9, yew=2, birch=8, larch=4, elm=3. What digit is assigned to elm?\nAnswer: ", "answer": "3"}
+{"id": "test-349-lookup-28", "seed": 349, "task": "lookup", "split": "test", "prompt": "birch=7, larch=2, spruce=6, maple=8, cedar=9. What digit is assigned to birch?\nAnswer: ", "answer": "7"}
+{"id": "test-349-lookup-29", "seed": 349, "task": "lookup", "split": "test", "prompt": "holly=7, cedar=2, fir=6, elm=4, birch=8. What digit is assigned to fir?\nAnswer: ", "answer": "6"}
+{"id": "calibration-461-addition-00", "seed": 461, "task": "addition", "split": "calibration", "prompt": "What is the last digit of 72 + 23?\nAnswer: ", "answer": "5"}
+{"id": "calibration-461-addition-01", "seed": 461, "task": "addition", "split": "calibration", "prompt": "What is the last digit of 43 + 48?\nAnswer: ", "answer": "1"}
+{"id": "calibration-461-addition-02", "seed": 461, "task": "addition", "split": "calibration", "prompt": "What is the last digit of 71 + 12?\nAnswer: ", "answer": "3"}
+{"id": "calibration-461-addition-03", "seed": 461, "task": "addition", "split": "calibration", "prompt": "What is the last digit of 22 + 86?\nAnswer: ", "answer": "8"}
+{"id": "calibration-461-addition-04", "seed": 461, "task": "addition", "split": "calibration", "prompt": "What is the last digit of 18 + 78?\nAnswer: ", "answer": "6"}
+{"id": "calibration-461-addition-05", "seed": 461, "task": "addition", "split": "calibration", "prompt": "What is the last digit of 13 + 37?\nAnswer: ", "answer": "0"}
+{"id": "calibration-461-addition-06", "seed": 461, "task": "addition", "split": "calibration", "prompt": "What is the last digit of 94 + 80?\nAnswer: ", "answer": "4"}
+{"id": "calibration-461-addition-07", "seed": 461, "task": "addition", "split": "calibration", "prompt": "What is the last digit of 43 + 56?\nAnswer: ", "answer": "9"}
+{"id": "calibration-461-addition-08", "seed": 461, "task": "addition", "split": "calibration", "prompt": "What is the last digit of 28 + 59?\nAnswer: ", "answer": "7"}
+{"id": "calibration-461-addition-09", "seed": 461, "task": "addition", "split": "calibration", "prompt": "What is the last digit of 31 + 41?\nAnswer: ", "answer": "2"}
+{"id": "test-461-addition-00", "seed": 461, "task": "addition", "split": "test", "prompt": "What is the last digit of 44 + 40?\nAnswer: ", "answer": "4"}
+{"id": "test-461-addition-01", "seed": 461, "task": "addition", "split": "test", "prompt": "What is the last digit of 60 + 34?\nAnswer: ", "answer": "4"}
+{"id": "test-461-addition-02", "seed": 461, "task": "addition", "split": "test", "prompt": "What is the last digit of 42 + 67?\nAnswer: ", "answer": "9"}
+{"id": "test-461-addition-03", "seed": 461, "task": "addition", "split": "test", "prompt": "What is the last digit of 14 + 47?\nAnswer: ", "answer": "1"}
+{"id": "test-461-addition-04", "seed": 461, "task": "addition", "split": "test", "prompt": "What is the last digit of 48 + 97?\nAnswer: ", "answer": "5"}
+{"id": "test-461-addition-05", "seed": 461, "task": "addition", "split": "test", "prompt": "What is the last digit of 72 + 47?\nAnswer: ", "answer": "9"}
+{"id": "test-461-addition-06", "seed": 461, "task": "addition", "split": "test", "prompt": "What is the last digit of 33 + 75?\nAnswer: ", "answer": "8"}
+{"id": "test-461-addition-07", "seed": 461, "task": "addition", "split": "test", "prompt": "What is the last digit of 41 + 43?\nAnswer: ", "answer": "4"}
+{"id": "test-461-addition-08", "seed": 461, "task": "addition", "split": "test", "prompt": "What is the last digit of 71 + 34?\nAnswer: ", "answer": "5"}
+{"id": "test-461-addition-09", "seed": 461, "task": "addition", "split": "test", "prompt": "What is the last digit of 14 + 43?\nAnswer: ", "answer": "7"}
+{"id": "test-461-addition-10", "seed": 461, "task": "addition", "split": "test", "prompt": "What is the last digit of 49 + 78?\nAnswer: ", "answer": "7"}
+{"id": "test-461-addition-11", "seed": 461, "task": "addition", "split": "test", "prompt": "What is the last digit of 22 + 61?\nAnswer: ", "answer": "3"}
+{"id": "test-461-addition-12", "seed": 461, "task": "addition", "split": "test", "prompt": "What is the last digit of 93 + 44?\nAnswer: ", "answer": "7"}
+{"id": "test-461-addition-13", "seed": 461, "task": "addition", "split": "test", "prompt": "What is the last digit of 85 + 28?\nAnswer: ", "answer": "3"}
+{"id": "test-461-addition-14", "seed": 461, "task": "addition", "split": "test", "prompt": "What is the last digit of 90 + 60?\nAnswer: ", "answer": "0"}
+{"id": "test-461-addition-15", "seed": 461, "task": "addition", "split": "test", "prompt": "What is the last digit of 63 + 55?\nAnswer: ", "answer": "8"}
+{"id": "test-461-addition-16", "seed": 461, "task": "addition", "split": "test", "prompt": "What is the last digit of 63 + 19?\nAnswer: ", "answer": "2"}
+{"id": "test-461-addition-17", "seed": 461, "task": "addition", "split": "test", "prompt": "What is the last digit of 93 + 88?\nAnswer: ", "answer": "1"}
+{"id": "test-461-addition-18", "seed": 461, "task": "addition", "split": "test", "prompt": "What is the last digit of 12 + 94?\nAnswer: ", "answer": "6"}
+{"id": "test-461-addition-19", "seed": 461, "task": "addition", "split": "test", "prompt": "What is the last digit of 22 + 64?\nAnswer: ", "answer": "6"}
+{"id": "test-461-addition-20", "seed": 461, "task": "addition", "split": "test", "prompt": "What is the last digit of 47 + 19?\nAnswer: ", "answer": "6"}
+{"id": "test-461-addition-21", "seed": 461, "task": "addition", "split": "test", "prompt": "What is the last digit of 80 + 22?\nAnswer: ", "answer": "2"}
+{"id": "test-461-addition-22", "seed": 461, "task": "addition", "split": "test", "prompt": "What is the last digit of 90 + 23?\nAnswer: ", "answer": "3"}
+{"id": "test-461-addition-23", "seed": 461, "task": "addition", "split": "test", "prompt": "What is the last digit of 92 + 58?\nAnswer: ", "answer": "0"}
+{"id": "test-461-addition-24", "seed": 461, "task": "addition", "split": "test", "prompt": "What is the last digit of 68 + 21?\nAnswer: ", "answer": "9"}
+{"id": "test-461-addition-25", "seed": 461, "task": "addition", "split": "test", "prompt": "What is the last digit of 27 + 78?\nAnswer: ", "answer": "5"}
+{"id": "test-461-addition-26", "seed": 461, "task": "addition", "split": "test", "prompt": "What is the last digit of 91 + 41?\nAnswer: ", "answer": "2"}
+{"id": "test-461-addition-27", "seed": 461, "task": "addition", "split": "test", "prompt": "What is the last digit of 54 + 34?\nAnswer: ", "answer": "8"}
+{"id": "test-461-addition-28", "seed": 461, "task": "addition", "split": "test", "prompt": "What is the last digit of 23 + 38?\nAnswer: ", "answer": "1"}
+{"id": "test-461-addition-29", "seed": 461, "task": "addition", "split": "test", "prompt": "What is the last digit of 91 + 39?\nAnswer: ", "answer": "0"}
+{"id": "calibration-461-lookup-00", "seed": 461, "task": "lookup", "split": "calibration", "prompt": "birch=5, plum=3, ash=7, fir=8, oak=9. What digit is assigned to ash?\nAnswer: ", "answer": "7"}
+{"id": "calibration-461-lookup-01", "seed": 461, "task": "lookup", "split": "calibration", "prompt": "yew=5, maple=7, plum=8, larch=0, holly=6. What digit is assigned to larch?\nAnswer: ", "answer": "0"}
+{"id": "calibration-461-lookup-02", "seed": 461, "task": "lookup", "split": "calibration", "prompt": "elm=7, holly=2, ash=6, plum=9, willow=4. What digit is assigned to ash?\nAnswer: ", "answer": "6"}
+{"id": "calibration-461-lookup-03", "seed": 461, "task": "lookup", "split": "calibration", "prompt": "elm=0, willow=8, spruce=9, fir=1, holly=2. What digit is assigned to willow?\nAnswer: ", "answer": "8"}
+{"id": "calibration-461-lookup-04", "seed": 461, "task": "lookup", "split": "calibration", "prompt": "fir=5, elm=3, holly=6, ash=8, oak=1. What digit is assigned to elm?\nAnswer: ", "answer": "3"}
+{"id": "calibration-461-lookup-05", "seed": 461, "task": "lookup", "split": "calibration", "prompt": "fir=9, cedar=4, maple=7, yew=0, plum=1. What digit is assigned to plum?\nAnswer: ", "answer": "1"}
+{"id": "calibration-461-lookup-06", "seed": 461, "task": "lookup", "split": "calibration", "prompt": "elm=6, holly=9, oak=5, willow=1, cedar=4. What digit is assigned to oak?\nAnswer: ", "answer": "5"}
+{"id": "calibration-461-lookup-07", "seed": 461, "task": "lookup", "split": "calibration", "prompt": "willow=4, fir=6, cedar=1, holly=5, oak=8. What digit is assigned to willow?\nAnswer: ", "answer": "4"}
+{"id": "calibration-461-lookup-08", "seed": 461, "task": "lookup", "split": "calibration", "prompt": "pine=3, willow=7, holly=5, larch=4, spruce=2. What digit is assigned to spruce?\nAnswer: ", "answer": "2"}
+{"id": "calibration-461-lookup-09", "seed": 461, "task": "lookup", "split": "calibration", "prompt": "larch=4, maple=2, birch=3, willow=5, spruce=9. What digit is assigned to spruce?\nAnswer: ", "answer": "9"}
+{"id": "test-461-lookup-00", "seed": 461, "task": "lookup", "split": "test", "prompt": "ash=3, plum=1, willow=8, fir=2, larch=6. What digit is assigned to larch?\nAnswer: ", "answer": "6"}
+{"id": "test-461-lookup-01", "seed": 461, "task": "lookup", "split": "test", "prompt": "ash=6, spruce=3, pine=0, birch=8, elm=5. What digit is assigned to elm?\nAnswer: ", "answer": "5"}
+{"id": "test-461-lookup-02", "seed": 461, "task": "lookup", "split": "test", "prompt": "larch=9, birch=8, spruce=5, elm=4, cedar=1. What digit is assigned to elm?\nAnswer: ", "answer": "4"}
+{"id": "test-461-lookup-03", "seed": 461, "task": "lookup", "split": "test", "prompt": "larch=0, yew=8, cedar=4, birch=7, oak=6. What digit is assigned to oak?\nAnswer: ", "answer": "6"}
+{"id": "test-461-lookup-04", "seed": 461, "task": "lookup", "split": "test", "prompt": "larch=8, willow=4, plum=7, maple=9, oak=5. What digit is assigned to larch?\nAnswer: ", "answer": "8"}
+{"id": "test-461-lookup-05", "seed": 461, "task": "lookup", "split": "test", "prompt": "yew=7, oak=1, willow=4, maple=0, holly=8. What digit is assigned to oak?\nAnswer: ", "answer": "1"}
+{"id": "test-461-lookup-06", "seed": 461, "task": "lookup", "split": "test", "prompt": "yew=7, pine=9, ash=5, cedar=3, willow=2. What digit is assigned to ash?\nAnswer: ", "answer": "5"}
+{"id": "test-461-lookup-07", "seed": 461, "task": "lookup", "split": "test", "prompt": "maple=7, yew=2, birch=3, cedar=8, willow=0. What digit is assigned to maple?\nAnswer: ", "answer": "7"}
+{"id": "test-461-lookup-08", "seed": 461, "task": "lookup", "split": "test", "prompt": "larch=0, cedar=1, ash=7, oak=2, maple=3. What digit is assigned to larch?\nAnswer: ", "answer": "0"}
+{"id": "test-461-lookup-09", "seed": 461, "task": "lookup", "split": "test", "prompt": "maple=6, pine=2, larch=4, plum=9, fir=7. What digit is assigned to plum?\nAnswer: ", "answer": "9"}
+{"id": "test-461-lookup-10", "seed": 461, "task": "lookup", "split": "test", "prompt": "yew=3, spruce=2, plum=0, birch=9, fir=7. What digit is assigned to yew?\nAnswer: ", "answer": "3"}
+{"id": "test-461-lookup-11", "seed": 461, "task": "lookup", "split": "test", "prompt": "cedar=5, fir=4, ash=0, maple=7, holly=9. What digit is assigned to ash?\nAnswer: ", "answer": "0"}
+{"id": "test-461-lookup-12", "seed": 461, "task": "lookup", "split": "test", "prompt": "pine=4, cedar=3, fir=0, plum=5, birch=8. What digit is assigned to pine?\nAnswer: ", "answer": "4"}
+{"id": "test-461-lookup-13", "seed": 461, "task": "lookup", "split": "test", "prompt": "willow=1, plum=8, spruce=6, holly=5, yew=7. What digit is assigned to plum?\nAnswer: ", "answer": "8"}
+{"id": "test-461-lookup-14", "seed": 461, "task": "lookup", "split": "test", "prompt": "oak=8, elm=2, larch=7, spruce=1, pine=4. What digit is assigned to larch?\nAnswer: ", "answer": "7"}
+{"id": "test-461-lookup-15", "seed": 461, "task": "lookup", "split": "test", "prompt": "spruce=1, yew=4, fir=9, larch=6, maple=5. What digit is assigned to larch?\nAnswer: ", "answer": "6"}
+{"id": "test-461-lookup-16", "seed": 461, "task": "lookup", "split": "test", "prompt": "cedar=3, holly=1, elm=7, larch=6, birch=8. What digit is assigned to cedar?\nAnswer: ", "answer": "3"}
+{"id": "test-461-lookup-17", "seed": 461, "task": "lookup", "split": "test", "prompt": "pine=3, plum=8, fir=1, maple=9, oak=4. What digit is assigned to pine?\nAnswer: ", "answer": "3"}
+{"id": "test-461-lookup-18", "seed": 461, "task": "lookup", "split": "test", "prompt": "oak=9, birch=0, holly=4, fir=2, plum=1. What digit is assigned to fir?\nAnswer: ", "answer": "2"}
+{"id": "test-461-lookup-19", "seed": 461, "task": "lookup", "split": "test", "prompt": "spruce=6, cedar=7, oak=3, fir=5, elm=9. What digit is assigned to elm?\nAnswer: ", "answer": "9"}
+{"id": "test-461-lookup-20", "seed": 461, "task": "lookup", "split": "test", "prompt": "larch=7, oak=3, pine=1, fir=6, cedar=5. What digit is assigned to pine?\nAnswer: ", "answer": "1"}
+{"id": "test-461-lookup-21", "seed": 461, "task": "lookup", "split": "test", "prompt": "spruce=0, pine=4, willow=5, larch=3, oak=2. What digit is assigned to spruce?\nAnswer: ", "answer": "0"}
+{"id": "test-461-lookup-22", "seed": 461, "task": "lookup", "split": "test", "prompt": "willow=3, larch=4, ash=6, holly=1, elm=2. What digit is assigned to elm?\nAnswer: ", "answer": "2"}
+{"id": "test-461-lookup-23", "seed": 461, "task": "lookup", "split": "test", "prompt": "holly=5, plum=2, pine=6, birch=9, ash=0. What digit is assigned to holly?\nAnswer: ", "answer": "5"}
+{"id": "test-461-lookup-24", "seed": 461, "task": "lookup", "split": "test", "prompt": "larch=3, spruce=8, fir=4, cedar=2, maple=9. What digit is assigned to fir?\nAnswer: ", "answer": "4"}
+{"id": "test-461-lookup-25", "seed": 461, "task": "lookup", "split": "test", "prompt": "maple=8, cedar=5, ash=9, birch=4, plum=2. What digit is assigned to maple?\nAnswer: ", "answer": "8"}
+{"id": "test-461-lookup-26", "seed": 461, "task": "lookup", "split": "test", "prompt": "birch=1, fir=7, elm=3, holly=4, cedar=9. What digit is assigned to fir?\nAnswer: ", "answer": "7"}
+{"id": "test-461-lookup-27", "seed": 461, "task": "lookup", "split": "test", "prompt": "elm=9, maple=2, cedar=4, spruce=3, yew=6. What digit is assigned to maple?\nAnswer: ", "answer": "2"}
+{"id": "test-461-lookup-28", "seed": 461, "task": "lookup", "split": "test", "prompt": "fir=0, willow=1, elm=3, spruce=7, larch=4. What digit is assigned to willow?\nAnswer: ", "answer": "1"}
+{"id": "test-461-lookup-29", "seed": 461, "task": "lookup", "split": "test", "prompt": "spruce=7, larch=2, pine=9, maple=5, willow=6. What digit is assigned to pine?\nAnswer: ", "answer": "9"}

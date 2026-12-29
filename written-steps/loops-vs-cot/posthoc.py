@@ -2,8 +2,9 @@
 
 Values are confined to 0..9, so the prompt's operations alone narrow down most targets (after '+7' the result is
 7, 8 or 9). The baseline is the same logistic-regression probe fitted on one-hot prompt features instead of a
-hidden state: the start value, each operation counted from the end (sign x digit) and k. A hidden-state probe
-that beats it reads something the prompt's surface does not give linearly.
+hidden state: the start value, each operation counted from the end (sign x digit) and k. It uses the same weight
+penalty as the hidden-state probes, which holds this small feature set down, so it is not the best that the prompt
+alone allows. See Limits in README.md.
 Writes surface_baseline.json and probe_by_k.json.
 """
 import json
@@ -13,9 +14,6 @@ import torch
 
 HERE = Path(__file__).resolve().parent
 CFG = json.loads((HERE / "config.json").read_text())
-src = (HERE / "analyze.py").read_text()
-ns = {"torch": torch}
-exec(src[src.index("def probe("):src.index("t3 = {}")], ns)  # same probe as analyze.py
 
 
 def fit_predict(xtr, ytr, xte, wd=1e-3):

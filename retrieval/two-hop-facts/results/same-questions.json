@@ -1,0 +1,130 @@
+{
+ "huginn 4->32": {
+  "questions": 6,
+  "correct_low": 5,
+  "correct_trained": 5,
+  "gained": 0,
+  "lost": 0,
+  "p": 1.0
+ },
+ "huginn 8->32": {
+  "questions": 31,
+  "correct_low": 17,
+  "correct_trained": 17,
+  "gained": 2,
+  "lost": 2,
+  "p": 1.0
+ },
+ "huginn 16->32": {
+  "questions": 55,
+  "correct_low": 29,
+  "correct_trained": 29,
+  "gained": 1,
+  "lost": 1,
+  "p": 1.0
+ },
+ "llama32 1->32": {
+  "questions": 15,
+  "correct_low": 9,
+  "correct_trained": 12,
+  "gained": 5,
+  "lost": 2,
+  "p": 0.453125
+ },
+ "llama32 2->32": {
+  "questions": 25,
+  "correct_low": 15,
+  "correct_trained": 19,
+  "gained": 5,
+  "lost": 1,
+  "p": 0.21875
+ },
+ "llama32 4->32": {
+  "questions": 31,
+  "correct_low": 23,
+  "correct_trained": 24,
+  "gained": 1,
+  "lost": 0,
+  "p": 1.0
+ },
+ "llama32 8->32": {
+  "questions": 31,
+  "correct_low": 24,
+  "correct_trained": 24,
+  "gained": 0,
+  "lost": 0,
+  "p": 1.0
+ },
+ "llama32 16->32": {
+  "questions": 31,
+  "correct_low": 24,
+  "correct_trained": 24,
+  "gained": 0,
+  "lost": 0,
+  "p": 1.0
+ },
+ "llama4 1->4": {
+  "questions": 23,
+  "correct_low": 14,
+  "correct_trained": 15,
+  "gained": 1,
+  "lost": 0,
+  "p": 1.0
+ },
+ "llama4 2->4": {
+  "questions": 29,
+  "correct_low": 17,
+  "correct_trained": 16,
+  "gained": 0,
+  "lost": 1,
+  "p": 1.0
+ },
+ "ouro14 1->4": {
+  "questions": 17,
+  "correct_low": 9,
+  "correct_trained": 15,
+  "gained": 6,
+  "lost": 0,
+  "p": 0.03125
+ },
+ "ouro14 2->4": {
+  "questions": 75,
+  "correct_low": 57,
+  "correct_trained": 56,
+  "gained": 8,
+  "lost": 9,
+  "p": 1.0
+ },
+ "ouro14 3->4": {
+  "questions": 117,
+  "correct_low": 85,
+  "correct_trained": 83,
+  "gained": 7,
+  "lost": 9,
+  "p": 0.803619384765625
+ },
+ "ouro26 1->4": {
+  "questions": 12,
+  "correct_low": 1,
+  "correct_trained": 11,
+  "gained": 10,
+  "lost": 0,
+  "p": 0.001953125
+ },
+ "ouro26 2->4": {
+  "questions": 76,
+  "correct_low": 49,
+  "correct_trained": 68,
+  "gained": 19,
+  "lost": 0,
+  "p": 3.814697265625e-06
+ },
+ "ouro26 3->4": {
+  "questions": 155,
+  "correct_low": 104,
+  "correct_trained": 117,
+  "gained": 15,
+  "lost": 2,
+  "p": 0.002349853515625
+ }
+}

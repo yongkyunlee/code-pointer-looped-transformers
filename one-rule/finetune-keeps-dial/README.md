@@ -29,6 +29,6 @@ python audit.py finetune-keeps-dial-results.zip "$replay/summary.json"
 cmp summary.json "$replay/summary.json"
 ```
 
-To rerun on a Mac, start from a fresh copy of the folder and the checkpoints in the local Hugging Face cache, then run `python data.py`, `python -u run.py`, `python verify_adapters.py` and `python audit.py . summary.json`. `run.py` records the preregistration's Git commit. `verify_adapters.py` needs the `adapters/` folder, which is not included.
+To rerun on a Mac, start from a fresh copy of the folder and the checkpoints in the local Hugging Face cache, then run `python data.py`, `python -u run.py`, `python verify_adapters.py` and `python audit.py . summary.json`. `run.py` records the preregistration's Git commit and reads a marker file from the original Mac, `~/.venvs/loop-mac/READY`. `verify_adapters.py` needs the `adapters/` folder, which is not included.
 
 Not included: the nine LoRA adapters in `adapters/` (13 to 15 MB each, LoRA weights).

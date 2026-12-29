@@ -1,4 +1,4 @@
-"""Verify M7 inputs and copy the archive-pinned data and model definitions."""
+"""Verify the inputs and copy the archive-pinned data and model definitions."""
 import argparse
 import hashlib
 import json

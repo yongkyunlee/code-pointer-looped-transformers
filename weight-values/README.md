@@ -31,7 +31,7 @@ The predictions were written in [PREREGISTRATION.md](PREREGISTRATION.md) before 
 
 - `results/raw.json`, per-matrix measures for every checkpoint
 - `results/summary.json`, the prediction summaries
-- `results/weight-values.png`, figure 06 in the post
+- `results/weight-values.png`, the change relative to the 4-loop checkpoint. The post's figure 05 plots the distances themselves and is drawn by [primer_figures.py](../figures/post-figures/primer_figures.py)
 
 ## Run
 

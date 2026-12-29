@@ -43,6 +43,10 @@ Ouro-2.6B on the 167 eligible TwoHopFact thf3 questions, by loop count.
 
 Parentheses give the number of questions with both facts recalled. Most of the gain from 1 loop to 4 is recall. Once both facts are recalled, the two-hop answer rate moves from 64% at 2 loops to 73% at 4. From 2 loops to 4, that rate changed by under 10 points in each of the four tests with enough items.
 
+These rates compare different questions, because more questions have both facts recalled at 4 loops than at 2. On the same questions the two Ouro sizes differ. Ouro-2.6B recalled both facts at 2 and at 4 loops on 76 questions, and its two-hop accuracy on them rose from 49 to 68 correct (64.5% to 89.5%, 19 gained and 0 lost). Ouro-1.4B went from 57 to 56 correct on 75 questions (8 gained, 9 lost). [same_questions.py](same_questions.py), written after both runs, makes these counts from the thf3 rows.
+
+The changes below use the rates on different questions.
+
 | Model | Dataset | Change from 2 to 4 loops (95% interval) |
 |---|---|---|
 | Ouro-1.4B | TwoHopFact thf3 | −7.2 (−17.8 to 3.5) |
@@ -58,16 +62,25 @@ The files behind these numbers are below.
 
 - `results/results-thf3.json`, from `analyze.py` on the thf3 run. TwoHopFact eligibility, accuracy by loop count, H1 and H3. Ouro-2.6B's two-hop accuracy is `ouro26.twohopfact.by_depth.*.two_eligible`
 - `results/results.json`, from `analyze.py` on the first run. Compositional Celebrities, PopQA terciles (`*.popqa`) and the bare-prompt TwoHopFact numbers
+- `results/two-hop-facts-results-thf3.zip`, the thf3 run as Kaggle packed it: every prompt's result by loop count, logs and the sources that ran
+- `results/same-questions.json`, from `same_questions.py` on that archive. Two-hop answers correct at a lower loop count and at the trained one, on the questions with both facts recalled at both
 - `results/diagnostics.json`, from `diagnose.py` on both runs. `both_on_eligible` is the share of eligible questions with both facts recalled, `conditional` is the two-hop rate given both facts, `n_both` its count and `conditional_changes` the changes with bootstrap intervals. Keys starting with `two-hop-raw-thf3/` are the rerun and keys starting with `two-hop-raw/` are the first run
 
 ## Run
 
-The analysis needs NumPy and does not download a model. It reads the per-prompt files the Kaggle runs wrote, unpacked into `raw/two-hop-raw/` (first run) and `raw/two-hop-raw-thf3/` (rerun). Those archives are not in this repository, so the commands below reproduce `results/` only when you rerun inference.
+The analysis needs NumPy and does not download a model. It reads the per-prompt files the Kaggle runs wrote. The rerun's files are in this folder.
+
+```sh
+unzip results/two-hop-facts-results-thf3.zip 'two-hop-raw-thf3/*' -d raw
+python same_questions.py                                         # writes results/same-questions.json
+python analyze.py raw/two-hop-raw-thf3 results/results-thf3.json
+```
+
+The first run's archive is not included, so these two need a new run of `cell.py`, unpacked into `raw/two-hop-raw/`. Without it, `diagnose.py` drops the first run's entries from `results/diagnostics.json`.
 
 ```sh
 python analyze.py raw/two-hop-raw results/results.json
-python analyze.py raw/two-hop-raw-thf3 results/results-thf3.json
-python diagnose.py raw/two-hop-raw-thf3 raw/two-hop-raw    # writes results/diagnostics.json
+python diagnose.py raw/two-hop-raw-thf3 raw/two-hop-raw          # writes results/diagnostics.json
 ```
 
 The item panel is rebuilt from the pinned dataset files with
@@ -90,4 +103,4 @@ Inference ran inside Kaggle notebooks with two T4 GPUs. [cell-thf3.py](cell-thf3
 
 ## Limits
 
-The diagnostic was designed after both runs. Its rates compare different questions at different loop counts, because the set of questions with both facts recalled changes with loops. One loop is outside Ouro's trained regime, so the change from 1 loop to 4 also measures general damage at a shallow depth. The rare PopQA third sits near the floor, so H2 has little power. H3 reads token ranks at the last prompt position only. The two runs used different TwoHopFact prompts, and only the thf3 TwoHopFact results meet the 150-item floor. The raw per-prompt outputs are not included, so the JSON files in `results/` cannot be regenerated without rerunning inference.
+The diagnostic was designed after both runs. Its rates compare different questions at different loop counts, because the set of questions with both facts recalled changes with loops. One loop is outside Ouro's trained regime, so the change from 1 loop to 4 also measures general damage at a shallow depth. The rare PopQA third sits near the floor, so H2 has little power. H3 reads token ranks at the last prompt position only. The two runs used different TwoHopFact prompts, and only the thf3 TwoHopFact results meet the 150-item floor. The first run's per-prompt outputs are not included, so `results/results.json` and the first run's entries in `results/diagnostics.json` cannot be regenerated without rerunning inference.

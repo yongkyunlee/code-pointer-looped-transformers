@@ -1,4 +1,4 @@
-"""Build A1's knowledge base and 128 items from the frozen P2 Compositional Celebrities panel.
+"""Build A1's knowledge base and 128 items from the frozen Compositional Celebrities panel in ../two-hop-facts.
 
 Usage: python prepare.py   (reads ../two-hop-facts/items.jsonl.gz, writes a1_items.json)
 """

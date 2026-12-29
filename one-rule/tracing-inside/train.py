@@ -1,4 +1,4 @@
-"""Refit P1 Stage A models on CPU and save weights. Usage: python train.py SEED SIZE ARM"""
+"""Refit practical-tracing models on CPU and save weights. Usage: python train.py SEED SIZE ARM"""
 import json
 from pathlib import Path
 import sys

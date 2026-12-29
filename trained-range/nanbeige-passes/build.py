@@ -20,7 +20,8 @@ def build():
     add("markdown", "# Nanbeige Passes\n\nThe same 384 courier prompts at one through four passes. Run in a private notebook with two Tesla T4s and internet access. The final cell writes the results archive.")
     add("code", """import sys, tempfile, subprocess
 from pathlib import Path
-src = Path(tempfile.mkdtemp(dir="/kaggle/temp", prefix="nanbeige-source-"))""".replace('src =', 'Path("/kaggle/temp").mkdir(exist_ok=True)\nsrc ='))
+Path("/kaggle/temp").mkdir(exist_ok=True)
+src = Path(tempfile.mkdtemp(dir="/kaggle/temp", prefix="nanbeige-source-"))""")
     for name in FILES:
         add("code", f"(src / {name!r}).write_bytes({(HERE / name).read_bytes()!r})")
     add("code", 'subprocess.run([sys.executable, "-u", str(src / "launch.py")], check=True)')

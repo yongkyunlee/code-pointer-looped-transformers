@@ -1,4 +1,4 @@
-"""M14 analysis: side-by-side (P1-P3), corrupted steps (P4-P5), probes (T3). Writes summary.json."""
+"""Analysis: side-by-side (P1-P3), corrupted steps (P4-P5), probes (T3). Writes summary.json."""
 import json
 from pathlib import Path
 

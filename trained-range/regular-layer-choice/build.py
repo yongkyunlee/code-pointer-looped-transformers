@@ -30,7 +30,7 @@ def verified(path, digest):
 def notebook():
     loop_root = HERE.parent
     name, commit, digest = SETUP_MODULE
-    setup_path = loop_root / name
+    setup_path = loop_root.parent / "common" / name
     verified(setup_path, digest)
     # The loader exposes just the shared notebook cell helper and pinned pip environment.
     spec = importlib.util.spec_from_file_location("shared_notebook_setup", setup_path)

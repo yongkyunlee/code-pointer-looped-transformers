@@ -1,4 +1,4 @@
-"""Build a self-contained Kaggle notebook using the Wave 1 dependency setup."""
+"""Build a self-contained Kaggle notebook using the shared dependency setup."""
 import base64
 import json
 from pathlib import Path
@@ -6,7 +6,7 @@ import sys
 import zlib
 
 ROOT = Path(__file__).resolve().parent
-sys.path.insert(0, str(ROOT.parent))
+sys.path.insert(0, str(ROOT.parents[1] / "common"))
 from build_notebook import SETUP, cell
 
 SOURCES = ("corpus.jsonl", "build_corpus.py", "measure.py", "PREREGISTRATION.md")

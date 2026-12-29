@@ -2,7 +2,7 @@
 
 Is a shared weight more fragile under noise because it is used on every loop, once the damage is counted per use?
 
-`run.py` adds Gaussian noise to one matrix type at a time (q, k, v, o, up, gate, down), scaled to 0.1% to 30% of the matrix's Frobenius norm, with five noise directions. Four conditions apply it: the shared block on every visit, one regular layer, six regular layers, and the shared block on its first visit only. A separate arm rounds the same matrices to 4 bits. `audit.py` divides the damaged accuracy by the clean accuracy and plots it against exposure, the noise fraction times the number of uses. On the Llama digit panel, the shared curve sat above the range of the two regular curves at every tested point. Counted per use, the shared core matrix kept 0.29 to 1.06 points more accuracy than the matching regular layers at equal exposure. The Llama result backs the fifth bullet of the post's "Results that did not hold up".
+`run.py` adds Gaussian noise to one matrix type at a time (q, k, v, o, up, gate, down), scaled to 0.1% to 30% of the matrix's Frobenius norm, with five noise directions. Four conditions apply it: the shared block on every visit, one regular layer, six regular layers, and the shared block on its first visit only. A separate arm rounds the same matrices to 4 bits. `audit.py` divides the damaged accuracy by the clean accuracy and tabulates it against exposure, the noise fraction times the number of uses. On the Llama digit panel, the shared curve sat above both regular curves at the three exposures the primary test covers (0.012, 0.04 and 0.12). Averaged over the seven matrix types, the shared core retained 0.29, 0.50 and 1.06 points more of its clean accuracy than the higher regular curve. The post reports the Llama result in "A small change to the state".
 
 Recurrent Llama 4 at `c466903f` and the regular Llama at `004e96ac` answer 320 digit questions from an earlier depth sweep. `sham.py` checks that swapping a tensor for an identical copy changes no score.
 
@@ -23,8 +23,8 @@ The design and predictions were written in [PREREGISTRATION.md](PREREGISTRATION.
 
 ```sh
 python setup_inputs.py raw
-python run.py gate raw
-python run.py sweep raw
+python run.py gate raw | tee raw/gate.log
+python run.py sweep raw | tee raw/sweep.log
 python sham.py raw
 python bundle.py raw exposure-ledger-results.zip
 python audit.py exposure-ledger-results.zip --out summary.json --csv curves.csv

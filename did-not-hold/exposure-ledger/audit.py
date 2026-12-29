@@ -1,4 +1,4 @@
-"""Rebuild M7 retention curves from the archived predictions, without loading weights."""
+"""Rebuild the retention curves from the archived predictions, without loading weights."""
 import argparse
 import base64
 from collections import defaultdict

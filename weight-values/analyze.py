@@ -16,7 +16,7 @@ def group(name, t, core):
     return [p for p in raw[name]["pairs"].values() if p["type"] == t and (p["part"] == "core_block") == core]
 
 
-def log_ratio(p, key, name):
+def log_ratio(p, key):
     a = p["looped"][key]
     b = raw["regular"][f"{p['source']}/{p['type']}"][key]
     if key == "outlier_share":
@@ -60,8 +60,8 @@ for key in VALUES:
     for t in TYPES:
         row = {}
         for n in LOOPED:
-            c = [log_ratio(p, key, n) for p in group(n, t, True)]
-            k = [log_ratio(p, key, n) for p in group(n, t, False)]
+            c = [log_ratio(p, key) for p in group(n, t, True)]
+            k = [log_ratio(p, key) for p in group(n, t, False)]
             row[n] = {"core_median": median(c), "control_min": min(k), "control_max": max(k)}
         r4 = row["llama4"]
         outside = r4["core_median"] > r4["control_max"] or r4["core_median"] < r4["control_min"]

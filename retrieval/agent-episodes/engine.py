@@ -73,7 +73,7 @@ class Model:
                                                  **kwargs)
         self.m = m.eval().requires_grad_(False)
         if device.type == "cuda" and self.kind == "raven":
-            # Same attention kernel as W6's validated FP16 runs of recurrent Llama.
+            # Same attention kernel as the validated FP16 runs of recurrent Llama in ../booking-calls.
             torch.backends.cuda.enable_flash_sdp(False)
             torch.backends.cuda.enable_mem_efficient_sdp(False)
             torch.backends.cuda.allow_fp16_bf16_reduction_math_sdp(False)

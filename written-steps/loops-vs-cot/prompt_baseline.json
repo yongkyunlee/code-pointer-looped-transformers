@@ -1,0 +1,25 @@
+{
+ "test_chains": 300,
+ "repeated_in_training": 40,
+ "first step b": {
+  "operations_counted_from": "start",
+  "penalty": 1e-07,
+  "cv_accuracy": 0.8144444444444444,
+  "test_accuracy": 0.91,
+  "test_accuracy_without_repeats": 0.8961538461538462
+ },
+ "input to last step": {
+  "operations_counted_from": "end",
+  "penalty": 1e-07,
+  "cv_accuracy": 0.7133333333333334,
+  "test_accuracy": 0.8833333333333333,
+  "test_accuracy_without_repeats": 0.8653846153846154
+ },
+ "final answer": {
+  "operations_counted_from": "start",
+  "penalty": 1e-07,
+  "cv_accuracy": 0.6644444444444444,
+  "test_accuracy": 0.83,
+  "test_accuracy_without_repeats": 0.8038461538461539
+ }
+}

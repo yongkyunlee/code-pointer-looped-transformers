@@ -11,13 +11,12 @@ from pathlib import Path
 import torch
 
 from engine import SPECS, Model
-from envs import A1_HEADER, A1KB, A1Episode, a1_points, norm
+from envs import A1_DISTRACTORS, A1_HEADER, A1KB, A1Episode, a1_points, norm
 
 HERE = Path(__file__).resolve().parent
 # Depths per model. Ouro: trained 4, loops 1-3 are trained exits. Recurrent Llama 4 samples depths in training.
 # Regular models run once.
 PLAN = {"ouro14": (1, 2, 3, 4), "ouro26": (1, 2, 3, 4), "r4": (1, 2, 4, 8), "regular": (1,), "qwen": (1,)}
-A1_DISTRACTORS = (0, 4)
 
 
 class Out:

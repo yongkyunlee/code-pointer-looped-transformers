@@ -186,8 +186,11 @@ def controls_against_archives(model, gr, de, wi):
         now = np.array([r["wiped"] if kind == "wiped" else r["clean"][8:] for r in wi])
         result[kind+"_equal_top_ids"] = int((now == old).sum())
         result[kind+"_total_top_ids"] = int(now.size)
-    if model == "ouro":
-        with ZipFile(DEPTH / "ouro-depth-sweep-results.zip") as z:
+    depth_archive = DEPTH / "ouro-depth-sweep-results.zip"
+    if model == "ouro" and not depth_archive.exists():
+        print(f"{depth_archive.name} is not here, so the grid_* comparison is skipped")
+    elif model == "ouro":
+        with ZipFile(depth_archive) as z:
             old = [r for line in z.open("ouro.jsonl") if (r := json.loads(line)).get("seed") == 17]
         prior_top = {(r["prompt_id"], r["depth"]): r["top_id"] for r in old if r["kind"] == "trace"}
         prior_gen = {(r["prompt_id"], r["depth"]): r["label"] for r in old if r["kind"] == "generation"}

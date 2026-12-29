@@ -1,4 +1,4 @@
-"""Look inside the P1 tracing models loop by loop. Views are defined in PREREGISTRATION.md.
+"""Look inside the tracing models loop by loop. Views are defined in PREREGISTRATION.md.
 
 Usage: python analyze.py            (reads weights/*.pt, writes summary.json)
 """

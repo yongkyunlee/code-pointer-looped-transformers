@@ -1,6 +1,7 @@
 """Draw the change in distance from the regular Llama by training depth, core against control.
 
-Reads results/summary.json and writes results/weight-values.png (figure 06 in the post).
+Reads results/summary.json and writes results/weight-values.png. Post figure 05
+plots the distances themselves and is drawn by figures/post-figures/primer_figures.py.
 
     python figure.py
 """
@@ -17,8 +18,8 @@ RESULTS = HERE / "results"
 LOOPED = ["llama4", "llama8", "llama16", "llama32"]
 DEPTH = [4, 8, 16, 32]
 
-BLUE, BLUE_L = "#2a78d6", "#d7e6f8"
-PURPLE, PURPLE_L = "#7b5cc4", "#e6defa"
+BLUE = "#2a78d6"
+PURPLE = "#7b5cc4"
 INK, INK2, MUTED = "#0b0b0b", "#52514e", "#898781"
 GRID, AXIS = "#e1e0d9", "#c3c2b7"
 plt.rcParams.update({

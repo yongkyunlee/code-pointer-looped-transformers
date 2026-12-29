@@ -1,5 +1,5 @@
 #!/bin/zsh
-# Order used for M14. One model per process.
+# Order used for the scored run. One model per process.
 set -e
 cd "$(dirname "$0")"
 PY=~/.venvs/loop-mac/bin/python

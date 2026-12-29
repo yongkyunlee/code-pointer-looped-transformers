@@ -29,7 +29,7 @@ Past the depth a looped model was trained at, does it keep its answers, and does
 | [homing-test](trained-range/homing-test/) | After the whole state is replaced with another question's state, does the model return to its own answer? |
 | [reread-intervention](trained-range/reread-intervention/) | On fixed weights, does removing or adding the re-read input change whether the state stays stable? |
 
-Three more folders hold prompts, adapters and saved results that these experiments read. The post does not report them.
+Three more folders hold prompts, adapters or saved results that these experiments read. The post does not report them.
 
 | Folder | Read by |
 |---|---|
@@ -74,12 +74,13 @@ Results that changed once a control was added.
 | [typo-repair](did-not-hold/typo-repair/) | Do later loops move a misspelled word's state toward the correct word? |
 | [exposure-ledger](did-not-hold/exposure-ledger/) | Is a shared weight more fragile under noise once the damage is counted per use? |
 | [stopping-rule](did-not-hold/stopping-rule/) | Can a rule that sees only the loops so far pick an exit better than the best fixed depth? |
+| [stopping-rule-space](did-not-hold/stopping-rule-space/) | The same test with the digit scored after the space. Prepared, not run |
 
 [highlighter-scale](did-not-hold/highlighter-scale/) holds the passages and earlier results that loop-words and highlighter-answers read. The post does not report it.
 
 ### [figures](figures/)
 
-[post-figures](figures/post-figures/) has the scripts that draw the post's figures from the saved results in the folders above. The scripts were written for the original flat layout, `experiments/loop-transformer/<name>`, and need their paths pointed at these group folders to run here.
+[post-figures](figures/post-figures/) has the scripts that draw the post's figures from the saved results in the folders above, and a table of which script and data file each figure comes from.
 
 ## Setup
 
@@ -89,11 +90,13 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-The scripts download the pinned Hugging Face checkpoints on first run. Model revisions are pinned by commit in each folder's `models.json` or preregistration. Experiments that ran on Kaggle list their extra pinned packages in their own README. The scripts that read saved results need only the packages above.
+The scripts download the pinned Hugging Face checkpoints on first run. Model revisions are pinned by commit in each folder's `models.json` or preregistration. The audits, analyses and figure scripts read saved results and need no GPU, except where a folder's README says that a raw archive is left out.
+
+Most experiments ran in FP16 on Kaggle T4 GPUs with `transformers==4.55.0`, `tokenizers==0.21.4` and `accelerate==1.10.1`. Nanbeige needs `transformers==4.45.1`, and the MoEUT folders build their own environment. Where a folder needs other versions, its launcher or README names them.
 
 ## Moved folders and large files
 
-The experiments were written in one flat folder. Some scripts still read a sibling by its old path, such as `../trained-depth-sweep/`. Each folder's README says where that sibling now lives. Some scripts also run `git show` against the original working tree to check their sources. Those checks do not run here.
+The experiments were written in one flat folder. Three scripts still run `git show` against the original working tree to check their sources, so they stop here: `worker.py` in reread-intervention, `setup_inputs.py` in exposure-ledger and `run.py` in typo-repair. They are kept as they ran. Links in the preregistrations to design notes and earlier results also point into that tree. The code and preregistrations keep the experiments' working names, such as W4, K1 or A1.
 
-Results archives larger than 20 MB, Kaggle screenshots and the LoRA adapters in `finetune-keeps-dial` are not included. Each folder's README lists what it leaves out. The summaries and smaller raw files the post's numbers come from are included. Experiments that the post does not report were removed. They remain in the Git history, up to commit `72b88d6`.
+Results archives larger than 20 MB, Kaggle screenshots and the LoRA adapters in `finetune-keeps-dial` are not included. Each folder's README lists what it leaves out. The summaries and smaller raw files behind most of the post's numbers are included. The exceptions are the scores of the practical-tracing run and the per-question rows of the first two-hop-facts run, whose folders say so. Experiments that the post does not report were removed. They remain in the Git history, up to commit `72b88d6`.
 

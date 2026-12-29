@@ -5,7 +5,7 @@ from pathlib import Path
 from textwrap import dedent
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parent))
+sys.path.insert(0, str(HERE.parents[1] / "common"))
 from build_notebook import SETUP, cell
 
 

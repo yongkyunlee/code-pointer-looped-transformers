@@ -1,4 +1,4 @@
-"""Score the P2 Kaggle run against PREREGISTRATION.md: floor gate, H1 to H4.
+"""Score a two-hop-facts Kaggle run against PREREGISTRATION.md: floor gate, H1 to H4.
 
 Usage: python analyze.py [RAW_DIR [OUT_JSON]]
 RAW_DIR defaults to raw/two-hop-raw (unpacked from two-hop-facts-results.zip); OUT_JSON to results/results.json.
@@ -29,7 +29,7 @@ def ci(samples):
     return [float(np.percentile(samples, 2.5)), float(np.percentile(samples, 97.5))]
 
 
-def two_hop_table(rows, items, source, depths, native, low):
+def two_hop_table(rows, items, source, depths):
     """Per-group correctness arrays for one source: hop1, hop2, two at every depth."""
     groups = sorted({x["group"] for x in items if x["source"] == source and x["kind"] == "two" and x["answers"]
                      and x["id"] in rows})
@@ -57,7 +57,7 @@ def model_report(meta, rows, items):
     low = min(depths)
     rep = dict(model=meta["model"], native=native, depths=depths, readout_gate=meta["gate_passed"])
     for source in SOURCES:
-        groups, got = two_hop_table(rows, items, source, depths, native, low)
+        groups, got = two_hop_table(rows, items, source, depths)
         if not groups:
             continue
         all_idx = np.arange(len(groups))

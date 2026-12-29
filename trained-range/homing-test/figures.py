@@ -1,4 +1,8 @@
-"""Draw the state-swap figure from summary.json and the raw shards. Usage: python figures.py [OUT.png]"""
+"""Draw post figure 21 from summary.json and the raw shards.
+
+    python figures.py            # writes figures/post-figures/out/21_path_independence.png
+    python figures.py OUT.png
+"""
 import json
 from pathlib import Path
 import sys
@@ -7,17 +11,19 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import Patch
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "figures/post-figures"))
+import primer_figures as pf  # colors, type sizes and helpers shared by the post figures
 from analyze import load, outcome, WIPE
 
 ROOT = Path(__file__).resolve().parent
 S = json.loads((ROOT / "summary.json").read_text())
 plt.rcParams.update({"font.size": 11, "axes.spines.top": False, "axes.spines.right": False})
-TEAL, CORAL, GRAY = "#1D9E75", "#D85A30", "#888780"
-COL = {"home": TEAL, "taken": CORAL, "neither": GRAY}
 LOOPED = [m for m in ("llama4", "llama32", "huginn", "ouro") if S["models"].get(m, {}).get("status") == "measured"]
 DATA = {m: load(m)[1] for m in LOOPED}
 SWAP = {m: json.loads((ROOT / "raw" / m / "swapframe.json").read_text()) for m in LOOPED}
 SW = "swap"  # frame read from the mixed state at loop 8, before the next loop (display only)
+POST_NAMES = {"llama4": "Recurrent Llama 4, re-reading", "llama32": "Recurrent Llama 32, re-reading",
+              "huginn": "Huginn, re-reading", "ouro": "Ouro, read-once"}
 
 
 def counts(m, loop, t="1.0"):
@@ -29,45 +35,44 @@ def counts(m, loop, t="1.0"):
     return c
 
 
-POST_NAMES = {"llama4": "Recurrent Llama 4, re-reading", "llama32": "Recurrent Llama 32, re-reading",
-              "huginn": "Huginn, re-reading", "ouro": "Ouro, read-once"}
-
-
 def stacked_post(out):
-    """Per model, how many of the 300 questions give each answer, loop 4 to 64, full swap at loop 8."""
+    """Post figure 21: per model, the percent of the 300 questions that give each answer, loop 4 to 64, full swap at loop 8."""
     if not LOOPED:
         return
     loops = list(range(4, WIPE + 1)) + [SW] + list(range(WIPE + 1, 65))
     x = np.array([WIPE if L == SW else L for L in loops], float)
-    fig, axes = plt.subplots(len(LOOPED), 1, figsize=(8.5, 1.8 * len(LOOPED) + 1.1), sharex=True)
-    axes = np.atleast_1d(axes)
-    keys = ("home", "taken", "neither")
-    for ax, m in zip(axes, LOOPED):
-        c = [counts(m, L) for L in loops]
-        ys = [np.array([q[k] for q in c]) for k in keys]
-        ax.stackplot(x, *ys, colors=[COL[k] for k in keys], alpha=.9, linewidth=0)
-        ax.axvline(WIPE, color="#222", lw=1.4, ls=(0, (3, 2)))
-        ax.set_xscale("log", base=2)
-        ax.set_xlim(4, 64)
-        ax.set_ylim(0, len(DATA[m]))
-        ax.set_yticks([0, 150, 300])
-        ax.tick_params(labelsize=12)
-        ax.spines[["left", "bottom"]].set_visible(False)
-        ax.text(0.99, 0.5, POST_NAMES[m], transform=ax.transAxes, ha="right", va="center", fontsize=14,
-                weight="bold", color="white")
-    axes[0].text(WIPE * 1.02, len(DATA[LOOPED[0]]) * 1.04, "state swapped", fontsize=12.5, va="bottom", color="#222")
-    axes[-1].set_xticks([4, 8, 16, 32, 64], labels=["4", "8", "16", "32", "64"])
-    axes[-1].minorticks_off()
-    axes[-1].set_xlabel("Loop", fontsize=13.5)
-    fig.supylabel("Questions (of 300)", fontsize=13.5)
-    handles = [Patch(color=COL[k], label=lab) for k, lab in zip(keys, ("Own answer", "Swapped-in answer", "Neither"))]
-    fig.legend(handles=handles, loc="upper center", ncol=3, frameon=False, fontsize=13, bbox_to_anchor=(.53, 1.0))
-    fig.tight_layout(rect=(0, 0, 1, .95), h_pad=1.0)
-    fig.savefig(out, dpi=200)
+    models = [m for m in ("ouro", "llama4", "llama32", "huginn") if m in LOOPED]  # read-once first, as in figure 20
+    colors = {"home": pf.AQUA, "taken": pf.RED, "neither": pf.GRAY}
+    with plt.rc_context({"font.family": ["Helvetica Neue", "Helvetica", "Arial", "DejaVu Sans"]}):
+        fig, axes = plt.subplots(len(models), 1, figsize=(6.8, 1.62 * len(models) + 0.75), sharex=True)
+        fig.subplots_adjust(left=0.13, right=0.965, top=0.9, bottom=0.085, hspace=0.42)
+        for ax, m in zip(np.atleast_1d(axes), models):
+            c = [counts(m, L) for L in loops]
+            ax.stackplot(x, *[np.array([100 * q[k] / len(DATA[m]) for q in c]) for k in colors], colors=list(colors.values()), linewidth=0)
+            ax.axvline(WIPE, color=pf.INK, lw=1.6, ls=(0, (3, 2)))
+            ax.set_xscale("log", base=2)
+            ax.set_xlim(4, 64)
+            ax.set_ylim(0, 100)
+            ax.set_yticks([0, 50, 100], labels=["0%", "50%", "100%"])
+            pf.chart(ax)
+            ax.grid(visible=False)
+            ax.spines[["left", "bottom"]].set_visible(False)
+            ax.set_title(POST_NAMES[m], fontsize=pf.PANEL, color=pf.PLUM if m == "ouro" else pf.BLUE_D, pad=6)
+        axes[0].text(WIPE * 1.04, 1.055, "state swapped", transform=axes[0].get_xaxis_transform(), fontsize=pf.NOTE,
+                     va="bottom", color=pf.INK2)
+        axes[-1].set_xticks([4, 8, 16, 32, 64], labels=["4", "8", "16", "32", "64"])
+        axes[-1].minorticks_off()
+        axes[-1].set_xlabel("Loop", fontsize=12.5)
+        fig.text(0.022, 0.49, "Percent of 300 questions", fontsize=12.5, color=pf.INK2, rotation=90, ha="center", va="center")
+        handles = [Patch(color=colors[k], label=lab)
+                   for k, lab in zip(colors, ("Own answer", "Swapped-in answer", "Wrong for both"))]
+        fig.legend(handles=handles, loc="upper left", ncol=3, frameon=False, fontsize=pf.BODY, bbox_to_anchor=(0.115, 1.0),
+                   handlelength=1.2)
+        fig.savefig(out, dpi=200)
     plt.close(fig)
 
 
 if __name__ == "__main__":
-    out = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "state-swap.png"
+    out = Path(sys.argv[1]) if len(sys.argv) > 1 else pf.OUT / "21_path_independence.png"
     stacked_post(out)
     print("wrote", out)

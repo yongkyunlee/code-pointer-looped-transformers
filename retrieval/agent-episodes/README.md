@@ -20,7 +20,7 @@ The run scores single decision points as well as full episodes.
 | D1 | Read the bridge value, such as the birth country, from the person record and call the second lookup |
 | D2 | The person record already holds the answer, so call `answer` |
 | D3 | Read the answer from the second record |
-| E | Retry after `search_person` returned "no match" for a misspelled name |
+| E | Retry after `search_person` returned "no match" for a misspelled name. No records are shown, so the scores are the same with 0 and 4 distractors |
 | CF | The person record gives a bridge that contradicts the model's stored knowledge. Follow the record |
 
 Models are Ouro-1.4B and Ouro-2.6B at 1 to 4 loops, Recurrent Llama 4 at 1, 2, 4 and 8, and the regular Llama sibling and Qwen2.5-1.5B at their single pass. Revisions are pinned in `SPECS` in [engine.py](engine.py). Every model first had to pass `worker.validate`, which checks that chunked, forked and single-feed logits agree with the native forward. All runs used FP16 on two Kaggle T4 GPUs.
@@ -45,7 +45,7 @@ The predictions were written in [PREREGISTRATION.md](PREREGISTRATION.md) before 
 |---|---|---|
 | Second call through `search_person` with 4 distractor records rises 38% to 95% (Ouro-1.4B) and 69% to 99% (Ouro-2.6B) from 2 to 4 loops | A1, D1, `d` = 4 | `results/summary.json`, `a1.points["ouro14 d=4 D1 @2"]` and `@4`, same for `ouro26`. Gains with intervals in `a1.tests["A1a ouro14"]` |
 | Without the extra records, the second call is at 100% at 2 loops | A1, D1, `d` = 0 | `a1.points["ouro14 d=0 D1 @2"]` and `ouro26` |
-| Closed-book two-hop accuracy on the same 128 questions changes by 0 and −2 points | P2 closed-book rows | Computed from the per-group rows of the two-hop-facts run, not by a script in this folder |
+| Closed-book two-hop accuracy on the same 128 questions changes by 0 and −2 points | [two-hop-facts](../two-hop-facts/), first run | Computed from the per-group rows of that run, which are not included, and not by a script in this folder |
 | Misspelled-name retries rise 9% to 84% and 18% to 100% | A1, E, `d` = 4 | `a1.points["ouro14 d=4 E @2"]` and `@4`, same for `ouro26` |
 | Calls that follow a contradicting record rise 30% to 84% and 48% to 96% | A1, CF, `d` = 4 | `a1.points["... d=4 CF @k"]`, also `a1.tests["A1d ouro14 CF d=4"]` |
 
@@ -61,7 +61,7 @@ The predictions were written in [PREREGISTRATION.md](PREREGISTRATION.md) before 
 - [baselines.py](baselines.py), the random policy, writes `results/baselines.json`
 - [analyze.py](analyze.py), scores the rows against the preregistration, writes `results/summary.json`
 - [post_numbers.py](post_numbers.py), prints the numbers quoted in the post
-- `a1_items.json`, the 128 A1 groups, their knowledge base and the demonstration
+- `a1_items.json`, the 128 A1 groups, their knowledge base and the demonstration. Derived from Compositional Celebrities (MIT License, copyright 2022 Ofir Press), as [two-hop-facts](../two-hop-facts/README.md#data-sources-and-licenses) describes
 - `results/agent-episodes-raw.zip`, every row from the run, A2 to A4 included (3.6 MB, 48 MB unpacked). `analyze.py` reads only the A1 rows
 - `results/summary.json` and `results/baselines.json`
 
@@ -79,7 +79,7 @@ python analyze.py /tmp/agent-episodes-raw   # writes results/summary.json
 python post_numbers.py
 ```
 
-The workers need `numpy` and the pinned versions the Kaggle run used, `transformers==4.55.0`, `tokenizers==0.21.4`, `huggingface-hub==0.36.0` and `accelerate==1.10.1`. `baselines.py` imports `worker.py`, so it also needs `torch` and `transformers`, but it loads no model. `analyze.py` needs only `numpy`.
+The workers need `numpy` and the pinned versions the Kaggle run used, `transformers==4.55.0`, `tokenizers==0.21.4`, `huggingface-hub==0.36.0` and `accelerate==1.10.1`. `baselines.py` needs only Python, and `analyze.py` needs only `numpy`.
 
 ## Limits
 

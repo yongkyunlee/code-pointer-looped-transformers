@@ -61,7 +61,7 @@ def main():
                 print(f"  one-hop on eligible     {f(rec['onehop_on_eligible'])}")
                 print(f"  both one-hop, eligible  {f(rec['both_on_eligible'])}")
                 print(f"  P(two | both at d)      {f(rec['conditional'])}")
-                print(f"  n(both at d)            " + " ".join(f"{k}:{v:5d}" for k, v in rec['n_both'].items()))
+                print("  n(both at d)            " + " ".join(f"{k}:{v:5d}" for k, v in rec['n_both'].items()))
                 for span, v in changes.items():
                     print(f"  conditional change {span}: {100 * v['change']:.1f} "
                           f"CI [{100 * v['ci95'][0]:.1f}, {100 * v['ci95'][1]:.1f}]")

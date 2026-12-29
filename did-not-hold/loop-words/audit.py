@@ -1,8 +1,7 @@
-"""Rebuild W9 estimates, paired intervals, decision rules and the illustration from raw token rows.
+"""Rebuild the estimates, paired intervals, decision rules and the illustration from raw token rows.
 
-From the experiment directory, with NumPy and Pillow installed:
+From the experiment directory, with NumPy installed:
     python audit.py loop-words-results.zip summary.json
-    python figure.py summary.json .
 """
 import argparse
 from collections import Counter

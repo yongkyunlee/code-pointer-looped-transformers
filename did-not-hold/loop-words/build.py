@@ -1,4 +1,4 @@
-"""Build the Kaggle notebook from the registered experiment and Wave 1 corpus."""
+"""Build the Kaggle notebook from the registered experiment and the highlighter-scale corpus."""
 import base64
 import hashlib
 import json
@@ -8,7 +8,7 @@ from textwrap import dedent
 import zlib
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parent))
+sys.path.insert(0, str(HERE.parents[1] / "common"))
 from build_notebook import SETUP, cell
 
 FILES = ("models.py", "readers.py", "worker.py", "PREREGISTRATION.md")

@@ -70,8 +70,8 @@ python rebuild.py --stage /tmp/booking-raw          # rescores every call, write
 The model run needs Kaggle with two T4 GPUs and internet.
 
 ```sh
-python build.py               # writes agent-tool-depth.ipynb for all seven checkpoints
-python build.py --retry-ouro  # writes the Ouro-only notebook that ran as Kaggle version 3
+python build.py               # overwrites agent-tool-depth.ipynb with the seven-checkpoint version
+python build.py --retry-ouro  # restores the committed Ouro-only notebook, Kaggle version 3
 ```
 
 The notebook in this folder is the version 3 notebook. It embeds `models.py`, `tasks.py`, `audit.py`, `worker.py` and the preregistration, and starts one `worker.py` process per checkpoint. `models.py` holds the pinned checkpoint revisions and the decoders, and refuses to run outside Kaggle on a T4. `build.py` imports the notebook setup from [../../common/build_notebook.py](../../common/build_notebook.py). The files keep the experiment's working name, agent-tool-depth.

@@ -9,8 +9,7 @@ import random
 from collections import defaultdict
 from pathlib import Path
 
-from envs import A1KB, A1Episode, a1_points, norm, random_policy, run_policy
-from worker import A1_DISTRACTORS
+from envs import A1_DISTRACTORS, A1KB, A1Episode, a1_points, norm, random_policy, run_policy
 
 HERE = Path(__file__).resolve().parent
 ROLLOUTS = 20

@@ -1,4 +1,4 @@
-"""Native-depth panels for W4 digits."""
+"""Native-depth panel for the digit questions."""
 import json
 
 import numpy as np

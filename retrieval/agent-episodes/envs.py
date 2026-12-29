@@ -12,6 +12,7 @@ import json
 import random
 
 CALL = "Call:"
+A1_DISTRACTORS = (0, 4)     # distractor records returned beside the true one
 
 
 def js(obj):

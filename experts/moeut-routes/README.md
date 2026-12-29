@@ -22,6 +22,8 @@ The design and predictions were written in PREREGISTRATION.md before measurement
 - `figures.py`, draws per-checkpoint panels, called by `launch.py` at the end of a run
 - `moeut-routes-results.zip.sha256`, the checksum of the full results archive
 
+In the sources, K1 is this experiment, R1 the route measurements, R2 the freeze sweep and R4 the nudge. K3 and M9 are other experiments that are not in this repo. The registered main contrast of R2 could not be measured, because the two-hop and carry tasks failed the 60% accuracy gate on 1.04B and no task passed it on 244M. The freeze sweep therefore covers copying and lookup on 1.04B only.
+
 The first Kaggle run stopped during the 1.04B freeze sweep when FP16 logits became nonfinite. `recovery.py` verifies that run's archive and reruns the freeze sweep. The combined archive keeps both runs.
 
 ## Run
@@ -36,4 +38,6 @@ unzip -p moeut-routes-results.zip summary.json | cmp - replay/summary.json
 
 The notebook needs GPU T4 ×2 and Internet, and writes `/kaggle/working/moeut-routes-results.zip`. `audit.py` needs NumPy, SciPy and scikit-learn and no GPU. The code reads no other folder.
 
-Not included: `moeut-routes-results.zip` (703,148,545 bytes) stays out because of its size. Only its checksum is here, so the audit commands need a fresh Kaggle run.
+Not included: `moeut-routes-results.zip` (703,148,545 bytes) stays out because of its size. Only its checksum is here. It identifies the original archive, and a new run gives a different one, so skip the `shasum` line for a new archive. To push the notebook, first change `id` in `kernel-metadata.json` to your own account.
+
+`prompts.jsonl` and the notebook contain 100 short web-text excerpts from AllenAI's C4 at the revision pinned in `spec.py`. The MIT License of this repository does not cover them.

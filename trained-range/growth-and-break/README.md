@@ -24,11 +24,11 @@ The source files and `summary.json` are byte-identical to the copies in the resu
 ## Run
 
 ```sh
-python worker.py ouro gate
-python worker.py ouro growth
-python worker.py ouro break
-python audit.py growth-and-break-results.zip summary.json
+python worker.py llama4 gate
+python worker.py llama4 growth
+python worker.py llama4 break
+python audit.py growth-and-break-results.zip /tmp/summary.json
 ```
 
-`worker.py` expects an Apple Silicon Mac and the pinned checkpoints in the local Hugging Face cache, and writes to `raw/MODEL/`. `audit.py` needs only NumPy.
+`worker.py` expects an Apple Silicon Mac and the pinned checkpoints in the local Hugging Face cache, and writes to `raw/MODEL/`. `audit.py` needs only NumPy. It reads the archive, not a new `raw/` folder. The break depths of Ouro, the regular Llama and Nanbeige are fixed markers from earlier runs, set in `ORIGINAL` at the top of `audit.py`, so a new `break` run of those models does not change the summary.
 
